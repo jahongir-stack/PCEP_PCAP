@@ -19,6 +19,13 @@ import {
 } from "lucide-react";
 import { PythonCodeBlock } from "@/components/PythonCodeBlock";
 import { formatSeconds } from "@/lib/utils";
+import {
+  getLocalSession,
+  isLocalSessionId,
+  recordLocalViolation,
+  submitLocalSession,
+  updateLocalSessionAnswers,
+} from "@/lib/local-exam-store";
 
 interface ExamQuestion {
   index: number;
@@ -73,6 +80,16 @@ export default function ActiveExamPage() {
 
   const syncAnswers = useCallback(
     async (nextAnswers?: Record<string, string[]>, nextFlagged?: string[]) => {
+      if (isLocalSessionId(sessionId)) {
+        setSavingStatus("saving");
+        updateLocalSessionAnswers(
+          sessionId,
+          nextAnswers ?? answersRef.current,
+          nextFlagged ?? flaggedRef.current
+        );
+        setSavingStatus("saved");
+        return;
+      }
       try {
         setSavingStatus("saving");
         const res = await fetch(`/api/exams/session/${sessionId}`, {
@@ -98,6 +115,14 @@ export default function ActiveExamPage() {
   const handleAutoSubmit = useCallback(async () => {
     if (submittingRef.current) return;
     submittingRef.current = true;
+    if (isLocalSessionId(sessionId)) {
+      submitLocalSession(sessionId, answersRef.current, flaggedRef.current, "Exam time limit expired.");
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+      }
+      router.push(`/results/${sessionId}`);
+      return;
+    }
     await fetch(`/api/exams/session/${sessionId}/submit`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -114,10 +139,33 @@ export default function ActiveExamPage() {
 
   // Load & restore active exam session
   useEffect(() => {
+    if (isLocalSessionId(sessionId)) {
+      const local = getLocalSession(sessionId);
+      if (!local) {
+        router.push("/dashboard");
+        return;
+      }
+      if (local.status !== "IN_PROGRESS") {
+        router.push(`/results/${sessionId}`);
+        return;
+      }
+      const rem = Math.max(0, Math.floor((new Date(local.expiresAt).getTime() - Date.now()) / 1000));
+      setExamType(local.examType);
+      setQuestions(local.questions);
+      setUserAnswers(local.userAnswers || {});
+      setFlaggedIds(local.flaggedQuestionIds || []);
+      setViolationCount(local.violationCount || 0);
+      setViolationLimit(local.violationLimit ?? 3);
+      expiresAtRef.current = new Date(local.expiresAt).getTime();
+      setRemainingSeconds(rem);
+      setIsFullscreen(Boolean(document.fullscreenElement));
+      setLoading(false);
+      return;
+    }
     fetch(`/api/exams/session/${sessionId}`, { cache: "no-store" })
       .then(async (res) => {
         if (res.status === 401) {
-          router.push("/login");
+          router.push("/");
           return;
         }
         if (!res.ok) {
@@ -187,6 +235,21 @@ export default function ActiveExamPage() {
       if (Date.now() - lastViolationAtRef.current < 1500) return;
       lastViolationAtRef.current = Date.now();
 
+      if (isLocalSessionId(sessionId)) {
+        const data = recordLocalViolation(sessionId, eventType, details);
+        setViolationCount(data.violationCount);
+        if (data.terminated) {
+          setTerminatedModal(data.reason || "Maximum allowed violations exceeded.");
+          if (document.fullscreenElement) {
+            document.exitFullscreen().catch(() => {});
+          }
+          return;
+        }
+        setWarningModal(
+          `WARNING: You have left the exam environment. Violation ${data.violationCount} of ${data.violationLimit}.`
+        );
+        return;
+      }
       try {
         const res = await fetch(`/api/exams/session/${sessionId}/monitor`, {
           method: "POST",
@@ -226,6 +289,7 @@ export default function ActiveExamPage() {
       const fs = Boolean(document.fullscreenElement);
       setIsFullscreen(fs);
       if (fs) {
+        if (isLocalSessionId(sessionId)) return;
         fetch(`/api/exams/session/${sessionId}/monitor`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },

@@ -1,18 +1,23 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getExamActor } from "@/lib/auth";
+import {
+  getDefaultConfig,
+  getStaticQuestions,
+  getStaticTopicCounts,
+} from "@/lib/static-bank";
 
 export async function GET(
   _req: Request,
   { params }: { params: { type: string } }
 ) {
-  try {
-    const rawType = params.type?.toUpperCase();
-    if (rawType !== "PCEP" && rawType !== "PCAP") {
-      return NextResponse.json({ error: "Invalid exam type." }, { status: 400 });
-    }
-    const examType = rawType as "PCEP" | "PCAP";
+  const rawType = params.type?.toUpperCase();
+  if (rawType !== "PCEP" && rawType !== "PCAP") {
+    return NextResponse.json({ error: "Invalid exam type." }, { status: 400 });
+  }
+  const examType = rawType as "PCEP" | "PCAP";
 
+  try {
     const [config, activeQuestions, user] = await Promise.all([
       prisma.examConfiguration.findUnique({ where: { examType } }),
       prisma.question.findMany({
@@ -21,6 +26,19 @@ export async function GET(
       }),
       getExamActor(false),
     ]);
+
+    if (activeQuestions.length === 0) {
+      const staticQuestions = getStaticQuestions(examType);
+      return NextResponse.json({
+        storageMode: "local",
+        examType,
+        config: config ?? getDefaultConfig(examType),
+        availableQuestions: staticQuestions.length,
+        topicCounts: getStaticTopicCounts(examType),
+        activeSession: null,
+        recentSessions: [],
+      });
+    }
 
     const topicCounts: Record<string, number> = {};
     for (const q of activeQuestions) {
@@ -55,27 +73,22 @@ export async function GET(
 
     return NextResponse.json({
       examType,
-      config: config ?? {
-        examType,
-        questionCount: examType === "PCEP" ? 30 : 40,
-        durationMinutes: examType === "PCEP" ? 40 : 65,
-        passingScore: 70,
-        violationLimit: 3,
-        allowedFullscreenExits: 2,
-        allowedTabSwitches: 2,
-        autoSubmitOnViolation: true,
-        allowQuestionReview: true,
-        showExplanationsAfterSubmit: true,
-        randomizeQuestions: true,
-        randomizeOptions: true,
-      },
+      config: config ?? getDefaultConfig(examType),
       availableQuestions: activeQuestions.length,
       topicCounts,
       activeSession,
       recentSessions,
     });
-  } catch (error) {
-    console.error("Exam config GET error:", error);
-    return NextResponse.json({ error: "Failed to load exam configuration." }, { status: 500 });
+  } catch {
+    const staticQuestions = getStaticQuestions(examType);
+    return NextResponse.json({
+      storageMode: "local",
+      examType,
+      config: getDefaultConfig(examType),
+      availableQuestions: staticQuestions.length,
+      topicCounts: getStaticTopicCounts(examType),
+      activeSession: null,
+      recentSessions: [],
+    });
   }
 }

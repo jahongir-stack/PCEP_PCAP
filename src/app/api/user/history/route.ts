@@ -46,6 +46,6 @@ export async function GET() {
     return NextResponse.json({ history });
   } catch (error) {
     console.error("User history error:", error);
-    return NextResponse.json({ error: "Failed to load exam history." }, { status: 500 });
+    return NextResponse.json({ storageMode: "local", sessions: [] });
   }
 }

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { AlertCircle, CheckCircle2, Flag, Loader2, Send, ArrowLeft } from "lucide-react";
 import { formatSeconds } from "@/lib/utils";
+import { getLocalSession, isLocalSessionId, submitLocalSession } from "@/lib/local-exam-store";
 
 export default function ExamSubmitConfirmationPage() {
   const params = useParams<{ sessionId: string }>();
@@ -20,6 +21,25 @@ export default function ExamSubmitConfirmationPage() {
   const [remainingSeconds, setRemainingSeconds] = useState(0);
 
   useEffect(() => {
+    if (isLocalSessionId(sessionId)) {
+      const local = getLocalSession(sessionId);
+      if (!local) {
+        router.push("/dashboard");
+        return;
+      }
+      if (local.status !== "IN_PROGRESS") {
+        router.push(`/results/${sessionId}`);
+        return;
+      }
+      const rem = Math.max(0, Math.floor((new Date(local.expiresAt).getTime() - Date.now()) / 1000));
+      setExamType(local.examType);
+      setQuestions(local.questions);
+      setUserAnswers(local.userAnswers || {});
+      setFlaggedIds(local.flaggedQuestionIds || []);
+      setRemainingSeconds(rem);
+      setLoading(false);
+      return;
+    }
     fetch(`/api/exams/session/${sessionId}`, { cache: "no-store" })
       .then(async (res) => {
         if (!res.ok) {
@@ -43,6 +63,14 @@ export default function ExamSubmitConfirmationPage() {
 
   async function confirmSubmit() {
     setSubmitting(true);
+    if (isLocalSessionId(sessionId)) {
+      submitLocalSession(sessionId, userAnswers, flaggedIds);
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+      }
+      router.push(`/results/${sessionId}`);
+      return;
+    }
     const res = await fetch(`/api/exams/session/${sessionId}/submit`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },

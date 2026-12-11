@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { History, Clock, AlertTriangle, Loader2, ExternalLink } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { formatDateTime, formatSeconds } from "@/lib/utils";
+import { getLocalHistoryItems } from "@/lib/local-exam-store";
 
 interface HistoryItem {
   id: string;
@@ -32,14 +33,19 @@ export default function ExamHistoryPage() {
     fetch("/api/user/history", { cache: "no-store" })
       .then(async (res) => {
         if (res.status === 401) {
-          router.push("/login");
+          router.push("/");
           return;
         }
         const data = await res.json();
-        setHistory(data.history || []);
+        const serverHistory = data.history || [];
+        const localHistory = getLocalHistoryItems();
+        setHistory(serverHistory.length > 0 ? serverHistory : localHistory);
         setLoading(false);
       })
-      .catch(() => setLoading(false));
+      .catch(() => {
+        setHistory(getLocalHistoryItems());
+        setLoading(false);
+      });
   }, [router]);
 
   const filtered =

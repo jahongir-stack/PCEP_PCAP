@@ -109,6 +109,6 @@ export async function GET() {
     });
   } catch (error) {
     console.error("User dashboard error:", error);
-    return NextResponse.json({ error: "Failed to load dashboard." }, { status: 500 });
+    return NextResponse.json({ storageMode: "local", stats: { totalCompleted: 0, passedCount: 0, passRate: 0, bestScore: 0, averageScore: 0 }, recentSessions: [] });
   }
 }

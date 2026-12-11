@@ -19,6 +19,7 @@ import { Navbar } from "@/components/Navbar";
 import { CircularProgress } from "@/components/CircularProgress";
 import { TopicPerformanceChart, type TopicStat } from "@/components/TopicPerformanceChart";
 import { formatDateTime, formatSeconds } from "@/lib/utils";
+import { getLocalResultsPayload, isLocalSessionId } from "@/lib/local-exam-store";
 
 interface ResultsPayload {
   result: {
@@ -58,10 +59,20 @@ export default function ExamResultsPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    if (isLocalSessionId(sessionId)) {
+      const payload = getLocalResultsPayload(sessionId);
+      if (!payload) {
+        router.push("/dashboard");
+        return;
+      }
+      setData(payload);
+      setLoading(false);
+      return;
+    }
     fetch(`/api/exams/session/${sessionId}/results`, { cache: "no-store" })
       .then(async (res) => {
         if (res.status === 401) {
-          router.push("/login");
+          router.push("/");
           return;
         }
         if (!res.ok) {

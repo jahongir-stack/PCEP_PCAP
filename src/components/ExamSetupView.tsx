@@ -38,15 +38,25 @@ export function ExamSetupView({ examType }: { examType: "PCEP" | "PCAP" }) {
   const [data, setData] = useState<ExamSetupData | null>(null);
   const [selectedTopics, setSelectedTopics] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   useEffect(() => {
     fetch(`/api/exams/config/${examType.toLowerCase()}`, { cache: "no-store" })
-      .then((r) => r.json())
+      .then(async (r) => {
+        const payload = await r.json().catch(() => null);
+        if (!r.ok || !payload || !payload.config) {
+          throw new Error(payload?.error || `Failed to load ${examType} exam configuration.`);
+        }
+        return payload as ExamSetupData;
+      })
       .then((d) => {
         setData(d);
         setLoading(false);
       })
-      .catch(() => setLoading(false));
+      .catch((err: Error) => {
+        setErrorMsg(err.message || "Could not connect to database.");
+        setLoading(false);
+      });
   }, [examType]);
 
   function toggleTopic(topic: string) {
@@ -64,6 +74,7 @@ export function ExamSetupView({ examType }: { examType: "PCEP" | "PCAP" }) {
   }
 
   const isPcep = examType === "PCEP";
+  const topicEntries = Object.entries(data?.topicCounts ?? {});
 
   return (
     <div className="min-h-screen bg-[#0B0F19]">
@@ -99,6 +110,13 @@ export function ExamSetupView({ examType }: { examType: "PCEP" | "PCAP" }) {
                 </div>
               </div>
 
+              {errorMsg && (
+                <div className="mt-6 flex items-center gap-2 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-xs text-red-300">
+                  <ShieldAlert className="h-4 w-4 shrink-0" />
+                  <span>{errorMsg}</span>
+                </div>
+              )}
+
               {data?.activeSession && (
                 <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-[#FFD43B]/30 bg-[#FFD43B]/10 px-5 py-4">
                   <div className="text-sm text-[#FFE873]">
@@ -120,21 +138,21 @@ export function ExamSetupView({ examType }: { examType: "PCEP" | "PCAP" }) {
                   <HelpCircle className="h-4 w-4 text-[#60A5FA]" />
                   <p className="mt-2 text-xs text-gray-400">Exam Questions</p>
                   <p className="text-xl font-bold text-white">
-                    {data?.config.questionCount ?? (isPcep ? 30 : 40)}
+                    {data?.config?.questionCount ?? (isPcep ? 30 : 40)}
                   </p>
                 </div>
                 <div className="rounded-xl border border-white/[0.08] bg-[#0B0F19] p-4">
                   <Clock className="h-4 w-4 text-[#FFD43B]" />
                   <p className="mt-2 text-xs text-gray-400">Duration</p>
                   <p className="text-xl font-bold text-white">
-                    {data?.config.durationMinutes ?? (isPcep ? 40 : 65)} min
+                    {data?.config?.durationMinutes ?? (isPcep ? 40 : 65)} min
                   </p>
                 </div>
                 <div className="rounded-xl border border-white/[0.08] bg-[#0B0F19] p-4">
                   <FileCheck2 className="h-4 w-4 text-emerald-400" />
                   <p className="mt-2 text-xs text-gray-400">Passing Score</p>
                   <p className="text-xl font-bold text-white">
-                    {data?.config.passingScore ?? 70}%
+                    {data?.config?.passingScore ?? 70}%
                   </p>
                 </div>
                 <div className="rounded-xl border border-white/[0.08] bg-[#0B0F19] p-4">
@@ -156,9 +174,9 @@ export function ExamSetupView({ examType }: { examType: "PCEP" | "PCAP" }) {
                   topics to focus on.
                 </p>
 
-                {data && Object.keys(data.topicCounts).length > 0 ? (
+                {topicEntries.length > 0 ? (
                   <div className="mt-4 flex flex-wrap gap-2.5">
-                    {Object.entries(data.topicCounts).map(([topic, count]) => {
+                    {topicEntries.map(([topic, count]) => {
                       const active = selectedTopics.includes(topic);
                       return (
                         <button
@@ -181,8 +199,9 @@ export function ExamSetupView({ examType }: { examType: "PCEP" | "PCAP" }) {
                   <div className="mt-4 flex items-center gap-2 rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-xs text-amber-300">
                     <ShieldAlert className="h-4 w-4 shrink-0" />
                     <span>
-                      No active {examType} questions are in the database yet. Administrators can
-                      upload questions in the Admin Panel.
+                      No active {examType} questions are in the database yet. Ensure{" "}
+                      <code className="font-mono">DATABASE_URL</code> is configured and run{" "}
+                      <code className="font-mono">npx prisma db push &amp;&amp; npx prisma db seed</code>.
                     </span>
                   </div>
                 )}

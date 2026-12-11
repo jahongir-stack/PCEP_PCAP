@@ -11,7 +11,6 @@ import {
   Sparkles,
   BarChart3,
   History,
-  User as UserIcon,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 
@@ -231,13 +230,6 @@ export default function LandingPage() {
                   <History className="h-3.5 w-3.5" />
                   Exam History
                 </Link>
-                <Link
-                  href="/profile"
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 px-3.5 py-1.5 text-xs font-semibold text-gray-300 hover:text-white transition-colors"
-                >
-                  <UserIcon className="h-3.5 w-3.5" />
-                  Profile
-                </Link>
               </div>
             </>
           ) : (
@@ -250,16 +242,16 @@ export default function LandingPage() {
               </div>
               <div className="flex items-center gap-3">
                 <Link
-                  href="/login"
-                  className="rounded-lg border border-white/10 px-4 py-1.5 text-xs font-semibold text-gray-200 hover:bg-white/5 transition-colors"
+                  href="/dashboard"
+                  className="rounded-lg border border-white/10 bg-white/[0.04] px-4 py-1.5 text-xs font-semibold text-gray-200 hover:bg-white/10 transition-colors"
                 >
-                  Sign In
+                  Dashboard
                 </Link>
                 <Link
-                  href="/register"
+                  href="/history"
                   className="rounded-lg bg-[#3776AB] px-4 py-1.5 text-xs font-semibold text-white hover:bg-[#4B8BBE] transition-colors"
                 >
-                  Create Account
+                  Exam History
                 </Link>
               </div>
             </>

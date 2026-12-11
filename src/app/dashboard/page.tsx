@@ -19,6 +19,7 @@ import {
 import { Navbar } from "@/components/Navbar";
 import { TopicPerformanceChart, type TopicStat } from "@/components/TopicPerformanceChart";
 import { formatDateTime, formatSeconds } from "@/lib/utils";
+import { getLocalDashboardData } from "@/lib/local-exam-store";
 
 interface DashboardData {
   stats: {
@@ -45,28 +46,32 @@ interface DashboardData {
 
 export default function UserDashboardPage() {
   const router = useRouter();
-  const [user, setUser] = useState<{ username: string; role: string } | null>(null);
+  const [user] = useState<{ username: string; role: string }>({
+    username: "Candidate",
+    role: "USER",
+  });
   const [data, setData] = useState<DashboardData | null>(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    Promise.all([
-      fetch("/api/auth/me", { cache: "no-store" }),
-      fetch("/api/user/dashboard", { cache: "no-store" }),
-    ])
-      .then(async ([meRes, dashRes]) => {
-        if (meRes.ok) {
-          const meJson = await meRes.json();
-          setUser(meJson.user);
-        } else {
-          setUser({ username: "Candidate", role: "USER" });
-        }
+    fetch("/api/user/dashboard", { cache: "no-store" })
+      .then(async (dashRes) => {
         if (dashRes.ok) {
-          setData(await dashRes.json());
+          const d = await dashRes.json();
+          if (d?.storageMode === "local" || (d?.stats?.totalCompleted === 0 && getLocalDashboardData().stats.totalCompleted > 0)) {
+            setData(getLocalDashboardData());
+          } else {
+            setData(d);
+          }
+        } else {
+          setData(getLocalDashboardData());
         }
         setLoading(false);
       })
-      .catch(() => setLoading(false));
+      .catch(() => {
+        setData(getLocalDashboardData());
+        setLoading(false);
+      });
   }, [router]);
 
   return (

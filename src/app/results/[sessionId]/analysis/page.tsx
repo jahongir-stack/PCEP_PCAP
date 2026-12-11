@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { PythonCodeBlock } from "@/components/PythonCodeBlock";
+import { getLocalResultsPayload, isLocalSessionId } from "@/lib/local-exam-store";
 
 interface DetailedQuestion {
   number: number;
@@ -40,10 +41,21 @@ export default function DetailedQuestionAnalysisPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    if (isLocalSessionId(sessionId)) {
+      const payload = getLocalResultsPayload(sessionId);
+      if (!payload) {
+        router.push("/dashboard");
+        return;
+      }
+      setExamType(payload.result.examType);
+      setQuestions(payload.questions || []);
+      setLoading(false);
+      return;
+    }
     fetch(`/api/exams/session/${sessionId}/results`, { cache: "no-store" })
       .then(async (res) => {
         if (res.status === 401) {
-          router.push("/login");
+          router.push("/");
           return;
         }
         if (!res.ok) {

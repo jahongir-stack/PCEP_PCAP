@@ -8,12 +8,34 @@ import {
   type QuestionOption,
 } from "@/lib/randomizer";
 import { finalizeExamSession } from "@/lib/exam-grader";
+import { createStaticSessionBundle } from "@/lib/static-bank";
 
 export async function POST(req: Request) {
+  let examType: "PCEP" | "PCAP" = "PCEP";
+  let topicFilter: string[] | undefined;
+
+  try {
+    const body = await req.json();
+    const parsed = startExamSchema.safeParse(body);
+    if (!parsed.success) {
+      return NextResponse.json(
+        { error: parsed.error.issues[0]?.message || "Invalid exam start request." },
+        { status: 400 }
+      );
+    }
+    examType = parsed.data.examType;
+    topicFilter = parsed.data.topicFilter;
+  } catch {
+    return NextResponse.json({ error: "Invalid request payload." }, { status: 400 });
+  }
+
   try {
     const user = await getExamActor(true);
     if (!user) {
-      return NextResponse.json({ error: "Unable to initialize exam session." }, { status: 500 });
+      return NextResponse.json(
+        { storageMode: "local", ...createStaticSessionBundle(examType, topicFilter) },
+        { status: 201 }
+      );
     }
 
     const settings = await prisma.siteSetting.findUnique({ where: { id: "global" } });
@@ -24,18 +46,6 @@ export async function POST(req: Request) {
       );
     }
 
-    const body = await req.json();
-    const parsed = startExamSchema.safeParse(body);
-    if (!parsed.success) {
-      return NextResponse.json(
-        { error: parsed.error.issues[0]?.message || "Invalid exam start request." },
-        { status: 400 }
-      );
-    }
-
-    const { examType, topicFilter } = parsed.data;
-
-    // If user already has an active IN_PROGRESS session for this exam, check if expired or resume it
     const existingActive = await prisma.examSession.findFirst({
       where: { userId: user.id, examType, status: "IN_PROGRESS" },
       orderBy: { startedAt: "desc" },
@@ -69,25 +79,24 @@ export async function POST(req: Request) {
           ? configuredTopics
           : undefined;
 
-    const pool: Array<{ id: string; questionType: string; options: any }> = await prisma.question.findMany({
-      where: {
-        examType,
-        isActive: true,
-        ...(activeTopics ? { topic: { in: activeTopics } } : {}),
-      },
-      select: {
-        id: true,
-        questionType: true,
-        options: true,
-      },
-    });
+    const pool: Array<{ id: string; questionType: string; options: any }> =
+      await prisma.question.findMany({
+        where: {
+          examType,
+          isActive: true,
+          ...(activeTopics ? { topic: { in: activeTopics } } : {}),
+        },
+        select: {
+          id: true,
+          questionType: true,
+          options: true,
+        },
+      });
 
     if (pool.length === 0) {
       return NextResponse.json(
-        {
-          error: `No active ${examType} questions are available in the database yet. Ask an administrator to upload questions.`,
-        },
-        { status: 400 }
+        { storageMode: "local", ...createStaticSessionBundle(examType, topicFilter) },
+        { status: 201 }
       );
     }
 
@@ -120,8 +129,10 @@ export async function POST(req: Request) {
     });
 
     return NextResponse.json({ sessionId: session.id, resumed: false }, { status: 201 });
-  } catch (error) {
-    console.error("Start exam error:", error);
-    return NextResponse.json({ error: "Failed to start exam session." }, { status: 500 });
+  } catch {
+    return NextResponse.json(
+      { storageMode: "local", ...createStaticSessionBundle(examType, topicFilter) },
+      { status: 201 }
+    );
   }
 }

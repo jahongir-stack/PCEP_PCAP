@@ -15,6 +15,7 @@ import {
   Play,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { saveNewLocalSession } from "@/lib/local-exam-store";
 
 export default function ExamInstructionsPage() {
   const params = useParams<{ type: string }>();
@@ -68,7 +69,7 @@ export default function ExamInstructionsPage() {
       });
 
       if (res.status === 401) {
-        router.push(`/login`);
+        router.push("/");
         return;
       }
 
@@ -79,6 +80,9 @@ export default function ExamInstructionsPage() {
         return;
       }
 
+      if (data.storageMode === "local") {
+        saveNewLocalSession(data);
+      }
       router.push(`/exam/session/${data.sessionId}`);
     } catch {
       setError("Network error while starting exam.");
