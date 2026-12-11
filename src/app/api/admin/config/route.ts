@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/auth";
 import { examConfigSchema } from "@/lib/validation";
@@ -48,7 +49,7 @@ export async function PUT(req: Request) {
         showExplanationsAfterSubmit: d.showExplanationsAfterSubmit,
         randomizeQuestions: d.randomizeQuestions,
         randomizeOptions: d.randomizeOptions,
-        selectedTopics: d.selectedTopics ?? null,
+        selectedTopics: d.selectedTopics ?? Prisma.JsonNull,
       },
       create: {
         examType: d.examType,
@@ -63,7 +64,7 @@ export async function PUT(req: Request) {
         showExplanationsAfterSubmit: d.showExplanationsAfterSubmit,
         randomizeQuestions: d.randomizeQuestions,
         randomizeOptions: d.randomizeOptions,
-        selectedTopics: d.selectedTopics ?? null,
+        selectedTopics: d.selectedTopics ?? Prisma.JsonNull,
       },
     });
 
