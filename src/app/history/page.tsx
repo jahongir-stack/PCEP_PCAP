@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { History, Clock, AlertTriangle, Loader2, ExternalLink } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { useLanguage } from "@/lib/i18n";
 import { formatDateTime, formatSeconds } from "@/lib/utils";
 import { getLocalHistoryItems } from "@/lib/local-exam-store";
 
@@ -25,6 +26,7 @@ interface HistoryItem {
 
 export default function ExamHistoryPage() {
   const router = useRouter();
+  const { t } = useLanguage();
   const [history, setHistory] = useState<HistoryItem[]>([]);
   const [filter, setFilter] = useState<"ALL" | "PCEP" | "PCAP">("ALL");
   const [loading, setLoading] = useState(true);
@@ -61,9 +63,9 @@ export default function ExamHistoryPage() {
               <History className="h-6 w-6" />
             </div>
             <div>
-              <h1 className="text-2xl font-bold text-white">Exam History</h1>
+              <h1 className="text-2xl font-bold text-white">{t.historyTitle}</h1>
               <p className="text-sm text-gray-400">
-                Complete log of all your PCEP &amp; PCAP simulation attempts.
+                {t.historySubtitle}
               </p>
             </div>
           </div>

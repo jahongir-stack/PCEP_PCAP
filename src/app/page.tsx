@@ -13,6 +13,8 @@ import {
   History,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { useLanguage } from "@/lib/i18n";
+import { getLocalDashboardData } from "@/lib/local-exam-store";
 
 interface PublicData {
   settings: { websiteTitle: string };
@@ -26,6 +28,7 @@ interface PublicData {
 }
 
 export default function LandingPage() {
+  const { t } = useLanguage();
   const [data, setData] = useState<PublicData | null>(null);
   const [userStats, setUserStats] = useState<{
     totalCompleted: number;
@@ -44,7 +47,7 @@ export default function LandingPage() {
     fetch("/api/user/dashboard", { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
-        if (d?.stats) setUserStats(d.stats);
+        if (d?.stats && d.stats.totalCompleted > 0) { setUserStats(d.stats); } else { const local = getLocalDashboardData(); if (local.stats.totalCompleted > 0) setUserStats(local.stats); }
       })
       .catch(() => {});
   }, []);
@@ -71,7 +74,7 @@ export default function LandingPage() {
         >
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#3776AB]/30 bg-[#3776AB]/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#60A5FA] backdrop-blur-md">
             <Sparkles className="h-3.5 w-3.5 text-[#FFD43B]" />
-            Official-Grade Certification Simulator
+            {t.heroBadge}
           </div>
 
           <h1 className="bg-gradient-to-b from-white via-white to-gray-400 bg-clip-text text-4xl font-extrabold tracking-tight text-transparent sm:text-5xl lg:text-6xl">
@@ -79,7 +82,7 @@ export default function LandingPage() {
           </h1>
 
           <p className="mt-5 text-lg text-gray-400 sm:text-xl">
-            Prepare for your Python certification with realistic exam simulations.
+            {t.heroSubtitle}
           </p>
         </motion.div>
 
@@ -202,17 +205,17 @@ export default function LandingPage() {
               <div className="flex flex-wrap items-center gap-6 text-sm">
                 <div className="flex items-center gap-2 text-gray-300">
                   <BarChart3 className="h-4 w-4 text-[#4B8BBE]" />
-                  <span>Completed:</span>
+                  <span>{t.completedLabel}</span>
                   <strong className="text-white">{userStats.totalCompleted}</strong>
                 </div>
                 <div className="flex items-center gap-2 text-gray-300">
                   <Award className="h-4 w-4 text-[#FFD43B]" />
-                  <span>Best Score:</span>
+                  <span>{t.bestScoreLabel}</span>
                   <strong className="text-white">{userStats.bestScore}%</strong>
                 </div>
                 <div className="flex items-center gap-2 text-gray-300">
                   <ShieldCheck className="h-4 w-4 text-emerald-400" />
-                  <span>Pass Rate:</span>
+                  <span>{t.passRateLabel}</span>
                   <strong className="text-white">{userStats.passRate}%</strong>
                 </div>
               </div>
@@ -221,7 +224,7 @@ export default function LandingPage() {
                   href="/dashboard"
                   className="rounded-lg border border-white/10 bg-white/[0.04] px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-white/10 transition-colors"
                 >
-                  Open Dashboard
+                  {t.openDashboard}
                 </Link>
                 <Link
                   href="/history"
@@ -237,7 +240,7 @@ export default function LandingPage() {
               <div className="flex items-center gap-3 text-sm text-gray-400">
                 <ShieldCheck className="h-5 w-5 text-[#4B8BBE]" />
                 <span>
-                  Cryptographically randomized questions, server-validated timer, and full post-exam analysis.
+                  {t.bottomBannerText}
                 </span>
               </div>
               <div className="flex items-center gap-3">

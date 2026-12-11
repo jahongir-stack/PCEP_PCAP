@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { PythonCodeBlock } from "@/components/PythonCodeBlock";
 import { formatSeconds } from "@/lib/utils";
+import { useLanguage } from "@/lib/i18n";
 import {
   getLocalSession,
   isLocalSessionId,
@@ -48,6 +49,7 @@ interface ExamQuestion {
 export default function ActiveExamPage() {
   const params = useParams<{ sessionId: string }>();
   const router = useRouter();
+  const { t } = useLanguage();
   const sessionId = params.sessionId;
 
   const [loading, setLoading] = useState(true);
@@ -469,7 +471,7 @@ export default function ActiveExamPage() {
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 px-4 backdrop-blur-sm">
           <div className="w-full max-w-2xl rounded-2xl border border-white/10 bg-[#111827] p-6 shadow-2xl">
             <div className="flex items-center justify-between border-b border-white/[0.08] pb-3">
-              <h2 className="text-lg font-bold text-white">Review All Questions</h2>
+              <h2 className="text-lg font-bold text-white">{t.questionNavigator}</h2>
               <button
                 onClick={() => setReviewDrawerOpen(false)}
                 className="rounded-lg p-1 text-gray-400 hover:text-white"
@@ -810,7 +812,7 @@ export default function ActiveExamPage() {
               className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 px-4 py-2 text-sm font-semibold text-gray-200 hover:bg-white/5 disabled:opacity-40"
             >
               <ChevronLeft className="h-4 w-4" />
-              Previous Question
+              {t.previous}
             </button>
             <button
               onClick={() =>
@@ -819,7 +821,7 @@ export default function ActiveExamPage() {
               disabled={currentIndex >= questions.length - 1}
               className="inline-flex items-center gap-1.5 rounded-xl bg-[#3776AB] px-4 py-2 text-sm font-semibold text-white hover:bg-[#4B8BBE] disabled:opacity-40"
             >
-              Next Question
+              {t.next}
               <ChevronRight className="h-4 w-4" />
             </button>
           </div>
@@ -837,7 +839,7 @@ export default function ActiveExamPage() {
               className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-emerald-600 to-emerald-500 px-5 py-2 text-sm font-bold text-white shadow-lg shadow-emerald-600/20 hover:brightness-110"
             >
               <Send className="h-4 w-4" />
-              Submit Exam
+              {t.submitExam}
             </button>
           </div>
         </div>

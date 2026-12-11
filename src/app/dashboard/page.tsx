@@ -17,6 +17,7 @@ import {
   Loader2,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { useLanguage } from "@/lib/i18n";
 import { TopicPerformanceChart, type TopicStat } from "@/components/TopicPerformanceChart";
 import { formatDateTime, formatSeconds } from "@/lib/utils";
 import { getLocalDashboardData } from "@/lib/local-exam-store";
@@ -46,6 +47,7 @@ interface DashboardData {
 
 export default function UserDashboardPage() {
   const router = useRouter();
+  const { t } = useLanguage();
   const [user] = useState<{ username: string; role: string }>({
     username: "Candidate",
     role: "USER",
@@ -81,7 +83,7 @@ export default function UserDashboardPage() {
         {loading ? (
           <div className="flex h-64 items-center justify-center text-gray-400">
             <Loader2 className="h-6 w-6 animate-spin mr-2" />
-            Loading your dashboard...
+            {t.loadingDashboard}
           </div>
         ) : (
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="space-y-8">

@@ -16,6 +16,7 @@ import {
   Loader2,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { useLanguage } from "@/lib/i18n";
 import { CircularProgress } from "@/components/CircularProgress";
 import { TopicPerformanceChart, type TopicStat } from "@/components/TopicPerformanceChart";
 import { formatDateTime, formatSeconds } from "@/lib/utils";
@@ -53,6 +54,7 @@ interface ResultsPayload {
 export default function ExamResultsPage() {
   const params = useParams<{ sessionId: string }>();
   const router = useRouter();
+  const { t } = useLanguage();
   const sessionId = params.sessionId;
 
   const [data, setData] = useState<ResultsPayload | null>(null);
@@ -91,7 +93,7 @@ export default function ExamResultsPage() {
         <Navbar />
         <div className="flex h-64 items-center justify-center text-gray-400">
           <Loader2 className="h-6 w-6 animate-spin mr-2" />
-          Calculating exam results...
+          {t.calculatingResults}
         </div>
       </div>
     );
@@ -199,7 +201,7 @@ export default function ExamResultsPage() {
 
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
           <div className="rounded-2xl border border-white/[0.08] bg-[#111827] p-6">
-            <h2 className="text-lg font-bold text-white mb-4">Topic Performance Breakdown</h2>
+            <h2 className="text-lg font-bold text-white mb-4">{t.topicPerformanceTitle}</h2>
             <TopicPerformanceChart data={topicBreakdown} />
           </div>
 

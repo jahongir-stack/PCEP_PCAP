@@ -12,6 +12,7 @@ import {
   Loader2,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { useLanguage } from "@/lib/i18n";
 import { PythonCodeBlock } from "@/components/PythonCodeBlock";
 import { getLocalResultsPayload, isLocalSessionId } from "@/lib/local-exam-store";
 
@@ -33,6 +34,7 @@ interface DetailedQuestion {
 export default function DetailedQuestionAnalysisPage() {
   const params = useParams<{ sessionId: string }>();
   const router = useRouter();
+  const { t } = useLanguage();
   const sessionId = params.sessionId;
 
   const [examType, setExamType] = useState("PCEP");
@@ -84,10 +86,10 @@ export default function DetailedQuestionAnalysisPage() {
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#60A5FA] hover:underline mb-2"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
-              Back to Results Summary
+              {t.backToResults}
             </Link>
             <h1 className="text-2xl font-bold text-white">
-              {examType} Detailed Question Analysis
+              {examType} {t.detailedAnalysisTitle}
             </h1>
           </div>
 

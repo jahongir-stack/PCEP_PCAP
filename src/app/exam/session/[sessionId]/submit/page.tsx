@@ -5,11 +5,13 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { AlertCircle, CheckCircle2, Flag, Loader2, Send, ArrowLeft } from "lucide-react";
 import { formatSeconds } from "@/lib/utils";
+import { useLanguage } from "@/lib/i18n";
 import { getLocalSession, isLocalSessionId, submitLocalSession } from "@/lib/local-exam-store";
 
 export default function ExamSubmitConfirmationPage() {
   const params = useParams<{ sessionId: string }>();
   const router = useRouter();
+  const { t } = useLanguage();
   const sessionId = params.sessionId;
 
   const [loading, setLoading] = useState(true);
@@ -95,7 +97,7 @@ export default function ExamSubmitConfirmationPage() {
         {loading ? (
           <div className="py-12 flex justify-center text-gray-400">
             <Loader2 className="h-6 w-6 animate-spin mr-2" />
-            Loading submission summary...
+            {t.loadingSummary}
           </div>
         ) : (
           <>
@@ -103,24 +105,24 @@ export default function ExamSubmitConfirmationPage() {
               Submit {examType} Mock Exam?
             </h1>
             <p className="mt-1 text-sm text-gray-400">
-              Review your completion status before finalizing. Once submitted, you cannot change your answers.
+              {t.submitDesc}
             </p>
 
             <div className="mt-6 grid grid-cols-3 gap-4">
               <div className="rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-4 text-center">
                 <CheckCircle2 className="mx-auto h-5 w-5 text-emerald-400" />
                 <p className="mt-1.5 text-2xl font-bold text-white">{answeredCount}</p>
-                <p className="text-xs text-emerald-300">Answered</p>
+                <p className="text-xs text-emerald-300">{t.answered}</p>
               </div>
               <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 p-4 text-center">
                 <AlertCircle className="mx-auto h-5 w-5 text-amber-400" />
                 <p className="mt-1.5 text-2xl font-bold text-white">{unansweredCount}</p>
-                <p className="text-xs text-amber-300">Unanswered</p>
+                <p className="text-xs text-amber-300">{t.unanswered}</p>
               </div>
               <div className="rounded-xl border border-[#FFD43B]/30 bg-[#FFD43B]/10 p-4 text-center">
                 <Flag className="mx-auto h-5 w-5 text-[#FFD43B]" />
                 <p className="mt-1.5 text-2xl font-bold text-white">{flaggedIds.length}</p>
-                <p className="text-xs text-[#FFD43B]">Flagged</p>
+                <p className="text-xs text-[#FFD43B]">{t.flagged}</p>
               </div>
             </div>
 
@@ -158,7 +160,7 @@ export default function ExamSubmitConfirmationPage() {
                 className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-5 py-3 text-sm font-semibold text-gray-200 hover:bg-white/5"
               >
                 <ArrowLeft className="h-4 w-4" />
-                Return to Exam
+                {t.returnToExam}
               </Link>
               <button
                 onClick={confirmSubmit}

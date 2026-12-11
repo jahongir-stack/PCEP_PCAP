@@ -15,12 +15,14 @@ import {
   Play,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
+import { useLanguage } from "@/lib/i18n";
 import { saveNewLocalSession } from "@/lib/local-exam-store";
 
 export default function ExamInstructionsPage() {
   const params = useParams<{ type: string }>();
   const searchParams = useSearchParams();
   const router = useRouter();
+  const { t } = useLanguage();
 
   const rawType = String(params.type || "pcep").toUpperCase();
   const examType = rawType === "PCAP" ? "PCAP" : "PCEP";
@@ -97,7 +99,7 @@ export default function ExamInstructionsPage() {
         {loading ? (
           <div className="flex h-64 items-center justify-center text-gray-400">
             <Loader2 className="h-6 w-6 animate-spin mr-2" />
-            Loading instructions...
+            {t.loadingInstructions}
           </div>
         ) : (
           <motion.div
@@ -202,7 +204,7 @@ export default function ExamInstructionsPage() {
                 href={`/exam/${examType.toLowerCase()}`}
                 className="text-sm text-gray-400 hover:text-white"
               >
-                &larr; Back to Setup
+                &larr; {t.backToSetup}
               </Link>
               <button
                 onClick={handleStartExam}
