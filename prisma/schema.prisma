@@ -1,0 +1,176 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  USER
+  ADMIN
+}
+
+enum ExamType {
+  PCEP
+  PCAP
+}
+
+enum Difficulty {
+  Easy
+  Medium
+  Hard
+}
+
+enum QuestionType {
+  single_choice
+  multiple_choice
+  true_false
+  code_output
+  fill_in_blank
+  matching
+}
+
+enum SessionStatus {
+  IN_PROGRESS
+  COMPLETED
+  TERMINATED
+  TIMED_OUT
+}
+
+model User {
+  id               String        @id @default(cuid())
+  username         String        @unique
+  email            String        @unique
+  passwordHash     String        @map("password_hash")
+  role             UserRole      @default(USER)
+  isActive         Boolean       @default(true) @map("is_active")
+  emailVerified    Boolean       @default(false) @map("email_verified")
+  resetToken       String?       @map("reset_token")
+  resetTokenExpiry DateTime?     @map("reset_token_expiry")
+  createdAt        DateTime      @default(now()) @map("created_at")
+  updatedAt        DateTime      @updatedAt @map("updated_at")
+  examSessions     ExamSession[]
+
+  @@index([email])
+  @@index([role])
+  @@map("users")
+}
+
+model Question {
+  id             String       @id @default(cuid())
+  examType       ExamType     @map("exam_type")
+  topic          String
+  difficulty     Difficulty   @default(Medium)
+  questionType   QuestionType @default(single_choice) @map("question_type")
+  questionText   String       @map("question_text") @db.Text
+  codeSnippet    String?      @map("code_snippet") @db.Text
+  options        Json
+  correctAnswers Json         @map("correct_answers")
+  explanation    String       @db.Text
+  isActive       Boolean      @default(true) @map("is_active")
+  createdAt      DateTime     @default(now()) @map("created_at")
+  updatedAt      DateTime     @updatedAt @map("updated_at")
+  examAnswers    ExamAnswer[]
+
+  @@index([examType, isActive])
+  @@index([examType, topic, difficulty])
+  @@map("questions")
+}
+
+model ExamConfiguration {
+  id                          String   @id @default(cuid())
+  examType                    ExamType @unique @map("exam_type")
+  questionCount               Int      @map("question_count")
+  durationMinutes             Int      @map("duration_minutes")
+  passingScore                Int      @map("passing_score")
+  violationLimit              Int      @default(3) @map("violation_limit")
+  allowedFullscreenExits      Int      @default(2) @map("allowed_fullscreen_exits")
+  allowedTabSwitches          Int      @default(2) @map("allowed_tab_switches")
+  autoSubmitOnViolation       Boolean  @default(true) @map("auto_submit_on_violation")
+  allowQuestionReview         Boolean  @default(true) @map("allow_question_review")
+  showExplanationsAfterSubmit Boolean  @default(true) @map("show_explanations_after_submit")
+  randomizeQuestions          Boolean  @default(true) @map("randomize_questions")
+  randomizeOptions            Boolean  @default(true) @map("randomize_options")
+  selectedTopics              Json?    @map("selected_topics")
+  createdAt                   DateTime @default(now()) @map("created_at")
+  updatedAt                   DateTime @updatedAt @map("updated_at")
+
+  @@map("exam_configurations")
+}
+
+model ExamSession {
+  id                  String            @id @default(cuid())
+  userId              String            @map("user_id")
+  examType            ExamType          @map("exam_type")
+  selectedQuestionIds Json              @map("selected_question_ids")
+  shuffledOptions     Json              @map("shuffled_options")
+  userAnswers         Json              @default("{}") @map("user_answers")
+  flaggedQuestionIds  Json              @default("[]") @map("flagged_question_ids")
+  startedAt           DateTime          @default(now()) @map("started_at")
+  expiresAt           DateTime          @map("expires_at")
+  submittedAt         DateTime?         @map("submitted_at")
+  timeSpent           Int               @default(0) @map("time_spent")
+  score               Int               @default(0)
+  totalQuestions      Int               @default(0) @map("total_questions")
+  percentage          Float             @default(0)
+  status              SessionStatus     @default(IN_PROGRESS)
+  terminationReason   String?           @map("termination_reason")
+  violationCount      Int               @default(0) @map("violation_count")
+  fullscreenExitCount Int               @default(0) @map("fullscreen_exit_count")
+  tabSwitchCount      Int               @default(0) @map("tab_switch_count")
+
+  user             User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  examAnswers      ExamAnswer[]
+  monitoringEvents MonitoringEvent[]
+
+  @@index([userId, status])
+  @@index([examType, startedAt])
+  @@map("exam_sessions")
+}
+
+model ExamAnswer {
+  id              String   @id @default(cuid())
+  examSessionId   String   @map("exam_session_id")
+  questionId      String   @map("question_id")
+  selectedAnswers Json     @map("selected_answers")
+  correctAnswers  Json     @map("correct_answers")
+  isCorrect       Boolean  @map("is_correct")
+  explanation     String   @db.Text
+
+  examSession ExamSession @relation(fields: [examSessionId], references: [id], onDelete: Cascade)
+  question    Question    @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([examSessionId, questionId])
+  @@index([examSessionId])
+  @@map("exam_answers")
+}
+
+model MonitoringEvent {
+  id            String   @id @default(cuid())
+  examSessionId String   @map("exam_session_id")
+  eventType     String   @map("event_type")
+  timestamp     DateTime @default(now())
+  details       String?  @db.Text
+
+  examSession ExamSession @relation(fields: [examSessionId], references: [id], onDelete: Cascade)
+
+  @@index([examSessionId, timestamp])
+  @@map("monitoring_events")
+}
+
+model SiteSetting {
+  id                  String   @id @default("global")
+  websiteTitle        String   @default("PYTHON CERTIFICATION MOCK EXAM") @map("website_title")
+  websiteLogo         String?  @map("website_logo")
+  theme               String   @default("dark")
+  registrationEnabled Boolean  @default(true) @map("registration_enabled")
+  maintenanceMode     Boolean  @default(false) @map("maintenance_mode")
+  examReviewEnabled   Boolean  @default(true) @map("exam_review_enabled")
+  questionVisibility  String   @default("ACTIVE_ONLY") @map("question_visibility")
+  topics              Json     @default("{\"PCEP\":[\"Basic Concepts\",\"Data Types\",\"Control Flow\",\"Data Collections\",\"Functions\",\"Exceptions\"],\"PCAP\":[\"Modules and Packages\",\"Exceptions\",\"Strings\",\"OOP\",\"Miscellaneous\"]}")
+  updatedAt           DateTime @updatedAt @map("updated_at")
+
+  @@map("site_settings")
+}

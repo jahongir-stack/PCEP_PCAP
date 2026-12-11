@@ -1,0 +1,2640 @@
+[
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "A program which is used to transform a source file into an executable binary file is called:",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "an IDE."
+      },
+      {
+        "id": "B",
+        "text": "a compiler."
+      },
+      {
+        "id": "C",
+        "text": "a linker."
+      },
+      {
+        "id": "D",
+        "text": "an interpreter."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "A compiler translates source code into an executable binary file."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which of the following are valid Python variable names? (Select four answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "i_am_a_variable"
+      },
+      {
+        "id": "B",
+        "text": "samplevariable"
+      },
+      {
+        "id": "C",
+        "text": "For"
+      },
+      {
+        "id": "D",
+        "text": "_fun"
+      },
+      {
+        "id": "E",
+        "text": "2nd_class"
+      },
+      {
+        "id": "F",
+        "text": "@home"
+      },
+      {
+        "id": "G",
+        "text": "for"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "i_am_a_variable, samplevariable, For (case-sensitive, so For != for), and _fun are valid identifiers. 2nd_class begins with a digit, @home contains an invalid @ symbol, and for is a reserved keyword."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which of the following identifiers are legal Python variable names? (Select four answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "TRUE"
+      },
+      {
+        "id": "C",
+        "text": "maxValue"
+      },
+      {
+        "id": "D",
+        "text": "securityinspectorsuperintendentsecretagent007"
+      },
+      {
+        "id": "E",
+        "text": "True"
+      },
+      {
+        "id": "F",
+        "text": "&sleep;"
+      },
+      {
+        "id": "G",
+        "text": "365"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "true, TRUE, maxValue, and securityinspectorsuperintendentsecretagent007 are valid variable names. True is a reserved keyword, &sleep; contains invalid symbols (& and ;), and 365 begins with a number."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "a = 5\n# a = a + a\nprint(a)",
+    "options": [
+      {
+        "id": "A",
+        "text": "55"
+      },
+      {
+        "id": "B",
+        "text": "Error message"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "10"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "The a = a + a part of code is commented, and the interpreter ignores this line."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "a = 1# + 5\na = a + a\n# a = a + 1\nprint(a) # Line 4",
+    "options": [
+      {
+        "id": "A",
+        "text": "12"
+      },
+      {
+        "id": "B",
+        "text": "Error message"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "The interpreter ignores the code lines and inline comments preceded by the # symbol, so a starts as 1 and becomes 1 + 1 = 2."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write the complete Python statement to read a floor number as an integer from user input using the prompt \"Enter floor number:\" and store it in variable floor.",
+    "code": "floor = _____(_____(\"Enter floor number:\"))",
+    "options": [],
+    "correct_answers": [
+      "floor = int(input(\"Enter floor number:\"))",
+      "floor = int(input('Enter floor number:'))"
+    ],
+    "explanation": "The only correct answer looks as follows: floor = int(input(\"Enter floor number:\"))"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write the complete print() statement to output 100x120 using width, height, and the sep keyword argument.",
+    "code": "width, height = 100, 120\n# Write the print statement below:",
+    "options": [],
+    "correct_answers": [
+      "print(width, height, sep=\"x\")",
+      "print(width, height, sep='x')"
+    ],
+    "explanation": "The only correct answer looks as follows: print(width, height, sep=\"x\")"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write the complete Python statement to read a password string from the user using input() with the prompt \"Enter password:\" and store it in variable password.",
+    "code": "password = _____(\"Enter password:\")",
+    "options": [],
+    "correct_answers": [
+      "password = input(\"Enter password:\")",
+      "password = input(\"Enter password: \")",
+      "password = input('Enter password:')",
+      "password = input('Enter password: ')"
+    ],
+    "explanation": "The only acceptable answer looks as follows: password = input(\"Enter password:\")"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write the complete Python statement to read an item price as a floating-point number using the prompt \"Enter item price: \" and store it in variable price.",
+    "code": "price = _____(_____(\"Enter item price: \"))",
+    "options": [],
+    "correct_answers": [
+      "price = float(input(\"Enter item price: \"))",
+      "price = float(input(\"Enter item price:\"))",
+      "price = float(input('Enter item price: '))"
+    ],
+    "explanation": "The only acceptable answer looks as follows: price = float(input(\"Enter item price: \"))"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "A process in which the source code is immediately executed without translating it into a machine code is called:",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "debugging."
+      },
+      {
+        "id": "B",
+        "text": "interpretation."
+      },
+      {
+        "id": "C",
+        "text": "linking."
+      },
+      {
+        "id": "D",
+        "text": "compilation."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Interpretation (in the IT/programming sense) is a process in which the source code is executed on-the-fly, and this process is not accompanied by the creation of the machine code."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "A code written in a high-level programming language is called:",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "the ASCII code."
+      },
+      {
+        "id": "B",
+        "text": "a source code."
+      },
+      {
+        "id": "C",
+        "text": "machine code."
+      },
+      {
+        "id": "D",
+        "text": "a binary code."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "A source code is a code written (usually by humans) in a programming language. This code needs either a compiler or an interpreter to be run."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "A syntax is a part of a language definition which describes the rules used to build:",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "the sentences from a set of words."
+      },
+      {
+        "id": "B",
+        "text": "the symbols from a set of dots."
+      },
+      {
+        "id": "C",
+        "text": "the words from a set of symbols."
+      },
+      {
+        "id": "D",
+        "text": "the data from digits."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "A syntax is a set of rules which must be obeyed to build grammatically correct (not necessarily meaningful) sentences in any language."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "type": "matching",
+    "question": "Match each Python literal (\"False\", True, 1_000_000, 1.41421356237) to its corresponding data type.",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\"False\"",
+        "matchTarget": "String"
+      },
+      {
+        "id": "B",
+        "text": "True",
+        "matchTarget": "Boolean"
+      },
+      {
+        "id": "C",
+        "text": "1_000_000",
+        "matchTarget": "Integer"
+      },
+      {
+        "id": "D",
+        "text": "1.41421356237",
+        "matchTarget": "Float"
+      }
+    ],
+    "correct_answers": [
+      "A:String",
+      "B:Boolean",
+      "C:Integer",
+      "D:Float"
+    ],
+    "explanation": "\"False\" is a string despite its contents; True is one of two possible Boolean values; 1_000_000 is an integer (underscores improve readability); 1.41421356237 is a float."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "type": "matching",
+    "question": "Match each Python literal (\"\\\"\", False, -1, -.1) to its corresponding data type.",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\"\\\"\"",
+        "matchTarget": "String"
+      },
+      {
+        "id": "B",
+        "text": "False",
+        "matchTarget": "Boolean"
+      },
+      {
+        "id": "C",
+        "text": "-1",
+        "matchTarget": "Integer"
+      },
+      {
+        "id": "D",
+        "text": "-.1",
+        "matchTarget": "Float"
+      }
+    ],
+    "correct_answers": [
+      "A:String",
+      "B:Boolean",
+      "C:Integer",
+      "D:Float"
+    ],
+    "explanation": "\"\\\"\" is a string of length 1 containing one quotation mark; False is a Boolean value; -1 is an integer equal to minus one; -.1 is a float value equal to minus one tenth."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Operators & Expressions",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Arrange the arithmetic operations (EXPONENTIATION, DIVISION, ADDITION) from highest priority to lowest priority:",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "EXPONENTIATION > DIVISION > ADDITION"
+      },
+      {
+        "id": "B",
+        "text": "DIVISION > EXPONENTIATION > ADDITION"
+      },
+      {
+        "id": "C",
+        "text": "EXPONENTIATION > ADDITION > DIVISION"
+      },
+      {
+        "id": "D",
+        "text": "ADDITION > DIVISION > EXPONENTIATION"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Exponentiation (the power of) has the highest priority; multiplication and two kinds of division are in-between; addition along with subtraction take the lowest position."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Operators & Expressions",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Arrange the arithmetic operations (EXPONENTIATION, MULTIPLICATION, SUBTRACTION) from highest priority to lowest priority:",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "EXPONENTIATION > MULTIPLICATION > SUBTRACTION"
+      },
+      {
+        "id": "B",
+        "text": "MULTIPLICATION > EXPONENTIATION > SUBTRACTION"
+      },
+      {
+        "id": "C",
+        "text": "EXPONENTIATION > SUBTRACTION > MULTIPLICATION"
+      },
+      {
+        "id": "D",
+        "text": "SUBTRACTION > MULTIPLICATION > EXPONENTIATION"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Exponentiation has the highest priority; multiplication and division come next; addition and subtraction have the lowest priority."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Operators & Expressions",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which of the following expressions evaluate to a non-zero result? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "4 / 2 + 2 ** 1"
+      },
+      {
+        "id": "B",
+        "text": "4 / 2 - 2 ** 1"
+      },
+      {
+        "id": "C",
+        "text": "1 // 2 + 3 * 4"
+      },
+      {
+        "id": "D",
+        "text": "1 ** 2 - 4 // 3"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "4 / 2 + 2 ** 1 evaluates to 4.0 (float, since / always produces a float) and 1 // 2 + 3 * 4 evaluates to 12. The other two evaluate to 0.0 and 0."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Operators & Expressions",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which of the following expressions evaluate to zero? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "1 // 3 * 3 ** 0"
+      },
+      {
+        "id": "B",
+        "text": "1 - 2 // 3 + 4"
+      },
+      {
+        "id": "C",
+        "text": "1 ** 2 / 2 // 3"
+      },
+      {
+        "id": "D",
+        "text": "4 - 3 // 2 + 1"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "1 // 3 * 3 ** 0 evaluates to 0 * 1 = 0, and 1 ** 2 / 2 // 3 evaluates to 0.5 // 3 = 0.0. Meanwhile 1 - 2 // 3 + 4 evaluates to 5 and 4 - 3 // 2 + 1 evaluates to 4."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What happens when the user runs the following code?",
+    "code": "power = 1\nwhile power != 10:\n    power *= 2\n    if power == 5:\n        continue\n    print(\"@\", end=\"\")\nelse:\n    print(\"@\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "The program outputs two at signs ( @@@ ) to the screen."
+      },
+      {
+        "id": "B",
+        "text": "The program enters an infinite loop."
+      },
+      {
+        "id": "C",
+        "text": "The program outputs one at sign ( @ ) to the screen."
+      },
+      {
+        "id": "D",
+        "text": "The program outputs three at signs ( @@@ ) to the screen."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "power starts at 1 and doubles on each iteration (2, 4, 8, 16, ...), so it never equals 10 and the while power != 10 condition never becomes False, causing an infinite loop."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Which pair of conditional expressions in the if and elif headers makes the code output ## to the screen?",
+    "code": "shift = 1 + 2 * 3\nif _____:\n    print(\"#\")\nelif _____:\n    print(\"##\")\nelse:\n    print(\"###\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "if shift < 0: and elif shift > 2:"
+      },
+      {
+        "id": "B",
+        "text": "if shift > 2: and elif shift < 0:"
+      },
+      {
+        "id": "C",
+        "text": "if shift =< 2: and elif shift > 2:"
+      },
+      {
+        "id": "D",
+        "text": "if shift = 2: and elif shift < 0:"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "shift is assigned 1 + 2 * 3 = 7. With if shift < 0: (False) and elif shift > 2: (True), the program prints ##. Note that =< and = are invalid comparison operators in Python."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write the Python conditional header that guarantees a statement is executed when the places_occupied variable is greater than 0.",
+    "code": "# Available tokens: :  0  if  places_occupied  >",
+    "options": [],
+    "correct_answers": [
+      "if places_occupied > 0:",
+      "if places_occupied>0:"
+    ],
+    "explanation": "The valid Python conditional header is: if places_occupied > 0:"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Which of the following functions cannot be invoked with one argument?",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "def one(level=100):\n    pass"
+      },
+      {
+        "id": "B",
+        "text": "def four():\n    pass"
+      },
+      {
+        "id": "C",
+        "text": "def three(level, size = 0):\n    pass"
+      },
+      {
+        "id": "D",
+        "text": "def two(level):\n    pass"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "The only number of arguments def four(): can accept is zero – this can be deduced from the empty parentheses."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "A user-defined function is invoked twice in the following line of code. What do you call the argument passing techniques which have been used here? (Select two answers.)",
+    "code": "result = function(function(parameter=0))",
+    "options": [
+      {
+        "id": "A",
+        "text": "positional"
+      },
+      {
+        "id": "B",
+        "text": "indicatory"
+      },
+      {
+        "id": "C",
+        "text": "reference"
+      },
+      {
+        "id": "D",
+        "text": "keyword"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "The outer function invocation uses positional passing, while the inner invocation (parameter=0) uses keyword passing."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected result of the following code?",
+    "code": "def sample(value):\n    return total + value\n\ntotal = 0\nnew_total = sample()\nnew_total = sample(total)\nprint(total)",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "The code is erroneous and cannot be run."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "sample() is called without its required positional argument value, raising a TypeError (and the function also references total)."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected result of running the following code?",
+    "code": "def process(data):\n    data[1] = 2\n    return data[-2]\n\nmeasurements = [0 for i in range(3)]\nprocess(measurements)\nprint(measurements[-2])",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code raises an unhandled exception."
+      },
+      {
+        "id": "B",
+        "text": "The code prints 2."
+      },
+      {
+        "id": "C",
+        "text": "The code prints 1."
+      },
+      {
+        "id": "D",
+        "text": "The code prints 0."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "The process() function mutates the second element of the passed list in place (data[1] = 2), so measurements becomes [0, 2, 0] and measurements[-2] is 2."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "What is false about exceptions in Python? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "The code put inside the try branch may not be fully executed."
+      },
+      {
+        "id": "B",
+        "text": "More than one except branch can be executed when an exception is raised."
+      },
+      {
+        "id": "C",
+        "text": "If any of the raised exceptions remains unhandled, program execution is terminated and an error message is printed."
+      },
+      {
+        "id": "D",
+        "text": "Any code put inside the try branch is always fully executed."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "At most one except branch is executed when an exception is raised, and code inside the try branch stops executing at the point where an exception occurs."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "others = -1\nfor i in range(1, 3):\n    for j in range(1, 2):\n        if i == j:\n            others += 1\n        else:\n            others += 1\nprint(others)",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "The code outputs nothing."
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "The outer loop runs for i = 1, 2 and the inner loop runs for j = 1 (2 iterations total). In both branches others is incremented by 1, so -1 + 1 + 1 = 1."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "def combine(width, height=10, depth=0, is_3D=False):\n    return [is_3D, width, height, depth]\n\nprint(combine(height = 1, width = 2)[3])",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "The code raises an unhandled exception."
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "1"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "height=1 and width=2 are set during invocation; depth=0 and is_3D=False retain their default values. The function returns [False, 2, 1, 0], and index [3] is 0."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "def walk(top):\n    if top == 0:\n        return 0\n    return top + walk(top - 1)\n\nprint(walk(2))",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "walk(2) returns 2 + walk(1), walk(1) returns 1 + walk(0), and walk(0) returns 0. Consequently, the final result is 2 + 1 + 0 = 3."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "try:\n    character = \"ABC\"[3]\nexcept IndexError:\n    print(\"Mishit\")\nexcept:\n    print(\"Failure\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mishit"
+      },
+      {
+        "id": "B",
+        "text": "Failure"
+      },
+      {
+        "id": "C",
+        "text": "ABC"
+      },
+      {
+        "id": "D",
+        "text": "The code raises an unhandled IndexError."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "\"ABC\"[3] raises an IndexError, which is caught by the specific except IndexError: branch, printing Mishit. Only one except branch executes."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "What is true about tuples? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "The .append() method can be used to extend any tuple."
+      },
+      {
+        "id": "B",
+        "text": "The del keyword can be applied to a single tuple element in order to remove it."
+      },
+      {
+        "id": "C",
+        "text": "You can use indexing in order to get any tuple's element."
+      },
+      {
+        "id": "D",
+        "text": "Tuples are immutable, which means that you're not allowed to change their contents."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "Tuples support indexing like lists, and immutability is the key difference between tuples and lists. Tuples do not have .append(), and del cannot remove a single element from a tuple."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "What is true about tuples? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "All tuple elements must be of the same type."
+      },
+      {
+        "id": "B",
+        "text": "The phrase tuple() can be used to produce an empty tuple."
+      },
+      {
+        "id": "C",
+        "text": "The + operator can be applied to tuples and means concatenation."
+      },
+      {
+        "id": "D",
+        "text": "The phrase (1) describes a one-element tuple."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "tuple() (or ()) produces an empty tuple, and + concatenates tuples (e.g., (1,) + (2,) evaluates to (1, 2)). Note that (1) is an integer; a one-element tuple requires a trailing comma: (1,)."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected result of the following code?",
+    "code": "answers = (True, True, False)\nselection = answers[3:]\npoints = 0\nfor answer in selection[-2:]:\n    if answer:\n        points += 1\nprint(points)",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "1"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "selection = answers[3:] creates a zero-element slice (empty tuple) because index 3 is past the end. selection[-2:] remains empty, so points stays 0."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected result of the following code?",
+    "code": "answers = (True, False, True)\nselection = answers[2:]\npoints = 0\nfor answer in selection[-1:]:\n    if answer:\n        points += 1\nprint(points)",
+    "options": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "1"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "selection = answers[2:] creates a one-element slice containing (True,). selection[-1:] is still (True,), so points is incremented once and prints 1."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Assuming that a Pepperoni Pizza costs $2.99, write a valid Python line of code that creates a pizzeria's menu entry within the pizza_menu dictionary (with \"Pepperoni Pizza\" as the key).",
+    "code": "# Available tokens: pizza_menu  =  {  \"Pepperoni Pizza\"  :  2.99  }",
+    "options": [],
+    "correct_answers": [
+      "pizza_menu = {\"Pepperoni Pizza\": 2.99}",
+      "pizza_menu = {\"Pepperoni Pizza\":2.99}",
+      "pizza_menu = {'Pepperoni Pizza': 2.99}",
+      "pizza_menu = {'Pepperoni Pizza':2.99}"
+    ],
+    "explanation": "Initiating a new dictionary uses curly braces with key:value pairs: pizza_menu = {\"Pepperoni Pizza\": 2.99}"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Assuming that the pizza_menu dictionary contains pizza:price pairs, write a valid Python line of code that retrieves the Margherita Pizza price and assigns it to the charge variable.",
+    "code": "# Available tokens: charge  =  pizza_menu  [  \"Margherita Pizza\"  ]",
+    "options": [],
+    "correct_answers": [
+      "charge = pizza_menu[\"Margherita Pizza\"]",
+      "charge = pizza_menu['Margherita Pizza']"
+    ],
+    "explanation": "Retrieving a value from a dictionary uses square brackets with the string key: charge = pizza_menu[\"Margherita Pizza\"]"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "train_speed = {\"FlyingScotsman\": 201, \"TGV\": 320, \"Shinkansen\": 320}\n\nfor train in train_speed:\n    print(train[0], end=\"\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code is erroneous and cannot be run."
+      },
+      {
+        "id": "B",
+        "text": "FTS"
+      },
+      {
+        "id": "C",
+        "text": "233"
+      },
+      {
+        "id": "D",
+        "text": "FlyingScotsmanTGVShinkansen"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Iterating through a dictionary iterates over its keys. train[0] retrieves the first character of each key, printing FTS."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "train_speed = {\"FlyingScotsman\": 201, \"TGV\": 320, \"Shinkansen\": 320}\n\nfor train in train_speed.values():\n    print(str(train)[0], end=\"\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "FTS"
+      },
+      {
+        "id": "B",
+        "text": "233"
+      },
+      {
+        "id": "C",
+        "text": "201320320"
+      },
+      {
+        "id": "D",
+        "text": "The code is erroneous and cannot be run."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "The .values() method returns the dictionary values (keys are ignored), and str(train)[0] retrieves the first character of each value's string representation, printing 233."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "planets = 1 + 1 // 2 * 3\nif planets > 0:\n    print(\"#\")\nelif planets > 1:\n    print(\"##\")\nelse:\n    print(\"###\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "#"
+      },
+      {
+        "id": "B",
+        "text": "##"
+      },
+      {
+        "id": "C",
+        "text": "The code produces no output."
+      },
+      {
+        "id": "D",
+        "text": "###"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "1 // 2 evaluates to 0, so planets = 1 + 0 * 3 = 1. Since planets > 0 is True, the if branch executes and prints #."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write a Python for-loop header using the provided tokens so the loop body executes with the counter variable going through the values 0, 2, and 4 (in that order).",
+    "code": "# Available tokens: (  5,  0,  counter  for  ):  in  range  2",
+    "options": [],
+    "correct_answers": [
+      "for counter in range(0, 5, 2):",
+      "for counter in range(0,5,2):"
+    ],
+    "explanation": "range(0, 5, 2) generates 0, 2, and 4 (stopping before 5 with a step of 2): for counter in range(0, 5, 2):"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "How many asterisks ( * ) does the code output to the screen?",
+    "code": "torque = 1\nwhile torque < 2:\n    torque *= 2\n    print(\"*\", end=\"\")\nelse:\n    print(\"*\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "two"
+      },
+      {
+        "id": "B",
+        "text": "one"
+      },
+      {
+        "id": "C",
+        "text": "three"
+      },
+      {
+        "id": "D",
+        "text": "zero (the code outputs nothing)"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "The while body runs once (torque becomes 2, printing one *), and then the else branch runs when the condition becomes False, printing a second *."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What happens when the user runs the following code?",
+    "code": "angle = 1\nfor i in range(2, 5):\n    if 2 * i > 4:\n        angle += 1\nelse:\n    angle -= 1\nprint(angle)",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code outputs 1."
+      },
+      {
+        "id": "B",
+        "text": "The code enters an infinite loop."
+      },
+      {
+        "id": "C",
+        "text": "The code outputs 3."
+      },
+      {
+        "id": "D",
+        "text": "The code outputs 2."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "For i = 2, 3, 4: 2*i > 4 is True for i=3 and i=4, so angle increases from 1 to 3. After the for loop finishes normally, its else branch runs once (angle -= 1), leaving angle = 2."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "def combine(width, height=10, depth=0, is_3D=False):\n    if is_3D:\n        return [is_3D, width, height, depth]\n\nprint(combine(2)[0])",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code raises an unhandled exception."
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "1"
+      },
+      {
+        "id": "D",
+        "text": "0"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Since is_3D defaults to False, the if branch is skipped and combine(2) implicitly returns None. Indexing None[0] raises a TypeError."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected result of the following code?",
+    "code": "def sample(value):\n    return total - value\n\ntotal = 4\ntotal = sample(2)\ntotal = sample(1)\nprint(total)",
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "The code is erroneous and cannot be run."
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "1"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Initially total is 4. sample(2) returns 4 - 2 = 2, updating total to 2. Then sample(1) returns 2 - 1 = 1, so print(total) outputs 1."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Which pair of headers completes the code so that it prints Did you ever! to the screen?",
+    "code": "_____\n    rate = 25.5 / 0.0\n_____\n    print(\"Did you ever!\")\nexcept:\n    print(\"Ever!\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "try: and except ZeroDivisionError:"
+      },
+      {
+        "id": "B",
+        "text": "try: and except KeyError:"
+      },
+      {
+        "id": "C",
+        "text": "except ZeroDivisionError: and try:"
+      },
+      {
+        "id": "D",
+        "text": "except KeyError: and try:"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "25.5 / 0.0 raises a ZeroDivisionError inside the try: block, which is caught by except ZeroDivisionError: to print Did you ever!."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Assuming that the following assignment has been successfully executed, which of the following expressions evaluate to True? (Select two expressions.)",
+    "code": "the_data = ['data', -1, 2.718281828459]",
+    "options": [
+      {
+        "id": "A",
+        "text": "'data' in the_data"
+      },
+      {
+        "id": "B",
+        "text": "the_data[1] not in the_data"
+      },
+      {
+        "id": "C",
+        "text": "int(the_data[2]) == len(the_data)"
+      },
+      {
+        "id": "D",
+        "text": "the_data.index(-1) > 0"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "'data' is the first element of the_data (True), and -1 is at index 1 which is > 0 (True). int(the_data[2]) is 2 while len(the_data) is 3, and the_data[1] is in the_data."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What happens when the user runs the following code?",
+    "code": "angle = -1\nfor i in range(-1, 1):\n    if 2 * i < 4:\n        angle += 1\nelse:\n    angle += 2\nprint(angle)",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code enters an infinite loop."
+      },
+      {
+        "id": "B",
+        "text": "The code outputs 3."
+      },
+      {
+        "id": "C",
+        "text": "The code outputs 1."
+      },
+      {
+        "id": "D",
+        "text": "The code outputs 2."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "range(-1, 1) yields -1 and 0. Both satisfy 2 * i < 4, incrementing angle twice (-1 -> 0 -> 1). Then the for-else branch runs once, adding 2 to make angle = 3."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Assuming that the following assignment has been successfully executed, select the expressions which will not raise any exception. (Select two expressions.)",
+    "code": "numbers = [1, 0.5, 0.25, 0.125]",
+    "options": [
+      {
+        "id": "A",
+        "text": "numbers[numbers[0]]"
+      },
+      {
+        "id": "B",
+        "text": "numbers[numbers[1]]"
+      },
+      {
+        "id": "C",
+        "text": "numbers[-10]"
+      },
+      {
+        "id": "D",
+        "text": "numbers[0:4]"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "numbers[0] is 1 (an int), so numbers[numbers[0]] evaluates to 0.5 without error, and numbers[0:4] is a valid slice. numbers[numbers[1]] uses float 0.5 as an index (TypeError), and numbers[-10] is out of range (IndexError)."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "train_speed = {\"FlyingScotsman\": 201, \"TGV\": 320, \"Shinkansen\": 320}\n\nfor train in train_speed.items():\n    print(train[0], end=\"\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "FlyingScotsmanTGVShinkansen"
+      },
+      {
+        "id": "B",
+        "text": "FTS"
+      },
+      {
+        "id": "C",
+        "text": "233"
+      },
+      {
+        "id": "D",
+        "text": "The code is erroneous and cannot be run."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": ".items() returns (key, value) tuples, so train[0] is the full key string for each entry, printing FlyingScotsmanTGVShinkansen."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Assuming that the pizza_menu dictionary contains pizza:price pairs, write a valid Python line of code which adds Prosciutto Pizza at $1.39 to the dictionary.",
+    "code": "# Available tokens: ]  pizza_menu  \"Prosciutto Pizza\"  [  1.39  =",
+    "options": [],
+    "correct_answers": [
+      "pizza_menu[\"Prosciutto Pizza\"] = 1.39",
+      "pizza_menu['Prosciutto Pizza'] = 1.39"
+    ],
+    "explanation": "Adding or updating a key-value pair in a dictionary uses subscript assignment: pizza_menu[\"Prosciutto Pizza\"] = 1.39"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "list_one = [1,2]\nlist_two = list_one[:]\nlist_two.append(3)\nprint(list_one[-1] + list_two[-1])",
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "The code raises an exception and outputs nothing."
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "6"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "list_two = list_one[:] creates a separate copy of list_one. Appending 3 changes list_two to [1, 2, 3] while list_one stays [1, 2], so list_one[-1] + list_two[-1] = 2 + 3 = 5."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "What is true about tuples? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Tuples are immutable, which means that you're not allowed to change their contents."
+      },
+      {
+        "id": "B",
+        "text": "The + operator can be applied to tuples and means concatenation."
+      },
+      {
+        "id": "C",
+        "text": "All tuple elements must be of the same type."
+      },
+      {
+        "id": "D",
+        "text": "The del keyword can be applied to a single tuple element in order to remove it."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "Tuples are immutable and support concatenation with the + operator. Elements can be of different types, and del cannot remove a single element from a tuple."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected result of the following code?",
+    "code": "answers = (False, True, True)\nselection = answers[:]\npoints = 0\nfor answer in selection[1:]:\n    if answer:\n        points += 1\nprint(points)",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "selection is (False, True, True) and selection[1:] is (True, True). Both elements are truthy, so points is incremented twice and prints 2."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Assuming that the following assignment has been successfully executed, which of the following expressions evaluate to False? (Select two expressions.)",
+    "code": "the_data = [True, 3.1415, -2]",
+    "options": [
+      {
+        "id": "A",
+        "text": "the_data.index(-2) not in the_data"
+      },
+      {
+        "id": "B",
+        "text": "the_data.index(the_data[-1]) == 0"
+      },
+      {
+        "id": "C",
+        "text": "len(the_data[0:2]) == 0"
+      },
+      {
+        "id": "D",
+        "text": "-2 in the_data[2:4]"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "the_data.index(the_data[-1]) is the_data.index(-2) == 2 (not 0), so B is False. len(the_data[0:2]) is 2 (not 0), so C is False."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "What is true about exceptions in Python? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "An unhandled exception causes the program to terminate."
+      },
+      {
+        "id": "B",
+        "text": "If any of the raised exceptions remains unhandled, an error message is printed, and program execution continues."
+      },
+      {
+        "id": "C",
+        "text": "The code put inside the try branch may not be fully executed."
+      },
+      {
+        "id": "D",
+        "text": "IndexError may be raised when you try to access a nonexistent dictionary element."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "An unhandled exception terminates program execution, and code inside a try block stops at the statement that raises an exception. Accessing a nonexistent dictionary key raises KeyError, not IndexError."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which of the following sentences are true? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "A function declaration may be located anywhere inside the source code."
+      },
+      {
+        "id": "B",
+        "text": "A function cannot invoke itself."
+      },
+      {
+        "id": "C",
+        "text": "It's technically possible to name a variable using an already existing function name, but it will shadow that function."
+      },
+      {
+        "id": "D",
+        "text": "When a function body contains no return expression statement, the function returns None implicitly."
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "Naming a variable after an existing function shadows that function, and functions without a return expression implicitly return None. Functions must be defined before they are called, and recursive functions can invoke themselves."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Which of the following functions can be invoked with three arguments?",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "def three(x, y=0):\n    pass"
+      },
+      {
+        "id": "B",
+        "text": "def one(x, y, z, v=0):\n    pass"
+      },
+      {
+        "id": "C",
+        "text": "def four():\n    pass"
+      },
+      {
+        "id": "D",
+        "text": "def two(speed, altitude):\n    pass"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "def one(x, y, z, v=0): has three required parameters and one optional parameter with a default value, so it can be invoked with 3 or 4 arguments."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "list_one = [1,2]\nlist_two = list_one\nlist_two.append(3)\nprint(list_one[-1])",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "The code raises an exception and outputs nothing."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "list_two = list_one assigns a reference to the same list object (no slice/copy was made), so appending 3 to list_two also updates list_one, making list_one[-1] equal to 3."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Assuming that the following assignment has been successfully executed, select the expressions which will not raise any exception. (Select two expressions.)",
+    "code": "numbers = [4, 3, 2, 1]",
+    "options": [
+      {
+        "id": "A",
+        "text": "numbers[numbers[3]]"
+      },
+      {
+        "id": "B",
+        "text": "numbers[4]"
+      },
+      {
+        "id": "C",
+        "text": "numbers[3:5]"
+      },
+      {
+        "id": "D",
+        "text": "numbers[numbers[0]]"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "numbers[numbers[3]] is numbers[1] which evaluates to 3 without error, and numbers[3:5] produces the one-element slice [1]. Both numbers[4] and numbers[numbers[0]] (which is numbers[4]) raise IndexError."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "type": "matching",
+    "question": "Match each Python literal (\"'\", False, -1_999, -1.999) to its corresponding data type.",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\"'\"",
+        "matchTarget": "String"
+      },
+      {
+        "id": "B",
+        "text": "False",
+        "matchTarget": "Boolean"
+      },
+      {
+        "id": "C",
+        "text": "-1_999",
+        "matchTarget": "Integer"
+      },
+      {
+        "id": "D",
+        "text": "-1.999",
+        "matchTarget": "Float"
+      }
+    ],
+    "correct_answers": [
+      "A:String",
+      "B:Boolean",
+      "C:Integer",
+      "D:Float"
+    ],
+    "explanation": "\"'\" is a string, False is a Boolean, -1_999 is an integer literal with an underscore separator, and -1.999 is a float."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Operators & Expressions",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which of the following expressions evaluate to a zero result? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "1 // 3 * 3 ** 0"
+      },
+      {
+        "id": "B",
+        "text": "1 ** 2 - 4 // 3"
+      },
+      {
+        "id": "C",
+        "text": "4 - 3 // 2 + 1"
+      },
+      {
+        "id": "D",
+        "text": "4 / 2 + 2 ** 1"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "1 // 3 * 3 ** 0 = 0 * 1 = 0, and 1 ** 2 - 4 // 3 = 1 - 1 = 0. Meanwhile 4 - 3 // 2 + 1 = 4 and 4 / 2 + 2 ** 1 = 4.0."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write the complete Python statement to ask the user for a float value using the prompt \"Enter speed in knots:\" and assign it to the velocity variable.",
+    "code": "velocity = _____(_____(\"Enter speed in knots:\"))",
+    "options": [],
+    "correct_answers": [
+      "velocity = float(input(\"Enter speed in knots:\"))",
+      "velocity = float(input('Enter speed in knots:'))"
+    ],
+    "explanation": "input() returns a string, which is converted to a floating-point number using float(): velocity = float(input(\"Enter speed in knots:\"))"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "A binary code consists of:",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "a sequence of bits which encodes machine instructions."
+      },
+      {
+        "id": "B",
+        "text": "a list of keywords."
+      },
+      {
+        "id": "C",
+        "text": "a set of a certain alphabet symbols."
+      },
+      {
+        "id": "D",
+        "text": "a sequence of ASCII characters."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Machine/binary code is a sequence of bits (0s and 1s) representing machine instructions directly executed by the CPU."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "To run the code given as a source file whose name has the .py extension, you need to have:",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "an MS Windows computer."
+      },
+      {
+        "id": "B",
+        "text": "a Python editor."
+      },
+      {
+        "id": "C",
+        "text": "a Python interpreter."
+      },
+      {
+        "id": "D",
+        "text": "a Python compiler."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Python is an interpreted language, so executing a .py source file requires a Python interpreter."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "others = 1\nfor i in range(2, 4):\n    for j in range(-1, 2):\n        if i == j:\n            others += 1\n        else:\n            break\nprint(others)",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code outputs nothing."
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "3"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "i takes values 2 and 3, while j starts at -1. Because i == j is False on the first inner iteration in both cases, break exits the inner loop immediately, leaving others = 1."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected result of running the following code?",
+    "code": "def process(data):\n    data = 2\n    return data\n\nmeasurements = [0 for i in range(3)]\nresult = process(measurements)\nprint(result[-2])",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code prints 2."
+      },
+      {
+        "id": "B",
+        "text": "The code prints 0."
+      },
+      {
+        "id": "C",
+        "text": "The code raises an unhandled exception."
+      },
+      {
+        "id": "D",
+        "text": "The code prints 1."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "process() returns the integer 2, so result is 2. Evaluating result[-2] attempts to index an int, raising a TypeError."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "def walk(top):\n    if top == 0:\n        return 0\n    else:\n        return top * walk(top - 1)\n\nprint(walk(2))",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "0"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "walk(2) computes 2 * walk(1) = 2 * (1 * walk(0)) = 2 * 1 * 0 = 0."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What happens when the user runs the following code?",
+    "code": "power = 2\nwhile power < 5:\n    power += 1\n    if power == 3:\n        continue\n    print(\"@\", end=\"\")\nelse:\n    print(\"@\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "The program outputs two at signs ( @@ ) to the screen."
+      },
+      {
+        "id": "B",
+        "text": "The program outputs one at sign ( @ ) to the screen."
+      },
+      {
+        "id": "C",
+        "text": "The program enters an infinite loop."
+      },
+      {
+        "id": "D",
+        "text": "The program outputs three at signs ( @@@ ) to the screen."
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "When power becomes 3, continue skips printing. When power becomes 4 and 5, @ is printed twice. Then power < 5 becomes False and the else branch prints a third @, giving @@@."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "planets = 1 + 2 * 3 // 4\nif planets < 0:\n    print(\"#\")\nelif planets > 2:\n    print(\"##\")\nelse:\n    print(\"###\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "##"
+      },
+      {
+        "id": "B",
+        "text": "The code produces no output."
+      },
+      {
+        "id": "C",
+        "text": "###"
+      },
+      {
+        "id": "D",
+        "text": "#"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "2 * 3 // 4 evaluates to 6 // 4 = 1, so planets = 1 + 1 = 2. Neither planets < 0 nor planets > 2 is True, so the else branch prints ###."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Which pair of conditional expressions completes the two elif headers so that the code outputs ### to the screen?",
+    "code": "shift = 5 - 4 * 2\nif shift > 0 :\n    print(\"#\")\nelif _____ :\n    print(\"##\")\nelif _____ :\n    print(\"###\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "elif shift == 0: and elif shift < 0:"
+      },
+      {
+        "id": "B",
+        "text": "elif shift < 0: and elif shift == 0:"
+      },
+      {
+        "id": "C",
+        "text": "elif shift = 0: and elif shift < 0:"
+      },
+      {
+        "id": "D",
+        "text": "elif shift =/= 0: and elif shift < 0:"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "shift evaluates to 5 - 8 = -3. With elif shift == 0: (False) followed by elif shift < 0: (True), the program prints ###. Note that = and =/= are invalid comparison operators."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write the complete Python statement to ask the user for an integer value using the prompt \"Enter major version number:\" and assign it to the version variable.",
+    "code": "version = _____(_____(\"Enter major version number:\"))",
+    "options": [],
+    "correct_answers": [
+      "version = int(input(\"Enter major version number:\"))",
+      "version = int(input('Enter major version number:'))"
+    ],
+    "explanation": "input() reads a string from the user, and int() converts it to an integer: version = int(input(\"Enter major version number:\"))"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write a Python for-loop header using the provided tokens so the loop body executes with the number variable going through the values -3, -2, and -1 (in that order).",
+    "code": "# Available tokens: for  number  in  range  (  -3,  0,  1  ):",
+    "options": [],
+    "correct_answers": [
+      "for number in range(-3, 0, 1):",
+      "for number in range(-3,0,1):"
+    ],
+    "explanation": "range(-3, 0, 1) generates -3, -2, and -1 (stopping before 0 with a step of 1): for number in range(-3, 0, 1):"
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "How many asterisks ( * ) does the code output to the screen?",
+    "code": "torque = 0\nwhile torque != 0:\n    torque //= 2\n    print(\"*\", end=\"\")\nelse:\n    print(\"*\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "one"
+      },
+      {
+        "id": "B",
+        "text": "two"
+      },
+      {
+        "id": "C",
+        "text": "zero (the code outputs nothing)"
+      },
+      {
+        "id": "D",
+        "text": "three"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "As the while loop's condition (torque != 0) is initially not satisfied, the one and only asterisk is printed by the else: branch."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Which pair of headers completes the code so that it prints Not a number to the screen?",
+    "code": "_____\n    width = float('width')\n_____\n    print(\"Not a number\")\nexcept:\n    print(\"Bad luck\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "try: and except ValueError:"
+      },
+      {
+        "id": "B",
+        "text": "try: and except:"
+      },
+      {
+        "id": "C",
+        "text": "except ValueError: and try:"
+      },
+      {
+        "id": "D",
+        "text": "except: and try:"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "float('width') raises a ValueError inside the try: block, which is caught by except ValueError: to print Not a number."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected result of the following code?",
+    "code": "def sample(value):\n    return value + value\n\nx = sample(value = 1)\ny = sample(x)\nprint(y)",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "The code is erroneous and cannot be run."
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "The function returns its argument doubled. Although each of the invocations makes use of different argument passing techniques, the effect remains the same and this is why the initial argument value equal to 1 turns into 4."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Which of the following functions can be invoked with one argument?",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "def one(zeroes=0):\n    pass"
+      },
+      {
+        "id": "B",
+        "text": "def four():\n    pass"
+      },
+      {
+        "id": "C",
+        "text": "def two(first, second):\n    pass"
+      },
+      {
+        "id": "D",
+        "text": "def three(vertex_1, vertex_2, vertex_3 = 0):\n    pass"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "def one(zeroes=0): has one optional parameter with a default value, so it can be invoked with one argument (or zero arguments)."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which of the following snippets correctly define a function? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "def 0_effects(parameter):\n    return parameter + 0"
+      },
+      {
+        "id": "B",
+        "text": "def no_operation(parameter):\n    return parameter"
+      },
+      {
+        "id": "C",
+        "text": "def do_not_touch:\n    parameter *= 1"
+      },
+      {
+        "id": "D",
+        "text": "def do_eval(parameter):\n    variable = parameter\n    return variable"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "no_operation and do_eval use valid function names and parentheses. 0_effects starts with a digit (SyntaxError), and do_not_touch is missing parentheses."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "What is true about exceptions in Python? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "IndexError may be raised when you try to access a nonexistent list element."
+      },
+      {
+        "id": "B",
+        "text": "Slicing a list can raise an exception."
+      },
+      {
+        "id": "C",
+        "text": "An unhandled exception causes the program to terminate."
+      },
+      {
+        "id": "D",
+        "text": "IndexError may be raised when you try to access a nonexistent dictionary key."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "Indexing a nonexistent list element raises IndexError, and an unhandled exception terminates the program. Slicing out of bounds does not raise an exception, and missing dictionary keys raise KeyError."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected result of running the following code?",
+    "code": "def process(data):\n    data = [1, 2, 3]\n    return data[-2]\n\nmeasurements = [0 for i in range(3)]\nprocess(measurements)\nprint(measurements[-2])",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code raises an unhandled exception."
+      },
+      {
+        "id": "B",
+        "text": "The code prints 1."
+      },
+      {
+        "id": "C",
+        "text": "The code prints 0."
+      },
+      {
+        "id": "D",
+        "text": "The code prints 2."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Reassigning the parameter data inside process() only rebinds the local variable; it does not modify the global measurements list, which still contains [0, 0, 0]. Therefore measurements[-2] is 0."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "def combine(width, height=2, depth=0, is_3D=False):\n    return (is_3D, width, height, depth)\n\nprint(combine(1)[2])",
+    "options": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "The code raises an unhandled exception."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "width receives 1 positionally, while height=2, depth=0, and is_3D=False keep their defaults. The returned tuple is (False, 1, 2, 0), and index [2] is 2."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "def walk(stop, start=1):\n    print(start, end=\" \")\n    if start + 1 < stop:\n        walk(stop, start + 1)\n\nwalk(3)",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 2"
+      },
+      {
+        "id": "B",
+        "text": "0 1 2 3"
+      },
+      {
+        "id": "C",
+        "text": "1 2 3"
+      },
+      {
+        "id": "D",
+        "text": "2 3"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "walk(3) starts with start=1, prints 1, and since 1 + 1 < 3 is True, calls walk(3, 2), which prints 2. Since 2 + 1 < 3 is False, recursion stops. Output is 1 2."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Assuming that the following assignment has been successfully executed, which of the following expressions evaluate to False? (Select two expressions.)",
+    "code": "the_data = [0, .0, True]",
+    "options": [
+      {
+        "id": "A",
+        "text": "len(the_data) == the_data[0]"
+      },
+      {
+        "id": "B",
+        "text": "the_data.index(True) == 0"
+      },
+      {
+        "id": "C",
+        "text": "0.0 in the_data"
+      },
+      {
+        "id": "D",
+        "text": "len(sorted(the_data)) == len(the_data)"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "len(the_data) is 3 while the_data[0] is 0, so 3 == 0 is False. Also, the_data.index(True) returns 2 (not 0), so 2 == 0 is False. Meanwhile, 0.0 in the_data is True and len(sorted(the_data)) == len(the_data) is True."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "list_one = [1,2]\nlist_two = list_one[:]\nlist_two.append(3)\nprint(list_one[-1])",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "1"
+      },
+      {
+        "id": "D",
+        "text": "The code raises an exception and outputs nothing."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "list_two = list_one[:] creates a separate copy of list_one. Appending 3 to list_two does not affect list_one, so list_one[-1] is 2."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write the Python conditional header that guarantees a statement is executed when the discount variable is less than or equal to 15.0.",
+    "code": "# Available tokens: <=  discount  :  15.0  if",
+    "options": [],
+    "correct_answers": [
+      "if discount <= 15.0:"
+    ],
+    "explanation": "The conditional header if discount <= 15.0: checks whether discount is less than or equal to 15.0."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "planets = 4 - 3 // 2 + -1\nif planets < 0:\n    print(\"#\")\nelif planets >= 2:\n    print(\"##\")\nelse:\n    print(\"###\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "#"
+      },
+      {
+        "id": "B",
+        "text": "###"
+      },
+      {
+        "id": "C",
+        "text": "The code produces no output."
+      },
+      {
+        "id": "D",
+        "text": "##"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "4 - 3 // 2 + -1 evaluates to 4 - 1 - 1 = 2. Since 2 < 0 is False and 2 >= 2 is True, the elif branch prints ##."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Which pair of conditional expressions in the if and elif headers makes the code output # to the screen?",
+    "code": "shift = 3 // 2 - 2\nif _____:\n    print(\"#\")\nelif _____:\n    print(\"##\")\nelse:\n    print(\"###\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "shift <= 0 and shift >= 2"
+      },
+      {
+        "id": "B",
+        "text": "shift >= 2 and shift <= 0"
+      },
+      {
+        "id": "C",
+        "text": "shift = 0 and shift <= 0"
+      },
+      {
+        "id": "D",
+        "text": "shift => 0 and shift >= 2"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "shift = 3 // 2 - 2 evaluates to 1 - 2 = -1. Placing shift <= 0 in the if header directs execution to print(\"#\"). Note that shift = 0 and shift => 0 are invalid syntax."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "How many asterisks ( * ) does the code output to the screen?",
+    "code": "torque = 5\nwhile torque > 0:\n    torque -= 3\n    print(\"*\", end=\"\")\nelse:\n    print(\"*\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "three"
+      },
+      {
+        "id": "B",
+        "text": "zero (the code outputs nothing)"
+      },
+      {
+        "id": "C",
+        "text": "one"
+      },
+      {
+        "id": "D",
+        "text": "two"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "torque starts at 5, becomes 2 (prints 1st *), then -1 (prints 2nd *). When torque > 0 becomes False, the else branch prints the 3rd *."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What happens when the user runs the following code?",
+    "code": "power = 1\nwhile power < 5:\n    power += 1\n    print(\"@\", end=\"\")\n    if power == 3:\n        break\nelse:\n    print(\"@\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "The program outputs two at signs ( @@ ) to the screen."
+      },
+      {
+        "id": "B",
+        "text": "The program enters an infinite loop."
+      },
+      {
+        "id": "C",
+        "text": "The program outputs three at signs ( @@@ ) to the screen."
+      },
+      {
+        "id": "D",
+        "text": "The program outputs one at sign ( @ ) to the screen."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "power becomes 2 (prints 1st @), then becomes 3 (prints 2nd @) and hits break, which terminates the loop and skips the else branch. Two @ signs are printed."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Write a Python for-loop header using the provided tokens so the loop executes its body with the level variable going through the values 5, 4, and 3 (in that order).",
+    "code": "# Available tokens: 2,  for  -1  level  (  in  range  ):  5,",
+    "options": [],
+    "correct_answers": [
+      "for level in range(5, 2, -1):"
+    ],
+    "explanation": "range(5, 2, -1) starts at 5, stops before 2, and steps by -1, yielding 5, 4, and 3."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What happens when the user runs the following code?",
+    "code": "angle = 0\nfor i in range(5):\n    if i % 2 == 1:\n        angle += 1\nelse:\n    angle -= 1\nprint(angle)",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code outputs 1."
+      },
+      {
+        "id": "B",
+        "text": "The code enters an infinite loop."
+      },
+      {
+        "id": "C",
+        "text": "The code outputs 2."
+      },
+      {
+        "id": "D",
+        "text": "The code outputs 3."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "For i in 0, 1, 2, 3, 4, the odd values 1 and 3 increment angle to 2. After the loop finishes normally, the else branch decrements angle by 1, resulting in 1."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "others = 0\nfor i in range(2):\n    for j in range(2):\n        if i != j:\n            others += 1\nelse:\n    others += 1\nprint(others)",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "The code outputs nothing."
+      },
+      {
+        "id": "D",
+        "text": "3"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "i != j is True twice ((0, 1) and (1, 0)), making others = 2. Then the outer loop's else branch executes once, making others = 3."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "others = -1\nfor i in range(1, 3):\n    for j in range(1, 2):\n        if i == j:\n            others += 1\n    else:\n        others += 1\nprint(others)",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code outputs nothing."
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "others starts at -1. When i=1, j=1: i == j increments others to 0, then the inner loop's else increments it to 1. When i=2, j=1: i == j is False, and the inner loop's else increments others to 2."
+  },
+  {
+    "exam": "PCEP",
+    "topic": "Data Collections",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Assuming that the following assignment has been successfully executed, select the expressions which will not raise any exception. (Select two expressions.)",
+    "code": "numbers = [2, 3, 5, 8]",
+    "options": [
+      {
+        "id": "A",
+        "text": "numbers[-numbers[3]]"
+      },
+      {
+        "id": "B",
+        "text": "numbers[3:3]"
+      },
+      {
+        "id": "C",
+        "text": "numbers[numbers[3]]"
+      },
+      {
+        "id": "D",
+        "text": "numbers[numbers[1]]"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "numbers[3:3] is a valid slice returning []. numbers[numbers[1]] evaluates to numbers[3], which is 8. Both numbers[-8] and numbers[8] raise IndexError."
+  }
+]

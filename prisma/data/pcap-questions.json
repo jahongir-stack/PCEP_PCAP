@@ -1,0 +1,1729 @@
+[
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which snippets print the value stored in the module settings.py? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "import settings\nprint(settings.limit)"
+      },
+      {
+        "id": "B",
+        "text": "from settings import limit\nprint(limit)"
+      },
+      {
+        "id": "C",
+        "text": "import limit from settings\nprint(limit)"
+      },
+      {
+        "id": "D",
+        "text": "import settings\nprint(limit)"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "A qualified name or a direct from-import makes the value accessible."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Assume the parent of toolkit is on sys.path. Which imports are valid? (Select two answers.)",
+    "code": "toolkit/\n    core/\n        parser.py",
+    "options": [
+      {
+        "id": "A",
+        "text": "import core.parser"
+      },
+      {
+        "id": "B",
+        "text": "from toolkit.core import parser"
+      },
+      {
+        "id": "C",
+        "text": "import toolkit.core.parser"
+      },
+      {
+        "id": "D",
+        "text": "import toolkit.parser"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "The full package path is required under the stated assumption."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "import math\nimport sys\na = isinstance(dir(math), list)\nb = isinstance(sys.path, tuple)\nprint(a and not b)",
+    "options": [
+      {
+        "id": "A",
+        "text": "False"
+      },
+      {
+        "id": "B",
+        "text": "None"
+      },
+      {
+        "id": "C",
+        "text": "1"
+      },
+      {
+        "id": "D",
+        "text": "True"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Both dir(math) and sys.path are lists."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which statements are true? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "A module may define functions and classes."
+      },
+      {
+        "id": "B",
+        "text": "Every package must be a .zip file."
+      },
+      {
+        "id": "C",
+        "text": "__name__ is always __main__."
+      },
+      {
+        "id": "D",
+        "text": "A .pyc file can contain cached bytecode."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "Modules hold definitions; pyc files cache bytecode."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Which platform function returns the Python version as a string?",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "platform.system()"
+      },
+      {
+        "id": "B",
+        "text": "platform.python_version()"
+      },
+      {
+        "id": "C",
+        "text": "platform.machine()"
+      },
+      {
+        "id": "D",
+        "text": "platform.release()"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "python_version returns the interpreter version string."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which expressions always evaluate to True after this code? (Select two answers.)",
+    "code": "import random\nrandom.seed(7)\na = random.random()\nrandom.seed(7)\nb = random.random()",
+    "options": [
+      {
+        "id": "A",
+        "text": "a > 1"
+      },
+      {
+        "id": "B",
+        "text": "a == b"
+      },
+      {
+        "id": "C",
+        "text": "len(random.sample([4,5,6], 2)) == 2"
+      },
+      {
+        "id": "D",
+        "text": "random.choice([4,5,6]) < 4"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "Resetting the seed reproduces the first value; sample returns two elements."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Exceptions",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which strings are printed? (Select two answers.)",
+    "code": "class E(Exception):\n    def __str__(self):\n        return \"custom\"\ntry:\n    print(\"start\")\n    raise E(\"original\")\nexcept Exception as err:\n    print(err)\nelse:\n    print(\"done\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "original"
+      },
+      {
+        "id": "B",
+        "text": "custom"
+      },
+      {
+        "id": "C",
+        "text": "done"
+      },
+      {
+        "id": "D",
+        "text": "start"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "The custom __str__ overrides the displayed message; else is skipped."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Exceptions",
+    "difficulty": "Hard",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "count = 0\ndef f(n):\n    global count\n    assert count == 0\n    try:\n        return 5 / n\n    except ArithmeticError:\n        count += 2\n        raise\ntry:\n    f(0)\nexcept ArithmeticError:\n    count += 3\nexcept Exception:\n    count += 7\nprint(count)",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "7"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "ZeroDivisionError is caught twice, adding 2 and 3."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "s = '7x'\ntry:\n    n = int(s)\nexcept ArithmeticError:\n    n = 1\nexcept ValueError:\n    n = 4\nexcept Exception:\n    n = 9\nprint(n)",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "9"
+      },
+      {
+        "id": "D",
+        "text": "An unhandled exception"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Invalid integer conversion raises ValueError."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Exceptions",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which snippets execute without an unhandled exception? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "try:\n    x = 1 / 0\nexcept ValueError:\n    x = 0"
+      },
+      {
+        "id": "B",
+        "text": "try:\n    x = 2\nexcept Exception:\n    x = 0\nelse:\n    x += 1"
+      },
+      {
+        "id": "C",
+        "text": "try:\n    int(\"x\")\nexcept ValueError:\n    print(\"ok\")"
+      },
+      {
+        "id": "D",
+        "text": "try:\n    x = missing\nexcept NameError:\n    x = missing"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "B succeeds normally; C catches ValueError. A and D leave exceptions unhandled."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Exceptions",
+    "difficulty": "Hard",
+    "type": "single_choice",
+    "question": "What does the code print?",
+    "code": "t = (4, 5)\ntry:\n    t[0] = 9\nexcept IndexError:\n    x = \"index\"\nexcept Exception as e:\n    x = type(e).__name__\nelse:\n    x = None\nprint(x)",
+    "options": [
+      {
+        "id": "A",
+        "text": "IndexError"
+      },
+      {
+        "id": "B",
+        "text": "None"
+      },
+      {
+        "id": "C",
+        "text": "index"
+      },
+      {
+        "id": "D",
+        "text": "TypeError"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Tuples do not support item assignment."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which expressions evaluate to True? (Select two answers.)",
+    "code": "s = 'abcdef'[::2]\ns = s[-1] + s[-2]",
+    "options": [
+      {
+        "id": "A",
+        "text": "len(s) == 3"
+      },
+      {
+        "id": "B",
+        "text": "s[0] == \"e\""
+      },
+      {
+        "id": "C",
+        "text": "s[0] > s[-1]"
+      },
+      {
+        "id": "D",
+        "text": "s is None"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "The intermediate string is ace and the final string is ec."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which invocations are valid? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\"coding\".index(\"d\")"
+      },
+      {
+        "id": "B",
+        "text": "\"coding\".reverse()"
+      },
+      {
+        "id": "C",
+        "text": "sorted(\"coding\")"
+      },
+      {
+        "id": "D",
+        "text": "reverse(\"coding\")"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "Strings support index; sorted accepts an iterable."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which statements are true? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "ASCII and Unicode are identical."
+      },
+      {
+        "id": "B",
+        "text": "A code point identifies a character numerically."
+      },
+      {
+        "id": "C",
+        "text": "\\n represents a newline in Python strings."
+      },
+      {
+        "id": "D",
+        "text": "UTF-8 always uses four bytes per character."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "UTF-8 uses variable-length encoding; newline is an escape sequence."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "s = str(8 // 3)\nr = ''\nfor ch in s:\n    r = ch + r\nprint(r[-1])",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "2.0"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "IndexError"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Floor division produces 2, converted to a one-character string."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which expressions evaluate to True? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\"a\" * 3 < \"aaa\""
+      },
+      {
+        "id": "B",
+        "text": "\"Ab\".lower() > \"AB\""
+      },
+      {
+        "id": "C",
+        "text": "42 == \"42\""
+      },
+      {
+        "id": "D",
+        "text": "\"2.5\" != str(2.55)"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "Lowercase a sorts after uppercase A; the numeric strings differ."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "parts = '12 3,4'.split()\ns = ''.join(parts)\nprint(s.isdigit())",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "None"
+      },
+      {
+        "id": "C",
+        "text": "False"
+      },
+      {
+        "id": "D",
+        "text": "ValueError"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "The comma remains, so not all characters are digits."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which expressions evaluate to True? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "chr(ord(\"C\") + 1) == \"D\""
+      },
+      {
+        "id": "B",
+        "text": "len(\"\\n\") == 0"
+      },
+      {
+        "id": "C",
+        "text": "len(\"\\t\") == 1"
+      },
+      {
+        "id": "D",
+        "text": "ord(\"a\") == ord(\"A\")"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "The next code point is D; a tab is one character."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which expressions evaluate to True? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\"cat\" in \"catalog\""
+      },
+      {
+        "id": "B",
+        "text": "\"CAT\" in \"catalog\""
+      },
+      {
+        "id": "C",
+        "text": "\"dog\" in \"do\""
+      },
+      {
+        "id": "D",
+        "text": "\"b\".upper() in \"Berlin\""
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "Membership is case-sensitive and checks substrings."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "class Parent:\n    def show(self):\n        return 'P'\nclass Child(Parent):\n    def show(self):\n        return 'C'\nx = Parent()\nprint(isinstance(x, Child), x.show())",
+    "options": [
+      {
+        "id": "A",
+        "text": "True C"
+      },
+      {
+        "id": "B",
+        "text": "False P"
+      },
+      {
+        "id": "C",
+        "text": "True P"
+      },
+      {
+        "id": "D",
+        "text": "False C"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "A parent instance is not a child instance."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which lines can replace the comment to produce [2, 5, 5]? (Select two answers.)",
+    "code": "class Box:\n    def __init__(self):\n        self.items = [2, 5]\n    def add(self, x):\n        self.items.append(x)\n    def get(self):\n        return self.items\n    def duplicate(self):\n        # Insert code here.\nb = Box()\nb.duplicate()\nprint(b.get())",
+    "options": [
+      {
+        "id": "A",
+        "text": "self.add(self.get()[-1])"
+      },
+      {
+        "id": "B",
+        "text": "add(self.items[1])"
+      },
+      {
+        "id": "C",
+        "text": "self.add(items[1])"
+      },
+      {
+        "id": "D",
+        "text": "self.add(self.items[1])"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "Both access the last element through the instance."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which expressions evaluate to True? (Select two answers.)",
+    "code": "class Item:\n    a = b = 3\n    def __init__(self):\n        self.c = 4\nx = Item()",
+    "options": [
+      {
+        "id": "A",
+        "text": "\"a\" in x.__dict__"
+      },
+      {
+        "id": "B",
+        "text": "\"b\" in Item.__dict__"
+      },
+      {
+        "id": "C",
+        "text": "\"c\" in x.__dict__"
+      },
+      {
+        "id": "D",
+        "text": "len(Item.__dict__) == 2"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "Class and instance attributes are stored in separate dictionaries."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "class Counter:\n    value = 1\n    def __inc(self):\n        Counter.value += 2\n        return Counter.value\nc = Counter()\nc._Counter__inc()\nprint(c._Counter__inc())",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "AttributeError"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "1"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Name mangling permits this explicit access; two calls add four."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which expressions evaluate to True? (Select two answers.)",
+    "code": "class A:\n    v = 1\n    def __init__(self):\n        self.x = 1\nclass B(A):\n    v = 2\n    def __init__(self):\n        super().__init__()\n        self.y = 2\na = A()\nb = B()\nc = b",
+    "options": [
+      {
+        "id": "A",
+        "text": "a is A()"
+      },
+      {
+        "id": "B",
+        "text": "b.x == 1"
+      },
+      {
+        "id": "C",
+        "text": "b.v == 1"
+      },
+      {
+        "id": "D",
+        "text": "c is b"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "The parent constructor initializes x; c aliases b."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "class A:\n    def f(self):\n        return 1\nclass B(A):\n    def f(self):\n        return 2\nclass C(B, A):\n    pass\nprint(C().f())",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "None"
+      },
+      {
+        "id": "D",
+        "text": "TypeError"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "The method resolution order finds B before A."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "class A:\n    x = 0\n    def __init__(self):\n        A.x += 1\n        self.x = A.x\na = A()\nb = A()\nprint(a.x, b.x, A.x)",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 2 2"
+      },
+      {
+        "id": "B",
+        "text": "1 1 2"
+      },
+      {
+        "id": "C",
+        "text": "1 2 2"
+      },
+      {
+        "id": "D",
+        "text": "0 0 2"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Each instance stores its own snapshot of the shared counter."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which expressions evaluate to True? (Select two answers.)",
+    "code": "class A: pass\nclass B(A): pass\nb = B()",
+    "options": [
+      {
+        "id": "A",
+        "text": "issubclass(A, B)"
+      },
+      {
+        "id": "B",
+        "text": "isinstance(b, A)"
+      },
+      {
+        "id": "C",
+        "text": "type(b) is A"
+      },
+      {
+        "id": "D",
+        "text": "issubclass(B, A)"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "Inheritance is directional; a B instance is also an A instance."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "class A:\n    def __init__(self, x=2):\n        self.x = x\n    def __str__(self):\n        return str(self.x * 2)\nprint(A(3))",
+    "options": [
+      {
+        "id": "A",
+        "text": "6"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "An object address"
+      },
+      {
+        "id": "D",
+        "text": "TypeError"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "print calls __str__, which returns the string 6."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "class A:\n    def __init__(self):\n        self.__x = 4\na = A()\nprint(hasattr(a, \"__x\"), hasattr(a, \"_A__x\"))",
+    "options": [
+      {
+        "id": "A",
+        "text": "True True"
+      },
+      {
+        "id": "B",
+        "text": "True False"
+      },
+      {
+        "id": "C",
+        "text": "False False"
+      },
+      {
+        "id": "D",
+        "text": "False True"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "Private attribute names are mangled."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "class A:\n    def __init__(self):\n        self.data = []\na = A()\nb = a\nb.data.append(7)\nprint(a.data)",
+    "options": [
+      {
+        "id": "A",
+        "text": "[]"
+      },
+      {
+        "id": "B",
+        "text": "[7]"
+      },
+      {
+        "id": "C",
+        "text": "None"
+      },
+      {
+        "id": "D",
+        "text": "AttributeError"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Both names refer to the same object."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "class A:\n    def f(self):\n        return 2\nclass B(A):\n    def f(self):\n        return super().f() + 3\nprint(B().f())",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "RecursionError"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "super invokes the parent method, returning 2 before addition."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Miscellaneous",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "x = [n * 2 for n in range(5) if n % 2]\nprint(x)",
+    "options": [
+      {
+        "id": "A",
+        "text": "[0, 4, 8]"
+      },
+      {
+        "id": "B",
+        "text": "[2, 6]"
+      },
+      {
+        "id": "C",
+        "text": "[1, 3]"
+      },
+      {
+        "id": "D",
+        "text": "[0, 2, 4, 6, 8]"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Only odd n values pass the filter."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Miscellaneous",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "f = lambda x, y=2: x ** y\nprint(f(3), f(2, 3))",
+    "options": [
+      {
+        "id": "A",
+        "text": "6 6"
+      },
+      {
+        "id": "B",
+        "text": "9 6"
+      },
+      {
+        "id": "C",
+        "text": "6 8"
+      },
+      {
+        "id": "D",
+        "text": "9 8"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "The default exponent is 2; the second call uses 3."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Miscellaneous",
+    "difficulty": "Hard",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "def outer(n):\n    def inner(x):\n        return x + n\n    return inner\na = outer(2)\nb = outer(5)\nprint(a(3), b(3))",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 8"
+      },
+      {
+        "id": "B",
+        "text": "8 8"
+      },
+      {
+        "id": "C",
+        "text": "5 5"
+      },
+      {
+        "id": "D",
+        "text": "NameError"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Each closure retains its own n."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Miscellaneous",
+    "difficulty": "Hard",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "g = (x + 1 for x in range(3))\nprint(next(g), list(g))",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 [1, 2, 3]"
+      },
+      {
+        "id": "B",
+        "text": "0 [1, 2]"
+      },
+      {
+        "id": "C",
+        "text": "1 [2, 3]"
+      },
+      {
+        "id": "D",
+        "text": "StopIteration"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "next consumes the first generated item."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Miscellaneous",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which expressions produce [2, 4]? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "list(map(lambda x: x*2, [1,2]))"
+      },
+      {
+        "id": "B",
+        "text": "list(filter(lambda x: x*2, [1,2]))"
+      },
+      {
+        "id": "C",
+        "text": "[x*2 for x in [1,2]]"
+      },
+      {
+        "id": "D",
+        "text": "list(map(lambda x: x+2, [1,2]))"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "Both transform each input by multiplication."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Miscellaneous",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "Assume a writable file exists. What happens when it is opened with mode w?",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "Existing content is preserved."
+      },
+      {
+        "id": "B",
+        "text": "Existing content is truncated."
+      },
+      {
+        "id": "C",
+        "text": "The file is opened only for reading."
+      },
+      {
+        "id": "D",
+        "text": "Writing always appends."
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "Write mode truncates an existing file."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Miscellaneous",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "from io import StringIO\nf = StringIO(\"abc\\ndef\")\nprint(f.read(2), f.read(2) == \"c\\n\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "ab False"
+      },
+      {
+        "id": "B",
+        "text": "abc True"
+      },
+      {
+        "id": "C",
+        "text": "ab True"
+      },
+      {
+        "id": "D",
+        "text": "TypeError"
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "Successive reads advance the stream position."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Miscellaneous",
+    "difficulty": "Medium",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "b = bytearray([65, 66, 67])\nb[1] = 68\nprint(bytes(b))",
+    "options": [
+      {
+        "id": "A",
+        "text": "b'ABC'"
+      },
+      {
+        "id": "B",
+        "text": "b'ADC'"
+      },
+      {
+        "id": "C",
+        "text": "[65, 68, 67]"
+      },
+      {
+        "id": "D",
+        "text": "TypeError"
+      }
+    ],
+    "correct_answers": [
+      "B"
+    ],
+    "explanation": "bytearray is mutable; 68 encodes D."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Miscellaneous",
+    "difficulty": "Hard",
+    "type": "single_choice",
+    "question": "What is the expected output?",
+    "code": "def f():\n    n = 0\n    def g():\n        nonlocal n\n        n += 2\n        return n\n    return g\nx = f()\nprint(x(), x())",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 2"
+      },
+      {
+        "id": "B",
+        "text": "0 2"
+      },
+      {
+        "id": "C",
+        "text": "4 4"
+      },
+      {
+        "id": "D",
+        "text": "2 4"
+      }
+    ],
+    "correct_answers": [
+      "D"
+    ],
+    "explanation": "nonlocal updates the retained variable across calls."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "A Python module named pymod.py contains a variable named pyvar. Which of the following snippets will let you access this variable? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "import pymod\npymod.pyvar = 1"
+      },
+      {
+        "id": "B",
+        "text": "from pymod import pyvar\npyvar()"
+      },
+      {
+        "id": "C",
+        "text": "from pymod import *\npyvar = 1"
+      },
+      {
+        "id": "D",
+        "text": "import pyvar from pymod\npyvar = 1"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "A modul atributini o'zgartiradi. C import qilingan nomni mahalliy nom sifatida qayta bog'laydi; modul atributini o'zgartirmaydi. B qiymatni funksiya sifatida chaqiradi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "With regards to the directory structure below, select the proper forms of the directives in order to import module_c. (Select two answers.)",
+    "code": "pypack (dir)\n|-- upper (dir)\n|   |-- lower (dir)\n|   |   `-- module_c.py (file)\n|   `-- module_b.py (file)\n`-- module_a.py (file)",
+    "options": [
+      {
+        "id": "A",
+        "text": "import pypack.upper.lower.module_c"
+      },
+      {
+        "id": "B",
+        "text": "from pypack.upper.lower import module_c"
+      },
+      {
+        "id": "C",
+        "text": "import upper.lower.module_c"
+      },
+      {
+        "id": "D",
+        "text": "import upper.module_c"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "pypack tashqarisidan, paket import yo'lida mavjud bo'lsa, to'liq yo'l ishlatiladi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Easy",
+    "type": "single_choice",
+    "question": "What is the expected output of the following code?",
+    "code": "import sys\nimport math\n\nb1 = type(dir(math)) is list\nb2 = type(sys.path) is list\nprint(b1 and b2)",
+    "options": [
+      {
+        "id": "A",
+        "text": "True"
+      },
+      {
+        "id": "B",
+        "text": "False"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "None"
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "dir() va sys.path odatda list turida."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "Which one of the platform module functions should be used to determine the Python version?",
+    "code": null,
+    "options": [],
+    "correct_answers": [
+      "platform.python_version()",
+      "python_version()"
+    ],
+    "explanation": "platform.python_version() Python versiyasini satr sifatida qaytaradi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Modules and Packages",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Assuming that the code has been executed successfully, which of the following expressions will always evaluate to True? (Select two answers.)",
+    "code": "import random\n\nrandom.seed(1)\nv1 = random.random()\nrandom.seed(1)\nv2 = random.random()",
+    "options": [
+      {
+        "id": "A",
+        "text": "v1 == v2"
+      },
+      {
+        "id": "B",
+        "text": "len(random.sample([1,2,3],2)) > 2"
+      },
+      {
+        "id": "C",
+        "text": "v1 >= 1"
+      },
+      {
+        "id": "D",
+        "text": "random.choice([1,2,3]) >= 1"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "Bir xil seed bir xil natija beradi. choice ro'yxatdagi 1, 2 yoki 3 ni tanlaydi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Exceptions",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "What is true about the following snippet? (Select two answers.)",
+    "code": "class E(Exception):\n    def __init__(self, message):\n        self.message = message\n\n    def __str__(self):\n        return \"it's nice to see you\"\n\ntry:\n    print(\"I feel fine\")\n    raise E(\"what a pity\")\nexcept Exception as e:\n    print(e)\nelse:\n    print(\"the show must go on\")",
+    "options": [
+      {
+        "id": "A",
+        "text": "The code will output the following string: what a pity."
+      },
+      {
+        "id": "B",
+        "text": "The code will output the following string: it's nice to see you."
+      },
+      {
+        "id": "C",
+        "text": "The code will output the following string: I feel fine."
+      },
+      {
+        "id": "D",
+        "text": "The code will raise an unhandled exception."
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "C"
+    ],
+    "explanation": "print(e) __str__ metodini chaqiradi. Exception ushlanadi, else ishlamaydi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Exceptions",
+    "difficulty": "Hard",
+    "type": "fill_in_blank",
+    "question": "What is the expected output of the following code?",
+    "code": "m = 0\n\ndef foo(n):\n    global m\n    assert m == 0\n    try:\n        return 1/n\n    except ArithmeticError:\n        m += 1\n        raise\n\ntry:\n    foo(0)\nexcept ArithmeticError:\n    m += 1\nexcept:\n    m += 2\nprint(m)",
+    "options": [],
+    "correct_answers": [
+      "2"
+    ],
+    "explanation": "ZeroDivisionError ArithmeticError vorisi. Ichki va tashqi except m ni bittadan oshiradi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "What is the expected output of the following code?",
+    "code": "s = '2A'\ntry:\n    n = int(s)\nexcept ValueError:\n    n = 2\nexcept ArithmeticError:\n    n = 1\nexcept:\n    n = 0\nprint(n)",
+    "options": [],
+    "correct_answers": [
+      "2"
+    ],
+    "explanation": "int(\"2A\") ValueError chiqaradi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Exceptions",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which of the following snippets will execute without raising any unhandled exceptions? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "try:\n    x = 1\nexcept:\n    x = x + 1\nelse:\n    x = x + 2"
+      },
+      {
+        "id": "B",
+        "text": "try:\n    print(-1/1)\nexcept:\n    print(0/1)\nelse:\n    print(1/1)"
+      },
+      {
+        "id": "C",
+        "text": "try:\n    x = 1 / 0\nexcept NameError:\n    x = 1 / 1\nelse:\n    x = x + 1"
+      },
+      {
+        "id": "D",
+        "text": "try:\n    x = y + 1\nexcept (NameError, SystemError):\n    x = y + 1\nelse:\n    y = x"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "A va B xatosiz ishlaydi. C ZeroDivisionError ni ushlamaydi. D da y aniqlanmagan deb olinadi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Exceptions",
+    "difficulty": "Hard",
+    "type": "single_choice",
+    "question": "What is the expected behavior of the following code?",
+    "code": "my_tuple = (1, 2, 3)\ntry:\n    my_tuple[3] = my_tuple[2]\nexcept IndexError as error:\n    x = error\nexcept Exception as exception:\n    x = exception\nelse:\n    x = None\nprint(x)",
+    "options": [
+      {
+        "id": "A",
+        "text": "It outputs 'tuple' object does not support item assignment."
+      },
+      {
+        "id": "B",
+        "text": "It outputs list assignment index out of range."
+      },
+      {
+        "id": "C",
+        "text": "The code is erroneous and it will not execute."
+      },
+      {
+        "id": "D",
+        "text": "It outputs None."
+      }
+    ],
+    "correct_answers": [
+      "A"
+    ],
+    "explanation": "Tuple o'zgarmas. TypeError umumiy Exception orqali ushlanadi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Assuming that the snippet below has been executed successfully, which of the following expressions will evaluate to True? (Select two answers.)",
+    "code": "string = 'python'[::2]\nstring = string[-1] + string[-2]",
+    "options": [
+      {
+        "id": "A",
+        "text": "len(string) == 3"
+      },
+      {
+        "id": "B",
+        "text": "string is None"
+      },
+      {
+        "id": "C",
+        "text": "string[0] == 'o'"
+      },
+      {
+        "id": "D",
+        "text": "string[0] < string[-1]"
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "Slicing natijasi pto, keyin ot. o harfi t dan oldin keladi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which of the following invocations are valid? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "\"python\".sort()"
+      },
+      {
+        "id": "B",
+        "text": "\"python\".find(\"\")"
+      },
+      {
+        "id": "C",
+        "text": "sort(\"python\")"
+      },
+      {
+        "id": "D",
+        "text": "sorted(\"python\")"
+      }
+    ],
+    "correct_answers": [
+      "B",
+      "D"
+    ],
+    "explanation": "find bo'sh satr uchun 0 qaytaradi. sorted satrdan tartiblangan list yaratadi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "type": "multiple_choice",
+    "question": "Which of the following statements are true? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "II in ASCII stands for Information Interchange."
+      },
+      {
+        "id": "B",
+        "text": "A code point is a number assigned to a given character."
+      },
+      {
+        "id": "C",
+        "text": "\\e is an escape sequence used to mark the end of lines."
+      },
+      {
+        "id": "D",
+        "text": "ASCII is synonymous with UTF-8."
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "B"
+    ],
+    "explanation": "ASCII qisqartmasida II Information Interchange. Code point belgiga biriktirilgan raqam."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "What is the expected output of the following code?",
+    "code": "string = str(1//3)\ndummy = ''\nfor character in string:\n    dummy = character + dummy\nprint(dummy[-1])",
+    "options": [],
+    "correct_answers": [
+      "0"
+    ],
+    "explanation": "1//3 = 0. str orqali bitta belgili satr hosil bo'ladi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which of the following expressions evaluate to True? (Select two answers.)",
+    "code": null,
+    "options": [
+      {
+        "id": "A",
+        "text": "'1' + '1' + '1' < '1' * 3"
+      },
+      {
+        "id": "B",
+        "text": "'AbC'.lower() < 'AB'"
+      },
+      {
+        "id": "C",
+        "text": "121 + 1 != '1' + 2 * '2'"
+      },
+      {
+        "id": "D",
+        "text": "'3.14' != str(3.1415)"
+      }
+    ],
+    "correct_answers": [
+      "C",
+      "D"
+    ],
+    "explanation": "122 soni va \"122\" satri teng emas. 3.14 va 3.1415 satrlari ham farqli."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "Strings",
+    "difficulty": "Medium",
+    "type": "fill_in_blank",
+    "question": "What is the expected output of the following code?",
+    "code": "the_list = \"1,2 3\".split()\nthe_string = ''.join(the_list)\nprint(the_string.isdigit())",
+    "options": [],
+    "correct_answers": [
+      "False"
+    ],
+    "explanation": "join natijasi 1,23. Vergul raqam emas."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Easy",
+    "type": "fill_in_blank",
+    "question": "What is the expected output of the following snippet?",
+    "code": "class Upper:\n    def method(self):\n        return 'upper'\n\nclass Lower(Upper):\n    def method(self):\n        return 'lower'\n\nObject = Upper()\nprint(isinstance(Object,Lower), end=' ')\nprint(Object.method())",
+    "options": [],
+    "correct_answers": [
+      "False upper"
+    ],
+    "explanation": "Upper obyekti Lower instansiyasi emas. Upper metodi chaqiriladi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Which of the following lines of code will work flawlessly when put independently inside the dup() method in order to make the snippet's output equal to [0, 1, 1]? (Select two answers.)",
+    "code": "class MyClass:\n    def __init__(self, initial):\n        self.store = initial\n\n    def put(self, new):\n        self.store.append(new)\n\n    def get(self):\n        return self.store\n\n    def dup(self):\n        # Insert the line of code here.\n\nObject = MyClass([0])\nObject.put(1)\nObject.dup()\nprint(Object.get())",
+    "options": [
+      {
+        "id": "A",
+        "text": "self.put(self.get()[-1])"
+      },
+      {
+        "id": "B",
+        "text": "self.put(store[1])"
+      },
+      {
+        "id": "C",
+        "text": "self.put(self.store[1])"
+      },
+      {
+        "id": "D",
+        "text": "put(self.store[1])"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "C"
+    ],
+    "explanation": "Ikkala usul ham mavjud listning oxirgi 1 qiymatini qo'shadi."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Medium",
+    "type": "multiple_choice",
+    "question": "Assuming that the code below has been executed successfully, which of the following expressions evaluate to True? (Select two answers.)",
+    "code": "class Class:\n    var = data = 1\n\n    def __init__(self, value):\n        self.prop = value\n\nObject = Class(2)",
+    "options": [
+      {
+        "id": "A",
+        "text": "'data' in Class.__dict__"
+      },
+      {
+        "id": "B",
+        "text": "len(Class.__dict__) == 1"
+      },
+      {
+        "id": "C",
+        "text": "'data' in Object.__dict__"
+      },
+      {
+        "id": "D",
+        "text": "'var' in Class.__dict__"
+      }
+    ],
+    "correct_answers": [
+      "A",
+      "D"
+    ],
+    "explanation": "data va var klass atributlari. Object.__dict__ ichida prop mavjud."
+  },
+  {
+    "exam": "PCAP",
+    "topic": "OOP",
+    "difficulty": "Hard",
+    "type": "single_choice",
+    "question": "What is the expected behavior of the following code?",
+    "code": "class Class:\n    Var = 0\n\n    def __foo(self):\n        Class.Var += 1\n        return Class.Var\n\no = Class()\no.__Class_foo()\nprint(o.__Class_foo())",
+    "options": [
+      {
+        "id": "A",
+        "text": "It outputs 3."
+      },
+      {
+        "id": "B",
+        "text": "It outputs 6."
+      },
+      {
+        "id": "C",
+        "text": "It raises an exception."
+      },
+      {
+        "id": "D",
+        "text": "It outputs 1."
+      }
+    ],
+    "correct_answers": [
+      "C"
+    ],
+    "explanation": "__foo nomi _Class__foo ga o'zgaradi. Rasmda chaqirilgan __Class_foo nomi mos emas, AttributeError yuz beradi."
+  }
+]
