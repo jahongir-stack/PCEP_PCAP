@@ -19,7 +19,8 @@ import {
 } from "lucide-react";
 import { PythonCodeBlock } from "@/components/PythonCodeBlock";
 import { formatSeconds } from "@/lib/utils";
-import { useLanguage } from "@/lib/i18n";
+import { useLanguage, type Lang } from "@/lib/i18n";
+import { localizeTopic, localizeDifficulty, localizeQuestionText, localizeOptionText } from "@/lib/localize-question";
 import {
   getLocalSession,
   isLocalSessionId,
@@ -49,7 +50,7 @@ interface ExamQuestion {
 export default function ActiveExamPage() {
   const params = useParams<{ sessionId: string }>();
   const router = useRouter();
-  const { t } = useLanguage();
+  const { lang, setLang, t } = useLanguage();
   const sessionId = params.sessionId;
 
   const [loading, setLoading] = useState(true);
@@ -671,10 +672,10 @@ export default function ActiveExamPage() {
                     Question {currentIndex + 1} of {questions.length}
                   </span>
                   <span className="rounded-lg bg-[#3776AB]/20 px-2.5 py-1 text-xs font-medium text-[#60A5FA]">
-                    {currentQuestion.topic}
+                    {localizeTopic(currentQuestion.topic, lang)}
                   </span>
                   <span className="rounded-lg border border-white/10 px-2.5 py-1 text-xs text-gray-400">
-                    {currentQuestion.difficulty}
+                    {localizeDifficulty(currentQuestion.difficulty, lang)}
                   </span>
                   <span className="rounded-lg border border-white/10 px-2.5 py-1 text-xs text-gray-400 uppercase">
                     {currentQuestion.questionType.replace(/_/g, " ")}
@@ -690,13 +691,13 @@ export default function ActiveExamPage() {
                   }`}
                 >
                   <Flag className="h-3.5 w-3.5" />
-                  {flaggedIds.includes(currentQuestion.id) ? "Flagged" : "Mark for Review"}
+                  {flaggedIds.includes(currentQuestion.id) ? t.flaggedQuestion : t.flagQuestion}
                 </button>
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-[#111827] p-6 sm:p-8 shadow-xl space-y-6">
                 <p className="text-base sm:text-lg leading-relaxed text-white whitespace-pre-wrap">
-                  {currentQuestion.questionText}
+                  {localizeQuestionText(currentQuestion.questionText, lang)}
                 </p>
 
                 {currentQuestion.codeSnippet && (
@@ -736,7 +737,7 @@ export default function ActiveExamPage() {
                           key={opt.id}
                           className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl border border-white/10 bg-[#0B0F19] p-4"
                         >
-                          <span className="text-sm font-medium text-white">{opt.text}</span>
+                          <span className="text-sm font-medium text-white">{localizeOptionText(opt.text, lang)}</span>
                           <select
                             value={selectedTarget}
                             onChange={(e) =>
@@ -789,7 +790,7 @@ export default function ActiveExamPage() {
                             {selected ? <CheckCircle2 className="h-3.5 w-3.5" /> : opt.id}
                           </span>
                           <span className="text-sm sm:text-base leading-relaxed font-mono">
-                            {opt.text}
+                            {localizeOptionText(opt.text, lang)}
                           </span>
                         </button>
                       );
@@ -827,6 +828,20 @@ export default function ActiveExamPage() {
           </div>
 
           <div className="flex items-center gap-3">
+            <div className="hidden sm:flex items-center gap-0.5 rounded-lg border border-white/10 bg-white/[0.04] p-0.5">
+              {(["uz", "ru", "en"] as Lang[]).map((code) => (
+                <button
+                  key={code}
+                  type="button"
+                  onClick={() => setLang(code)}
+                  className={`rounded px-2 py-1 text-[11px] font-bold transition-colors ${
+                    lang === code ? "bg-[#3776AB] text-white" : "text-gray-400 hover:text-white"
+                  }`}
+                >
+                  {code.toUpperCase()}
+                </button>
+              ))}
+            </div>
             <button
               onClick={() => setReviewDrawerOpen(true)}
               className="inline-flex items-center gap-1.5 rounded-xl border border-white/15 px-4 py-2 text-sm font-semibold text-gray-200 hover:bg-white/5"

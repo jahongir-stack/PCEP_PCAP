@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { useLanguage } from "@/lib/i18n";
+import { localizeTopic, localizeDifficulty, localizeQuestionText, localizeOptionText, localizeExplanation } from "@/lib/localize-question";
 import { PythonCodeBlock } from "@/components/PythonCodeBlock";
 import { getLocalResultsPayload, isLocalSessionId } from "@/lib/local-exam-store";
 
@@ -34,7 +35,7 @@ interface DetailedQuestion {
 export default function DetailedQuestionAnalysisPage() {
   const params = useParams<{ sessionId: string }>();
   const router = useRouter();
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const sessionId = params.sessionId;
 
   const [examType, setExamType] = useState("PCEP");
@@ -109,7 +110,7 @@ export default function DetailedQuestionAnalysisPage() {
                       : "text-gray-400 hover:text-white"
                   }`}
                 >
-                  {tab} ({count})
+                  {tab === "ALL" ? t.tabAll : tab === "INCORRECT" ? t.tabIncorrect : tab === "CORRECT" ? t.tabCorrect : t.tabUnanswered} ({count})
                 </button>
               );
             })}
@@ -180,10 +181,10 @@ export default function DetailedQuestionAnalysisPage() {
                         Question {q.number}
                       </span>
                       <span className="rounded-lg bg-[#3776AB]/20 px-2.5 py-1 text-xs font-medium text-[#60A5FA]">
-                        {q.topic}
+                        {localizeTopic(q.topic, lang)}
                       </span>
                       <span className="rounded-lg border border-white/10 px-2.5 py-1 text-xs text-gray-400">
-                        {q.difficulty}
+                        {localizeDifficulty(q.difficulty, lang)}
                       </span>
                     </div>
                     <span
@@ -194,7 +195,7 @@ export default function DetailedQuestionAnalysisPage() {
                     </span>
                   </div>
 
-                  <p className="text-base text-white whitespace-pre-wrap">{q.questionText}</p>
+                  <p className="text-base text-white whitespace-pre-wrap">{localizeQuestionText(q.questionText, lang)}</p>
 
                   {q.codeSnippet && <PythonCodeBlock code={q.codeSnippet} showCopy />}
 
@@ -219,7 +220,7 @@ export default function DetailedQuestionAnalysisPage() {
                           >
                             <span>
                               <strong className="mr-2">{opt.id}.</strong>
-                              {opt.text}
+                              {localizeOptionText(opt.text, lang)}
                               {opt.matchTarget ? ` -> ${opt.matchTarget}` : ""}
                             </span>
                             <div className="flex items-center gap-2 text-xs font-sans font-semibold shrink-0">
@@ -270,7 +271,7 @@ export default function DetailedQuestionAnalysisPage() {
                         </p>
                       )}
                       <p className="text-sm leading-relaxed text-gray-200 whitespace-pre-wrap">
-                        {q.explanation}
+                        {localizeExplanation(q.explanation, lang)}
                       </p>
                     </div>
                   )}

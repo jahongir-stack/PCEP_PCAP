@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { useLanguage } from "@/lib/i18n";
+import { localizeTopic } from "@/lib/localize-question";
 
 interface ExamSetupData {
   examType: "PCEP" | "PCAP";
@@ -36,7 +37,7 @@ interface ExamSetupData {
 
 export function ExamSetupView({ examType }: { examType: "PCEP" | "PCAP" }) {
   const router = useRouter();
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const [data, setData] = useState<ExamSetupData | null>(null);
   const [selectedTopics, setSelectedTopics] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
@@ -186,7 +187,7 @@ export function ExamSetupView({ examType }: { examType: "PCEP" | "PCAP" }) {
                               : "border-white/10 bg-[#0B0F19] text-gray-300 hover:border-white/25"
                           }`}
                         >
-                          {topic}{" "}
+                          {localizeTopic(topic, lang)}{" "}
                           <span className="ml-1 font-mono text-gray-400">({count})</span>
                         </button>
                       );

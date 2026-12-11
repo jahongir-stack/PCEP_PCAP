@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { useLanguage } from "@/lib/i18n";
+import { localizeTopic } from "@/lib/localize-question";
 import { CircularProgress } from "@/components/CircularProgress";
 import { TopicPerformanceChart, type TopicStat } from "@/components/TopicPerformanceChart";
 import { formatDateTime, formatSeconds } from "@/lib/utils";
@@ -54,7 +55,7 @@ interface ResultsPayload {
 export default function ExamResultsPage() {
   const params = useParams<{ sessionId: string }>();
   const router = useRouter();
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const sessionId = params.sessionId;
 
   const [data, setData] = useState<ResultsPayload | null>(null);
@@ -140,7 +141,7 @@ export default function ExamResultsPage() {
             <CircularProgress
               percentage={result.percentage}
               passed={result.passed}
-              label={result.passed ? "PASSED" : "FAILED"}
+              label={result.passed ? t.passedBadge : t.failedBadge}
             />
           </div>
 

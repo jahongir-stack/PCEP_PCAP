@@ -1,0 +1,1420 @@
+{
+  "topics": {
+    "Basic Concepts": {
+      "uz": "Asosiy tushunchalar",
+      "ru": "Основные понятия"
+    },
+    "Control Flow": {
+      "uz": "Boshqaruv oqimi",
+      "ru": "Управление потоком"
+    },
+    "Data Collections": {
+      "uz": "Ma’lumotlar to‘plamlari",
+      "ru": "Коллекции данных"
+    },
+    "Data Types": {
+      "uz": "Ma’lumot turlari",
+      "ru": "Типы данных"
+    },
+    "Exceptions": {
+      "uz": "Istisnolar",
+      "ru": "Исключения"
+    },
+    "Functions": {
+      "uz": "Funksiyalar",
+      "ru": "Функции"
+    },
+    "Operators & Expressions": {
+      "uz": "Operatorlar va ifodalar",
+      "ru": "Операторы и выражения"
+    },
+    "Miscellaneous": {
+      "uz": "Turli mavzular",
+      "ru": "Разное"
+    },
+    "Modules and Packages": {
+      "uz": "Modullar va paketlar",
+      "ru": "Модули и пакеты"
+    },
+    "OOP": {
+      "uz": "OOP",
+      "ru": "ООП"
+    },
+    "Strings": {
+      "uz": "Satrlar",
+      "ru": "Строки"
+    }
+  },
+  "difficulties": {
+    "Easy": {
+      "uz": "Oson",
+      "ru": "Лёгкий"
+    },
+    "Medium": {
+      "uz": "O‘rta",
+      "ru": "Средний"
+    },
+    "Hard": {
+      "uz": "Qiyin",
+      "ru": "Сложный"
+    }
+  },
+  "questions": {
+    "A Python module named pymod.py contains a variable named pyvar. Which of the following snippets will let you access this variable? (Select two answers.)": {
+      "uz": "pymod.py nomli Python modulida pyvar nomli o‘zgaruvchi bor. Quyidagi kodlardan qaysilari bu o‘zgaruvchiga murojaat qilish imkonini beradi? (Ikkita javobni tanlang.)",
+      "ru": "Модуль Python с именем pymod.py содержит переменную pyvar. Какие из следующих фрагментов кода позволят обратиться к этой переменной? (Выберите два ответа.)"
+    },
+    "A binary code consists of:": {
+      "uz": "Ikkilik (binary) kod nimadan iborat:",
+      "ru": "Двоичный код состоит из:"
+    },
+    "A code written in a high-level programming language is called:": {
+      "uz": "Yuqori darajadagi dasturlash tilida yozilgan kod nima deb ataladi:",
+      "ru": "Код, написанный на языке программирования высокого уровня, называется:"
+    },
+    "A process in which the source code is immediately executed without translating it into a machine code is called:": {
+      "uz": "Manba kodini mashina kodiga tarjima qilmasdan darhol bajarish jarayoni nima deb ataladi:",
+      "ru": "Процесс, при котором исходный код выполняется немедленно без трансляции в машинный код, называется:"
+    },
+    "A program which is used to transform a source file into an executable binary file is called:": {
+      "uz": "Manba faylini bajariladigan ikkilik faylga aylantiruvchi dastur nima deb ataladi:",
+      "ru": "Программа, используемая для преобразования исходного файла в исполняемый двоичный файл, называется:"
+    },
+    "A syntax is a part of a language definition which describes the rules used to build:": {
+      "uz": "Sintaksis — bu til ta’rifining bir qismi bo‘lib, quyidagilarni tuzish qoidalarini belgilaydi:",
+      "ru": "Синтаксис — это часть определения языка, описывающая правила построения:"
+    },
+    "A user-defined function is invoked twice in the following line of code. What do you call the argument passing techniques which have been used here? (Select two answers.)": {
+      "uz": "Quyidagi kod qatorida foydalanuvchi funksiyasi ikki marta chaqirilgan. Bu yerda argument uzatishning qanday usullari qo‘llanilgan? (Ikkita javobni tanlang.)",
+      "ru": "Пользовательская функция вызывается дважды в следующей строке кода. Какие способы передачи аргументов здесь использованы? (Выберите два ответа.)"
+    },
+    "Arrange the arithmetic operations (EXPONENTIATION, DIVISION, ADDITION) from highest priority to lowest priority:": {
+      "uz": "Arifmetik amallarni (DARAJAGA KO‘TARISH, BO‘LISH, QO‘SHISH) eng yuqori ustuvorlikdan eng pastiga qarab tartiblang:",
+      "ru": "Расположите арифметические операции (ВОЗВЕДЕНИЕ В СТЕПЕНЬ, ДЕЛЕНИЕ, СЛОЖЕНИЕ) от наивысшего приоритета к наименьшему:"
+    },
+    "Arrange the arithmetic operations (EXPONENTIATION, MULTIPLICATION, SUBTRACTION) from highest priority to lowest priority:": {
+      "uz": "Arifmetik amallarni (DARAJAGA KO‘TARISH, KO‘PAYTIRISH, AYIRISH) eng yuqori ustuvorlikdan eng pastiga qarab tartiblang:",
+      "ru": "Расположите арифметические операции (ВОЗВЕДЕНИЕ В СТЕПЕНЬ, УМНОЖЕНИЕ, ВЫЧИТАНИЕ) от наивысшего приоритета к наименьшему:"
+    },
+    "Assume a writable file exists. What happens when it is opened with mode w?": {
+      "uz": "Yozish mumkin bo‘lgan fayl mavjud deb faraz qiling. Uni w rejimida ochganda nima sodir bo‘ladi?",
+      "ru": "Предположим, существует доступный для записи файл. Что произойдёт при его открытии в режиме w?"
+    },
+    "Assume the parent of toolkit is on sys.path. Which imports are valid? (Select two answers.)": {
+      "uz": "toolkit papkasining ota-papkasi sys.path da turibdi deb faraz qiling. Qaysi importlar to‘g‘ri? (Ikkita javobni tanlang.)",
+      "ru": "Предположим, родительская папка toolkit находится в sys.path. Какие импорты корректны? (Выберите два ответа.)"
+    },
+    "Assuming that a Pepperoni Pizza costs $2.99, write a valid Python line of code that creates a pizzeria's menu entry within the pizza_menu dictionary (with \"Pepperoni Pizza\" as the key).": {
+      "uz": "Pepperoni Pizza narxi $2.99 deb hisoblab, pizza_menu lug‘atida (\"Pepperoni Pizza\" kaliti bilan) yozuv yaratuvchi to‘g‘ri Python kod qatorini yozing.",
+      "ru": "Считая, что Pepperoni Pizza стоит $2.99, напишите корректную строку кода Python, создающую запись в словаре pizza_menu (с ключом \"Pepperoni Pizza\")."
+    },
+    "Assuming that the code below has been executed successfully, which of the following expressions evaluate to True? (Select two answers.)": {
+      "uz": "Quyidagi kod muvaffaqiyatli bajarildi deb hisoblab, qaysi ifodalar True qiymatini beradi? (Ikkita javobni tanlang.)",
+      "ru": "Предполагая, что приведённый ниже код выполнен успешно, какие из следующих выражений дают True? (Выберите два ответа.)"
+    },
+    "Assuming that the code has been executed successfully, which of the following expressions will always evaluate to True? (Select two answers.)": {
+      "uz": "Kod muvaffaqiyatli bajarildi deb hisoblab, qaysi ifodalar doim True qiymatini beradi? (Ikkita javobni tanlang.)",
+      "ru": "Предполагая, что код выполнен успешно, какие из следующих выражений всегда дают True? (Выберите два ответа.)"
+    },
+    "Assuming that the following assignment has been successfully executed, select the expressions which will not raise any exception. (Select two expressions.)": {
+      "uz": "Quyidagi o‘zlashtirish muvaffaqiyatli bajarildi deb hisoblab, hech qanday istisno (exception) chiqarmaydigan ifodalarni tanlang. (Ikkita ifodani tanlang.)",
+      "ru": "Предполагая, что следующее присваивание выполнено успешно, выберите выражения, которые не вызовут исключений. (Выберите два выражения.)"
+    },
+    "Assuming that the following assignment has been successfully executed, which of the following expressions evaluate to False? (Select two expressions.)": {
+      "uz": "Quyidagi o‘zlashtirish muvaffaqiyatli bajarildi deb hisoblab, qaysi ifodalar False qiymatini beradi? (Ikkita ifodani tanlang.)",
+      "ru": "Предполагая, что следующее присваивание выполнено успешно, какие выражения дают False? (Выберите два выражения.)"
+    },
+    "Assuming that the following assignment has been successfully executed, which of the following expressions evaluate to True? (Select two expressions.)": {
+      "uz": "Quyidagi o‘zlashtirish muvaffaqiyatli bajarildi deb hisoblab, qaysi ifodalar True qiymatini beradi? (Ikkita ifodani tanlang.)",
+      "ru": "Предполагая, что следующее присваивание выполнено успешно, какие выражения дают True? (Выберите два выражения.)"
+    },
+    "Assuming that the pizza_menu dictionary contains pizza:price pairs, write a valid Python line of code that retrieves the Margherita Pizza price and assigns it to the charge variable.": {
+      "uz": "pizza_menu lug‘atida pizza:narx juftliklari bor deb hisoblab, Margherita Pizza narxini olib charge o‘zgaruvchisiga yuklovchi to‘g‘ri Python kodini yozing.",
+      "ru": "Считая, что словарь pizza_menu содержит пары пицца:цена, напишите строку кода Python, которая получает цену Margherita Pizza и присваивает её переменной charge."
+    },
+    "Assuming that the pizza_menu dictionary contains pizza:price pairs, write a valid Python line of code which adds Prosciutto Pizza at $1.39 to the dictionary.": {
+      "uz": "pizza_menu lug‘atida pizza:narx juftliklari bor deb hisoblab, lug‘atga Prosciutto Pizza ni $1.39 narx bilan qo‘shuvchi to‘g‘ri Python kodini yozing.",
+      "ru": "Считая, что словарь pizza_menu содержит пары пицца:цена, напишите строку кода Python, добавляющую Prosciutto Pizza по цене $1.39 в словарь."
+    },
+    "Assuming that the snippet below has been executed successfully, which of the following expressions will evaluate to True? (Select two answers.)": {
+      "uz": "Quyidagi kod muvaffaqiyatli bajarildi deb hisoblab, qaysi ifodalar True qiymatini beradi? (Ikkita javobni tanlang.)",
+      "ru": "Предполагая, что фрагмент кода ниже выполнен успешно, какие выражения дадут True? (Выберите два ответа.)"
+    },
+    "How many asterisks ( * ) does the code output to the screen?": {
+      "uz": "Kod ekranga nechta yulduzcha ( * ) chiqaradi?",
+      "ru": "Сколько звёздочек ( * ) выведет код на экран?"
+    },
+    "Match each Python literal (\"'\", False, -1_999, -1.999) to its corresponding data type.": {
+      "uz": "Har bir Python literalini (\"'\", False, -1_999, -1.999) unga mos ma’lumot turiga moslang.",
+      "ru": "Сопоставьте каждый литерал Python (\"'\", False, -1_999, -1.999) с соответствующим типом данных."
+    },
+    "Match each Python literal (\"False\", True, 1_000_000, 1.41421356237) to its corresponding data type.": {
+      "uz": "Har bir Python literalini (\"False\", True, 1_000_000, 1.41421356237) unga mos ma’lumot turiga moslang.",
+      "ru": "Сопоставьте каждый литерал Python (\"False\", True, 1_000_000, 1.41421356237) с соответствующим типом данных."
+    },
+    "Match each Python literal (\"\\\"\", False, -1, -.1) to its corresponding data type.": {
+      "uz": "Har bir Python literalini (\"\\\"\", False, -1, -.1) unga mos ma’lumot turiga moslang.",
+      "ru": "Сопоставьте каждый литерал Python (\"\\\"\", False, -1, -.1) с соответствующим типом данных."
+    },
+    "To run the code given as a source file whose name has the .py extension, you need to have:": {
+      "uz": "Kengaytmasi .py bo‘lgan manba faylidagi kodni ishga tushirish uchun sizda nima bo‘lishi kerak:",
+      "ru": "Чтобы запустить код из исходного файла с расширением .py, вам необходимо иметь:"
+    },
+    "What does the code print?": {
+      "uz": "Kod ekranga nima chiqaradi?",
+      "ru": "Что выведет этот код?"
+    },
+    "What happens when the user runs the following code?": {
+      "uz": "Foydalanuvchi quyidagi kodni ishga tushirganda nima sodir bo‘ladi?",
+      "ru": "Что произойдёт при запуске следующего кода?"
+    },
+    "What is false about exceptions in Python? (Select two answers.)": {
+      "uz": "Python’dagi istisnolar (exceptions) haqida qaysi fikrlar noto‘g‘ri? (Ikkita javobni tanlang.)",
+      "ru": "Что неверно об исключениях в Python? (Выберите два ответа.)"
+    },
+    "What is the expected behavior of the following code?": {
+      "uz": "Quyidagi kodning kutilayotgan ishlashi qanday?",
+      "ru": "Каково ожидаемое поведение следующего кода?"
+    },
+    "What is the expected output of the following code?": {
+      "uz": "Quyidagi kodning kutilayotgan natijasi nima?",
+      "ru": "Какой ожидаемый вывод следующего кода?"
+    },
+    "What is the expected output of the following snippet?": {
+      "uz": "Quyidagi kod parchasining kutilayotgan natijasi nima?",
+      "ru": "Какой ожидаемый вывод следующего фрагмента кода?"
+    },
+    "What is the expected output?": {
+      "uz": "Kutilayotgan natija nima?",
+      "ru": "Какой ожидаемый вывод?"
+    },
+    "What is the expected result of running the following code?": {
+      "uz": "Quyidagi kodni ishga tushirishdan kutilayotgan natija nima?",
+      "ru": "Какой ожидаемый результат выполнения следующего кода?"
+    },
+    "What is the expected result of the following code?": {
+      "uz": "Quyidagi kodning kutilayotgan natijasi nima?",
+      "ru": "Какой ожидаемый результат следующего кода?"
+    },
+    "What is true about exceptions in Python? (Select two answers.)": {
+      "uz": "Python’dagi istisnolar (exceptions) haqida qaysi fikrlar to‘g‘ri? (Ikkita javobni tanlang.)",
+      "ru": "Что верно об исключениях в Python? (Выберите два ответа.)"
+    },
+    "What is true about the following snippet? (Select two answers.)": {
+      "uz": "Quyidagi kod parchasi haqida nima to‘g‘ri? (Ikkita javobni tanlang.)",
+      "ru": "Что верно о следующем фрагменте кода? (Выберите два ответа.)"
+    },
+    "What is true about tuples? (Select two answers.)": {
+      "uz": "Kortejlar (tuples) haqida nima to‘g‘ri? (Ikkita javobni tanlang.)",
+      "ru": "Что верно о кортежах (tuples)? (Выберите два ответа.)"
+    },
+    "Which expressions always evaluate to True after this code? (Select two answers.)": {
+      "uz": "Bu koddan keyin qaysi ifodalar doim True qiymatini beradi? (Ikkita javobni tanlang.)",
+      "ru": "Какие выражения всегда дают True после выполнения этого кода? (Выберите два ответа.)"
+    },
+    "Which expressions evaluate to True? (Select two answers.)": {
+      "uz": "Qaysi ifodalar True qiymatini beradi? (Ikkita javobni tanlang.)",
+      "ru": "Какие выражения дают True? (Выберите два ответа.)"
+    },
+    "Which expressions produce [2, 4]? (Select two answers.)": {
+      "uz": "Qaysi ifodalar [2, 4] natijasini beradi? (Ikkita javobni tanlang.)",
+      "ru": "Какие выражения дают результат [2, 4]? (Выберите два ответа.)"
+    },
+    "Which invocations are valid? (Select two answers.)": {
+      "uz": "Qaysi chaqiruvlar to‘g‘ri? (Ikkita javobni tanlang.)",
+      "ru": "Какие вызовы корректны? (Выберите два ответа.)"
+    },
+    "Which lines can replace the comment to produce [2, 5, 5]? (Select two answers.)": {
+      "uz": "[2, 5, 5] natijasini olish uchun izoh (comment) o‘rniga qaysi qatorlarni qo‘yish mumkin? (Ikkita javobni tanlang.)",
+      "ru": "Какие строки могут заменить комментарий, чтобы получить [2, 5, 5]? (Выберите два ответа.)"
+    },
+    "Which of the following are valid Python variable names? (Select four answers.)": {
+      "uz": "Quyidagilardan qaysilari to‘g‘ri Python o‘zgaruvchi nomlari? (To‘rtta javobni tanlang.)",
+      "ru": "Какие из следующих имён являются допустимыми именами переменных Python? (Выберите четыре ответа.)"
+    },
+    "Which of the following expressions evaluate to True? (Select two answers.)": {
+      "uz": "Quyidagi ifodalardan qaysilari True qiymatini beradi? (Ikkita javobni tanlang.)",
+      "ru": "Какие из следующих выражений дают True? (Выберите два ответа.)"
+    },
+    "Which of the following expressions evaluate to a non-zero result? (Select two answers.)": {
+      "uz": "Quyidagi ifodalardan qaysilari noldan farqli natija beradi? (Ikkita javobni tanlang.)",
+      "ru": "Какие из следующих выражений дают ненулевой результат? (Выберите два ответа.)"
+    },
+    "Which of the following expressions evaluate to a zero result? (Select two answers.)": {
+      "uz": "Quyidagi ifodalardan qaysilari nol natija beradi? (Ikkita javobni tanlang.)",
+      "ru": "Какие из следующих выражений дают нулевой результат? (Выберите два ответа.)"
+    },
+    "Which of the following expressions evaluate to zero? (Select two answers.)": {
+      "uz": "Quyidagi ifodalardan qaysilari nolga teng? (Ikkita javobni tanlang.)",
+      "ru": "Какие из следующих выражений равны нулю? (Выберите два ответа.)"
+    },
+    "Which of the following functions can be invoked with one argument?": {
+      "uz": "Quyidagi funksiyalardan qaysi birini bitta argument bilan chaqirish mumkin?",
+      "ru": "Какую из следующих функций можно вызвать с одним аргументом?"
+    },
+    "Which of the following functions can be invoked with three arguments?": {
+      "uz": "Quyidagi funksiyalardan qaysi birini uchta argument bilan chaqirish mumkin?",
+      "ru": "Какую из следующих функций можно вызвать с тремя аргументами?"
+    },
+    "Which of the following functions cannot be invoked with one argument?": {
+      "uz": "Quyidagi funksiyalardan qaysi birini bitta argument bilan chaqirib bo‘lmaydi?",
+      "ru": "Какую из следующих функций нельзя вызвать с одним аргументом?"
+    },
+    "Which of the following identifiers are legal Python variable names? (Select four answers.)": {
+      "uz": "Quyidagi identifikatorlardan qaysilari qonuniy Python o‘zgaruvchi nomlari? (To‘rtta javobni tanlang.)",
+      "ru": "Какие из следующих идентификаторов являются допустимыми именами переменных Python? (Выберите четыре ответа.)"
+    },
+    "Which of the following invocations are valid? (Select two answers.)": {
+      "uz": "Quyidagi chaqiruvlardan qaysilari to‘g‘ri? (Ikkita javobni tanlang.)",
+      "ru": "Какие из следующих вызовов корректны? (Выберите два ответа.)"
+    },
+    "Which of the following lines of code will work flawlessly when put independently inside the dup() method in order to make the snippet's output equal to [0, 1, 1]? (Select two answers.)": {
+      "uz": "Natija [0, 1, 1] bo‘lishi uchun dup() metodi ichiga alohida qo‘yilganda qaysi kod qatorlari xatosiz ishlaydi? (Ikkita javobni tanlang.)",
+      "ru": "Какие из следующих строк кода сработают без ошибок внутри метода dup(), чтобы вывод стал [0, 1, 1]? (Выберите два ответа.)"
+    },
+    "Which of the following sentences are true? (Select two answers.)": {
+      "uz": "Quyidagi gaplardan qaysilari to‘g‘ri? (Ikkita javobni tanlang.)",
+      "ru": "Какие из следующих утверждений верны? (Выберите два ответа.)"
+    },
+    "Which of the following snippets correctly define a function? (Select two answers.)": {
+      "uz": "Quyidagi kodlardan qaysilari funksiyani to‘g‘ri e’lon qiladi? (Ikkita javobni tanlang.)",
+      "ru": "Какие из следующих фрагментов кода правильно определяют функцию? (Выберите два ответа.)"
+    },
+    "Which of the following snippets will execute without raising any unhandled exceptions? (Select two answers.)": {
+      "uz": "Quyidagi kodlardan qaysilari ushlanmagan istisno (unhandled exception) chiqarmasdan bajariladi? (Ikkita javobni tanlang.)",
+      "ru": "Какие из следующих фрагментов кода выполнятся без необработанных исключений? (Выберите два ответа.)"
+    },
+    "Which of the following statements are true? (Select two answers.)": {
+      "uz": "Quyidagi bayonotlardan qaysilari to‘g‘ri? (Ikkita javobni tanlang.)",
+      "ru": "Какие из следующих утверждений верны? (Выберите два ответа.)"
+    },
+    "Which one of the platform module functions should be used to determine the Python version?": {
+      "uz": "Python versiyasini aniqlash uchun platform modulining qaysi funksiyasidan foydalanish kerak?",
+      "ru": "Какую функцию модуля platform следует использовать для определения версии Python?"
+    },
+    "Which pair of conditional expressions completes the two elif headers so that the code outputs ### to the screen?": {
+      "uz": "Kod ekranga ### chiqarishi uchun ikkita elif sarlavhasini qaysi shart ifodalari juftligi to‘ldiradi?",
+      "ru": "Какая пара условных выражений завершает два заголовка elif так, чтобы код вывел ###?"
+    },
+    "Which pair of conditional expressions in the if and elif headers makes the code output # to the screen?": {
+      "uz": "Kod ekranga # chiqarishi uchun if va elif sarlavhalarida qaysi shart ifodalari juftligi bo‘lishi kerak?",
+      "ru": "Какая пара условных выражений в заголовках if и elif заставит код вывести #?"
+    },
+    "Which pair of conditional expressions in the if and elif headers makes the code output ## to the screen?": {
+      "uz": "Kod ekranga ## chiqarishi uchun if va elif sarlavhalarida qaysi shart ifodalari juftligi bo‘lishi kerak?",
+      "ru": "Какая пара условных выражений в заголовках if и elif заставит код вывести ##?"
+    },
+    "Which pair of headers completes the code so that it prints Did you ever! to the screen?": {
+      "uz": "Kod ekranga Did you ever! chiqarishi uchun uni qaysi sarlavhalar juftligi to‘ldiradi?",
+      "ru": "Какая пара заголовков завершает код так, чтобы он вывел Did you ever!?"
+    },
+    "Which pair of headers completes the code so that it prints Not a number to the screen?": {
+      "uz": "Kod ekranga Not a number chiqarishi uchun uni qaysi sarlavhalar juftligi to‘ldiradi?",
+      "ru": "Какая пара заголовков завершает код так, чтобы он вывел Not a number?"
+    },
+    "Which platform function returns the Python version as a string?": {
+      "uz": "platform modulining qaysi funksiyasi Python versiyasini satr (string) sifatida qaytaradi?",
+      "ru": "Какая функция модуля platform возвращает версию Python в виде строки?"
+    },
+    "Which snippets execute without an unhandled exception? (Select two answers.)": {
+      "uz": "Qaysi kodlar ushlanmagan istisnosiz bajariladi? (Ikkita javobni tanlang.)",
+      "ru": "Какие фрагменты кода выполняются без необработанного исключения? (Выберите два ответа.)"
+    },
+    "Which snippets print the value stored in the module settings.py? (Select two answers.)": {
+      "uz": "Qaysi kodlar settings.py modulida saqlangan qiymatni chop etadi? (Ikkita javobni tanlang.)",
+      "ru": "Какие фрагменты кода выводят значение, хранящееся в модуле settings.py? (Выберите два ответа.)"
+    },
+    "Which statements are true? (Select two answers.)": {
+      "uz": "Qaysi bayonotlar to‘g‘ri? (Ikkita javobni tanlang.)",
+      "ru": "Какие утверждения верны? (Выберите два ответа.)"
+    },
+    "Which strings are printed? (Select two answers.)": {
+      "uz": "Qaysi satrlar chop etiladi? (Ikkita javobni tanlang.)",
+      "ru": "Какие строки будут выведены? (Выберите два ответа.)"
+    },
+    "With regards to the directory structure below, select the proper forms of the directives in order to import module_c. (Select two answers.)": {
+      "uz": "Quyidagi papka tuzilishiga ko‘ra, module_c ni import qilish uchun to‘g‘ri ko‘rsatmalarni tanlang. (Ikkita javobni tanlang.)",
+      "ru": "Учитывая структуру каталогов ниже, выберите правильные формы директив для импорта module_c. (Выберите два ответа.)"
+    },
+    "Write a Python for-loop header using the provided tokens so the loop body executes with the counter variable going through the values 0, 2, and 4 (in that order).": {
+      "uz": "Berilgan elementlardan foydalanib, counter o‘zgaruvchisi 0, 2 va 4 qiymatlarni (shu tartibda) oladigan Python for-sikl sarlavhasini yozing.",
+      "ru": "Напишите заголовок цикла for в Python, чтобы переменная counter принимала значения 0, 2 и 4 (в этом порядке)."
+    },
+    "Write a Python for-loop header using the provided tokens so the loop body executes with the number variable going through the values -3, -2, and -1 (in that order).": {
+      "uz": "Berilgan elementlardan foydalanib, number o‘zgaruvchisi -3, -2 va -1 qiymatlarni (shu tartibda) oladigan Python for-sikl sarlavhasini yozing.",
+      "ru": "Напишите заголовок цикла for в Python, чтобы переменная number принимала значения -3, -2 и -1 (в этом порядке)."
+    },
+    "Write a Python for-loop header using the provided tokens so the loop executes its body with the level variable going through the values 5, 4, and 3 (in that order).": {
+      "uz": "Berilgan elementlardan foydalanib, level o‘zgaruvchisi 5, 4 va 3 qiymatlarni (shu tartibda) oladigan Python for-sikl sarlavhasini yozing.",
+      "ru": "Напишите заголовок цикла for в Python, чтобы переменная level принимала значения 5, 4 и 3 (в этом порядке)."
+    },
+    "Write the Python conditional header that guarantees a statement is executed when the discount variable is less than or equal to 15.0.": {
+      "uz": "discount o‘zgaruvchisi 15.0 dan kichik yoki teng bo‘lganda bajarilishini ta’minlaydigan Python shart sarlavhasini yozing.",
+      "ru": "Напишите заголовок условного оператора Python, гарантирующий выполнение инструкции, когда переменная discount меньше или равна 15.0."
+    },
+    "Write the Python conditional header that guarantees a statement is executed when the places_occupied variable is greater than 0.": {
+      "uz": "places_occupied o‘zgaruvchisi 0 dan katta bo‘lganda bajarilishini ta’minlaydigan Python shart sarlavhasini yozing.",
+      "ru": "Напишите заголовок условного оператора Python, гарантирующий выполнение инструкции, когда переменная places_occupied больше 0."
+    },
+    "Write the complete Python statement to ask the user for a float value using the prompt \"Enter speed in knots:\" and assign it to the velocity variable.": {
+      "uz": "Foydalanuvchidan \"Enter speed in knots:\" so‘rovi bilan haqiqiy (float) son so‘rab, uni velocity o‘zgaruvchisiga yuklovchi to‘liq Python buyrug‘ini yozing.",
+      "ru": "Напишите полную инструкцию Python, чтобы запросить у пользователя вещественное число (float) с подсказкой \"Enter speed in knots:\" и присвоить его переменной velocity."
+    },
+    "Write the complete Python statement to ask the user for an integer value using the prompt \"Enter major version number:\" and assign it to the version variable.": {
+      "uz": "Foydalanuvchidan \"Enter major version number:\" so‘rovi bilan butun (int) son so‘rab, uni version o‘zgaruvchisiga yuklovchi to‘liq Python buyrug‘ini yozing.",
+      "ru": "Напишите полную инструкцию Python, чтобы запросить у пользователя целое число с подсказкой \"Enter major version number:\" и присвоить его переменной version."
+    },
+    "Write the complete Python statement to read a floor number as an integer from user input using the prompt \"Enter floor number:\" and store it in variable floor.": {
+      "uz": "Foydalanuvchidan \"Enter floor number:\" so‘rovi bilan qavat raqamini butun son sifatida o‘qib, floor o‘zgaruvchisiga saqlovchi to‘liq Python buyrug‘ini yozing.",
+      "ru": "Напишите полную инструкцию Python для чтения номера этажа как целого числа с подсказкой \"Enter floor number:\" и сохранения в переменную floor."
+    },
+    "Write the complete Python statement to read a password string from the user using input() with the prompt \"Enter password:\" and store it in variable password.": {
+      "uz": "input() yordamida \"Enter password:\" so‘rovi bilan parol satrini o‘qib, password o‘zgaruvchisiga saqlovchi to‘liq Python buyrug‘ini yozing.",
+      "ru": "Напишите полную инструкцию Python для чтения строки пароля через input() с подсказкой \"Enter password:\" и сохранения в переменную password."
+    },
+    "Write the complete Python statement to read an item price as a floating-point number using the prompt \"Enter item price: \" and store it in variable price.": {
+      "uz": "\"Enter item price: \" so‘rovi bilan mahsulot narxini o‘nlik son sifatida o‘qib, price o‘zgaruvchisiga saqlovchi to‘liq Python buyrug‘ini yozing.",
+      "ru": "Напишите полную инструкцию Python для чтения цены товара как числа с плавающей точкой с подсказкой \"Enter item price: \" и сохранения в переменную price."
+    },
+    "Write the complete print() statement to output 100x120 using width, height, and the sep keyword argument.": {
+      "uz": "width, height va sep kalit so‘z argumentidan foydalanib 100x120 chiqaradigan to‘liq print() buyrug‘ini yozing.",
+      "ru": "Напишите полную инструкцию print() для вывода 100x120 с использованием width, height и именованного аргумента sep."
+    }
+  },
+  "options": {
+    "A .pyc file can contain cached bytecode.": {
+      "uz": ".pyc faylida keshlangan baytkod bo‘lishi mumkin.",
+      "ru": "Файл .pyc может содержать кэшированный байт-код."
+    },
+    "A code point identifies a character numerically.": {
+      "uz": "Kod nuqtasi (code point) belgini raqamli tarzda aniqlaydi.",
+      "ru": "Кодовая точка (code point) определяет символ числом."
+    },
+    "A code point is a number assigned to a given character.": {
+      "uz": "Kod nuqtasi — berilgan belgiga biriktirilgan raqam.",
+      "ru": "Кодовая точка — это число, присвоенное данному символу."
+    },
+    "A function cannot invoke itself.": {
+      "uz": "Funksiya o‘zini o‘zi chaqira olmaydi.",
+      "ru": "Функция не может вызывать саму себя."
+    },
+    "A function declaration may be located anywhere inside the source code.": {
+      "uz": "Funksiya e’loni manba kodining istalgan joyida bo‘lishi mumkin.",
+      "ru": "Объявление функции может располагаться в любом месте исходного кода."
+    },
+    "A module may define functions and classes.": {
+      "uz": "Modul funksiyalar va klasslarni belgilashi mumkin.",
+      "ru": "Модуль может определять функции и классы."
+    },
+    "ADDITION > DIVISION > EXPONENTIATION": {
+      "uz": "QO‘SHISH > BO‘LISH > DARAJAGA KO‘TARISH",
+      "ru": "СЛОЖЕНИЕ > ДЕЛЕНИЕ > ВОЗВЕДЕНИЕ В СТЕПЕНЬ"
+    },
+    "ASCII and Unicode are identical.": {
+      "uz": "ASCII va Unicode bir xil.",
+      "ru": "ASCII и Unicode идентичны."
+    },
+    "ASCII is synonymous with UTF-8.": {
+      "uz": "ASCII — UTF-8 ning sinonimi.",
+      "ru": "ASCII является синонимом UTF-8."
+    },
+    "All tuple elements must be of the same type.": {
+      "uz": "Kortejning barcha elementlari bir xil turda bo‘lishi shart.",
+      "ru": "Все элементы кортежа должны быть одного типа."
+    },
+    "An object address": {
+      "uz": "Obyekt manzili",
+      "ru": "Адрес объекта"
+    },
+    "An unhandled exception": {
+      "uz": "Ushlanmagan istisno (xatolik)",
+      "ru": "Необработанное исключение"
+    },
+    "An unhandled exception causes the program to terminate.": {
+      "uz": "Ushlanmagan istisno dasturning to‘xtashiga olib keladi.",
+      "ru": "Необработанное исключение приводит к завершению программы."
+    },
+    "Any code put inside the try branch is always fully executed.": {
+      "uz": "try blokidagi barcha kod har doim to‘liq bajariladi.",
+      "ru": "Весь код внутри блока try всегда выполняется полностью."
+    },
+    "DIVISION > EXPONENTIATION > ADDITION": {
+      "uz": "BO‘LISH > DARAJAGA KO‘TARISH > QO‘SHISH",
+      "ru": "ДЕЛЕНИЕ > ВОЗВЕДЕНИЕ В СТЕПЕНЬ > СЛОЖЕНИЕ"
+    },
+    "EXPONENTIATION > ADDITION > DIVISION": {
+      "uz": "DARAJAGA KO‘TARISH > QO‘SHISH > BO‘LISH",
+      "ru": "ВОЗВЕДЕНИЕ В СТЕПЕНЬ > СЛОЖЕНИЕ > ДЕЛЕНИЕ"
+    },
+    "EXPONENTIATION > DIVISION > ADDITION": {
+      "uz": "DARAJAGA KO‘TARISH > BO‘LISH > QO‘SHISH",
+      "ru": "ВОЗВЕДЕНИЕ В СТЕПЕНЬ > ДЕЛЕНИЕ > СЛОЖЕНИЕ"
+    },
+    "EXPONENTIATION > MULTIPLICATION > SUBTRACTION": {
+      "uz": "DARAJAGA KO‘TARISH > KO‘PAYTIRISH > AYIRISH",
+      "ru": "ВОЗВЕДЕНИЕ В СТЕПЕНЬ > УМНОЖЕНИЕ > ВЫЧИТАНИЕ"
+    },
+    "EXPONENTIATION > SUBTRACTION > MULTIPLICATION": {
+      "uz": "DARAJAGA KO‘TARISH > AYIRISH > KO‘PAYTIRISH",
+      "ru": "ВОЗВЕДЕНИЕ В СТЕПЕНЬ > ВЫЧИТАНИЕ > УМНОЖЕНИЕ"
+    },
+    "Error message": {
+      "uz": "Xato xabari (Error message)",
+      "ru": "Сообщение об ошибке (Error message)"
+    },
+    "Every package must be a .zip file.": {
+      "uz": "Har bir paket .zip fayl bo‘lishi shart.",
+      "ru": "Каждый пакет должен быть .zip-файлом."
+    },
+    "Existing content is preserved.": {
+      "uz": "Mavjud tarkib saqlanib qoladi.",
+      "ru": "Существующее содержимое сохраняется."
+    },
+    "Existing content is truncated.": {
+      "uz": "Mavjud tarkib o‘chirib tozalanadi.",
+      "ru": "Существующее содержимое стирается."
+    },
+    "II in ASCII stands for Information Interchange.": {
+      "uz": "ASCII dagi II — Information Interchange (Axborot almashinuvi) degani.",
+      "ru": "II в ASCII означает Information Interchange (обмен информацией)."
+    },
+    "If any of the raised exceptions remains unhandled, an error message is printed, and program execution continues.": {
+      "uz": "Agar istisnolardan biri ushlanmay qolsa, xato xabari chiqariladi va dastur ishlashda davom etadi.",
+      "ru": "Если исключение остаётся необработанным, выводится сообщение об ошибке, и программа продолжает работу."
+    },
+    "If any of the raised exceptions remains unhandled, program execution is terminated and an error message is printed.": {
+      "uz": "Agar istisnolardan biri ushlanmay qolsa, dastur to‘xtaydi va xato xabari chiqariladi.",
+      "ru": "Если исключение остаётся необработанным, выполнение программы прекращается и выводится сообщение об ошибке."
+    },
+    "IndexError may be raised when you try to access a nonexistent dictionary element.": {
+      "uz": "Mavjud bo‘lmagan lug‘at elementiga murojaat qilganda IndexError chiqishi mumkin.",
+      "ru": "IndexError может возникнуть при обращении к несуществующему элементу словаря."
+    },
+    "IndexError may be raised when you try to access a nonexistent dictionary key.": {
+      "uz": "Mavjud bo‘lmagan lug‘at kalitiga murojaat qilganda IndexError chiqishi mumkin.",
+      "ru": "IndexError может возникнуть при обращении к несуществующему ключу словаря."
+    },
+    "IndexError may be raised when you try to access a nonexistent list element.": {
+      "uz": "Mavjud bo‘lmagan ro‘yxat elementiga murojaat qilganda IndexError chiqishi mumkin.",
+      "ru": "IndexError может возникнуть при обращении к несуществующему элементу списка."
+    },
+    "It outputs 'tuple' object does not support item assignment.": {
+      "uz": "'tuple' object does not support item assignment xatosini chiqaradi.",
+      "ru": "Выводит 'tuple' object does not support item assignment."
+    },
+    "It outputs 1.": {
+      "uz": "1 ni chiqaradi.",
+      "ru": "Выводит 1."
+    },
+    "It outputs 3.": {
+      "uz": "3 ni chiqaradi.",
+      "ru": "Выводит 3."
+    },
+    "It outputs 6.": {
+      "uz": "6 ni chiqaradi.",
+      "ru": "Выводит 6."
+    },
+    "It outputs None.": {
+      "uz": "None ni chiqaradi.",
+      "ru": "Выводит None."
+    },
+    "It outputs list assignment index out of range.": {
+      "uz": "list assignment index out of range xatosini chiqaradi.",
+      "ru": "Выводит list assignment index out of range."
+    },
+    "It raises an exception.": {
+      "uz": "Istisno (xatolik) chiqaradi.",
+      "ru": "Вызывает исключение."
+    },
+    "It's technically possible to name a variable using an already existing function name, but it will shadow that function.": {
+      "uz": "O‘zgaruvchiga mavjud funksiya nomini berish texnik jihatdan mumkin, lekin u funksiyani yashirib (shadow) qo‘yadi.",
+      "ru": "Технически можно назвать переменную именем существующей функции, но это перекроет (затенит) эту функцию."
+    },
+    "MULTIPLICATION > EXPONENTIATION > SUBTRACTION": {
+      "uz": "KO‘PAYTIRISH > DARAJAGA KO‘TARISH > AYIRISH",
+      "ru": "УМНОЖЕНИЕ > ВОЗВЕДЕНИЕ В СТЕПЕНЬ > ВЫЧИТАНИЕ"
+    },
+    "More than one except branch can be executed when an exception is raised.": {
+      "uz": "Istisno yuz berganda birdan ortiq except bloki bajarilishi mumkin.",
+      "ru": "При возникновении исключения может выполниться более одной ветви except."
+    },
+    "SUBTRACTION > MULTIPLICATION > EXPONENTIATION": {
+      "uz": "AYIRISH > KO‘PAYTIRISH > DARAJAGA KO‘TARISH",
+      "ru": "ВЫЧИТАНИЕ > УМНОЖЕНИЕ > ВОЗВЕДЕНИЕ В СТЕПЕНЬ"
+    },
+    "Slicing a list can raise an exception.": {
+      "uz": "Ro‘yxatdan kesim (slice) olish istisno chiqarishi mumkin.",
+      "ru": "Срез списка может вызвать исключение."
+    },
+    "The + operator can be applied to tuples and means concatenation.": {
+      "uz": "+ operatorini kortejlarga qo‘llash mumkin va u birlashtirishni anglatadi.",
+      "ru": "Оператор + можно применять к кортежам, он означает конкатенацию."
+    },
+    "The .append() method can be used to extend any tuple.": {
+      "uz": ".append() metodidan istalgan kortejni kengaytirish uchun foydalanish mumkin.",
+      "ru": "Метод .append() можно использовать для расширения любого кортежа."
+    },
+    "The code enters an infinite loop.": {
+      "uz": "Kod cheksiz siklga tushib qoladi.",
+      "ru": "Код попадает в бесконечный цикл."
+    },
+    "The code is erroneous and cannot be run.": {
+      "uz": "Kod xato va ishga tushmaydi.",
+      "ru": "Код содержит ошибку и не может быть выполнен."
+    },
+    "The code is erroneous and it will not execute.": {
+      "uz": "Kod xato va bajarilmaydi.",
+      "ru": "Код содержит ошибку и не выполнится."
+    },
+    "The code outputs 1.": {
+      "uz": "Kod 1 ni chiqaradi.",
+      "ru": "Код выводит 1."
+    },
+    "The code outputs 2.": {
+      "uz": "Kod 2 ni chiqaradi.",
+      "ru": "Код выводит 2."
+    },
+    "The code outputs 3.": {
+      "uz": "Kod 3 ni chiqaradi.",
+      "ru": "Код выводит 3."
+    },
+    "The code outputs nothing.": {
+      "uz": "Kod hech narsa chiqarmaydi.",
+      "ru": "Код ничего не выводит."
+    },
+    "The code prints 0.": {
+      "uz": "Kod 0 ni chop etadi.",
+      "ru": "Код печатает 0."
+    },
+    "The code prints 1.": {
+      "uz": "Kod 1 ni chop etadi.",
+      "ru": "Код печатает 1."
+    },
+    "The code prints 2.": {
+      "uz": "Kod 2 ni chop etadi.",
+      "ru": "Код печатает 2."
+    },
+    "The code produces no output.": {
+      "uz": "Kod hech qanday natija chiqarmaydi.",
+      "ru": "Код ничего не выводит."
+    },
+    "The code put inside the try branch may not be fully executed.": {
+      "uz": "try blokidagi kod to‘liq bajarilmasligi mumkin.",
+      "ru": "Код внутри блока try может выполниться не полностью."
+    },
+    "The code raises an exception and outputs nothing.": {
+      "uz": "Kod istisno chiqaradi va hech narsa chop etmaydi.",
+      "ru": "Код вызывает исключение и ничего не выводит."
+    },
+    "The code raises an unhandled IndexError.": {
+      "uz": "Kod ushlanmagan IndexError chiqaradi.",
+      "ru": "Код вызывает необработанное исключение IndexError."
+    },
+    "The code raises an unhandled exception.": {
+      "uz": "Kod ushlanmagan istisno chiqaradi.",
+      "ru": "Код вызывает необработанное исключение."
+    },
+    "The code will output the following string: I feel fine.": {
+      "uz": "Kod quyidagi satrni chiqaradi: I feel fine.",
+      "ru": "Код выведет строку: I feel fine."
+    },
+    "The code will output the following string: it's nice to see you.": {
+      "uz": "Kod quyidagi satrni chiqaradi: it's nice to see you.",
+      "ru": "Код выведет строку: it's nice to see you."
+    },
+    "The code will output the following string: what a pity.": {
+      "uz": "Kod quyidagi satrni chiqaradi: what a pity.",
+      "ru": "Код выведет строку: what a pity."
+    },
+    "The code will raise an unhandled exception.": {
+      "uz": "Kod ushlanmagan istisno chiqaradi.",
+      "ru": "Код вызовет необработанное исключение."
+    },
+    "The del keyword can be applied to a single tuple element in order to remove it.": {
+      "uz": "del kalit so‘zini kortejning bitta elementini o‘chirish uchun qo‘llash mumkin.",
+      "ru": "Ключевое слово del можно применить к отдельному элементу кортежа для его удаления."
+    },
+    "The file is opened only for reading.": {
+      "uz": "Fayl faqat o‘qish uchun ochiladi.",
+      "ru": "Файл открывается только для чтения."
+    },
+    "The phrase (1) describes a one-element tuple.": {
+      "uz": "(1) ifodasi bir elementli kortejni bildiradi.",
+      "ru": "Запись (1) описывает кортеж из одного элемента."
+    },
+    "The phrase tuple() can be used to produce an empty tuple.": {
+      "uz": "tuple() ifodasidan bo‘sh kortej yaratish uchun foydalanish mumkin.",
+      "ru": "Вызов tuple() можно использовать для создания пустого кортежа."
+    },
+    "The program enters an infinite loop.": {
+      "uz": "Dastur cheksiz siklga tushadi.",
+      "ru": "Программа входит в бесконечный цикл."
+    },
+    "The program outputs one at sign ( @ ) to the screen.": {
+      "uz": "Dastur ekranga bitta @ belgisini chiqaradi.",
+      "ru": "Программа выводит на экран один символ @."
+    },
+    "The program outputs three at signs ( @@@ ) to the screen.": {
+      "uz": "Dastur ekranga uchta @@@ belgisini chiqaradi.",
+      "ru": "Программа выводит на экран три символа @@@."
+    },
+    "The program outputs two at signs ( @@ ) to the screen.": {
+      "uz": "Dastur ekranga ikkita @@ belgisini chiqaradi.",
+      "ru": "Программа выводит на экран два символа @@."
+    },
+    "The program outputs two at signs ( @@@ ) to the screen.": {
+      "uz": "Dastur ekranga ikkita @@@ belgisini chiqaradi.",
+      "ru": "Программа выводит на экран @@@."
+    },
+    "Tuples are immutable, which means that you're not allowed to change their contents.": {
+      "uz": "Kortejlar o‘zgarmas (immutable), ya’ni ularning tarkibini o‘zgartirish mumkin emas.",
+      "ru": "Кортежи неизменяемы, то есть вы не можете менять их содержимое."
+    },
+    "UTF-8 always uses four bytes per character.": {
+      "uz": "UTF-8 har bir belgi uchun doim to‘rt bayt ishlatadi.",
+      "ru": "UTF-8 всегда использует четыре байта на символ."
+    },
+    "When a function body contains no return expression statement, the function returns None implicitly.": {
+      "uz": "Funksiya tanasida return ifodasi bo‘lmasa, funksiya yashirin tarzda None qaytaradi.",
+      "ru": "Если в теле функции нет return с выражением, она неявно возвращает None."
+    },
+    "Writing always appends.": {
+      "uz": "Yozish har doim oxiriga qo‘shiladi.",
+      "ru": "Запись всегда добавляется в конец."
+    },
+    "You can use indexing in order to get any tuple's element.": {
+      "uz": "Kortejning istalgan elementini olish uchun indekslashdan foydalanishingiz mumkin.",
+      "ru": "Вы можете использовать индексацию для получения любого элемента кортежа."
+    },
+    "\\e is an escape sequence used to mark the end of lines.": {
+      "uz": "\\e — qator oxirini belgilash uchun ishlatiladigan escape-ketma-ketlik.",
+      "ru": "\\e — escape-последовательность для обозначения конца строки."
+    },
+    "\\n represents a newline in Python strings.": {
+      "uz": "\\n Python satrlarida yangi qatorni bildiradi.",
+      "ru": "\\n обозначает перевод строки в строках Python."
+    },
+    "__name__ is always __main__.": {
+      "uz": "__name__ har doim __main__ ga teng.",
+      "ru": "__name__ всегда равно __main__."
+    },
+    "a Python compiler.": {
+      "uz": "Python kompilyatori.",
+      "ru": "компилятор Python."
+    },
+    "a Python editor.": {
+      "uz": "Python muharriri.",
+      "ru": "редактор Python."
+    },
+    "a Python interpreter.": {
+      "uz": "Python interpretatori.",
+      "ru": "интерпретатор Python."
+    },
+    "a binary code.": {
+      "uz": "ikkilik kod.",
+      "ru": "двоичный код."
+    },
+    "a compiler.": {
+      "uz": "kompilyator.",
+      "ru": "компилятор."
+    },
+    "a linker.": {
+      "uz": "bog‘lovchi (linker).",
+      "ru": "компоновщик (linker)."
+    },
+    "a list of keywords.": {
+      "uz": "kalit so‘zlar ro‘yxati.",
+      "ru": "список ключевых слов."
+    },
+    "a sequence of ASCII characters.": {
+      "uz": "ASCII belgilar ketma-ketligi.",
+      "ru": "последовательность символов ASCII."
+    },
+    "a sequence of bits which encodes machine instructions.": {
+      "uz": "mashina ko‘rsatmalarini kodlovchi bitlar ketma-ketligi.",
+      "ru": "последовательность битов, кодирующая машинные инструкции."
+    },
+    "a set of a certain alphabet symbols.": {
+      "uz": "ma’lum bir alifbo belgilari to‘plami.",
+      "ru": "набор символов определённого алфавита."
+    },
+    "a source code.": {
+      "uz": "manba kodi (source code).",
+      "ru": "исходный код."
+    },
+    "an IDE.": {
+      "uz": "IDE.",
+      "ru": "IDE."
+    },
+    "an MS Windows computer.": {
+      "uz": "MS Windows kompyuteri.",
+      "ru": "компьютер с MS Windows."
+    },
+    "an interpreter.": {
+      "uz": "interpretator.",
+      "ru": "интерпретатор."
+    },
+    "machine code.": {
+      "uz": "mashina kodi.",
+      "ru": "машинный код."
+    },
+    "the ASCII code.": {
+      "uz": "ASCII kodi.",
+      "ru": "код ASCII."
+    },
+    "the data from digits.": {
+      "uz": "raqamlardan ma’lumotlarni.",
+      "ru": "данные из цифр."
+    },
+    "the sentences from a set of words.": {
+      "uz": "so‘zlar to‘plamidan gaplarni.",
+      "ru": "предложения из набора слов."
+    },
+    "the symbols from a set of dots.": {
+      "uz": "nuqtalar to‘plamidan belgilarni.",
+      "ru": "символы из набора точек."
+    },
+    "the words from a set of symbols.": {
+      "uz": "belgilar to‘plamidan so‘zlarni.",
+      "ru": "слова из набора символов."
+    },
+    "zero (the code outputs nothing)": {
+      "uz": "nol (kod hech narsa chiqarmaydi)",
+      "ru": "ноль (код ничего не выводит)"
+    }
+  },
+  "explanations": {
+    "A compiler translates source code into an executable binary file.": {
+      "uz": "Kompilyator manba kodini bajariladigan ikkilik (binary) faylga aylantiradi.",
+      "ru": "Компилятор переводит исходный код в исполняемый двоичный файл."
+    },
+    "i_am_a_variable, samplevariable, For (case-sensitive, so For != for), and _fun are valid identifiers. 2nd_class begins with a digit, @home contains an invalid @ symbol, and for is a reserved keyword.": {
+      "uz": "i_am_a_variable, samplevariable, For (katta-kichik harf farqlanadi, shuning uchun For != for) va _fun — to‘g‘ri identifikatorlar. 2nd_class raqam bilan boshlanadi, @home da taqiqlangan @ belgisi bor, for esa band qilingan kalit so‘z.",
+      "ru": "i_am_a_variable, samplevariable, For (регистр учитывается, поэтому For != for) и _fun — допустимые идентификаторы. 2nd_class начинается с цифры, @home содержит недопустимый символ @, а for — зарезервированное ключевое слово."
+    },
+    "true, TRUE, maxValue, and securityinspectorsuperintendentsecretagent007 are valid variable names. True is a reserved keyword, &sleep; contains invalid symbols (& and ;), and 365 begins with a number.": {
+      "uz": "true, TRUE, maxValue va securityinspectorsuperintendentsecretagent007 — to‘g‘ri o‘zgaruvchi nomlari. True band qilingan kalit so‘z, &sleep; da taqiqlangan belgilar (& va ;) bor, 365 esa raqam bilan boshlanadi.",
+      "ru": "true, TRUE, maxValue и securityinspectorsuperintendentsecretagent007 — допустимые имена переменных. True — зарезервированное слово, &sleep; содержит недопустимые символы (& и ;), а 365 начинается с цифры."
+    },
+    "The a = a + a part of code is commented, and the interpreter ignores this line.": {
+      "uz": "Kodning a = a + a qismi izohga (comment) olingan va interpretator bu qatorni e’tiborsiz qoldiradi.",
+      "ru": "Часть кода a = a + a закомментирована, и интерпретатор игнорирует эту строку."
+    },
+    "The interpreter ignores the code lines and inline comments preceded by the # symbol, so a starts as 1 and becomes 1 + 1 = 2.": {
+      "uz": "Interpretator # belgisidan keyingi izohlar va qatorlarni e’tiborsiz qoldiradi, shuning uchun a = 1 dan boshlanib 1 + 1 = 2 bo‘ladi.",
+      "ru": "Интерпретатор игнорирует строки и комментарии после символа #, поэтому a начинается с 1 и становится 1 + 1 = 2."
+    },
+    "The only correct answer looks as follows: floor = int(input(\"Enter floor number:\"))": {
+      "uz": "Yagona to‘g‘ri javob: floor = int(input(\"Enter floor number:\"))",
+      "ru": "Единственный правильный ответ: floor = int(input(\"Enter floor number:\"))"
+    },
+    "The only correct answer looks as follows: print(width, height, sep=\"x\")": {
+      "uz": "Yagona to‘g‘ri javob: print(width, height, sep=\"x\")",
+      "ru": "Единственный правильный ответ: print(width, height, sep=\"x\")"
+    },
+    "The only acceptable answer looks as follows: password = input(\"Enter password:\")": {
+      "uz": "Yagona to‘g‘ri javob: password = input(\"Enter password:\")",
+      "ru": "Единственный правильный ответ: password = input(\"Enter password:\")"
+    },
+    "The only acceptable answer looks as follows: price = float(input(\"Enter item price: \"))": {
+      "uz": "Yagona to‘g‘ri javob: price = float(input(\"Enter item price: \"))",
+      "ru": "Единственный правильный ответ: price = float(input(\"Enter item price: \"))"
+    },
+    "Interpretation (in the IT/programming sense) is a process in which the source code is executed on-the-fly, and this process is not accompanied by the creation of the machine code.": {
+      "uz": "Interpretatsiya — bu manba kodini darhol (on-the-fly) bajarish jarayoni bo‘lib, bunda mashina kodi fayli yaratilmaydi.",
+      "ru": "Интерпретация — это процесс немедленного выполнения исходного кода без создания машинного кода."
+    },
+    "A source code is a code written (usually by humans) in a programming language. This code needs either a compiler or an interpreter to be run.": {
+      "uz": "Manba kodi (source code) — dasturlash tilida yozilgan kod. Uni ishga tushirish uchun kompilyator yoki interpretator kerak.",
+      "ru": "Исходный код — это код, написанный на языке программирования. Для его запуска нужен компилятор или интерпретатор."
+    },
+    "A syntax is a set of rules which must be obeyed to build grammatically correct (not necessarily meaningful) sentences in any language.": {
+      "uz": "Sintaksis — bu tilda grammatik jihatdan to‘g‘ri jumlalar tuzish uchun amal qilinishi shart bo‘lgan qoidalar majmui.",
+      "ru": "Синтаксис — это набор правил для построения грамматически правильных конструкций в любом языке."
+    },
+    "\"False\" is a string despite its contents; True is one of two possible Boolean values; 1_000_000 is an integer (underscores improve readability); 1.41421356237 is a float.": {
+      "uz": "\"False\" qo‘shtirnoq ichida bo‘lgani uchun satr (string); True — mantiqiy (Boolean) qiymat; 1_000_000 — butun son (integer); 1.41421356237 — o‘nlik son (float).",
+      "ru": "\"False\" — это строка несмотря на содержимое; True — логическое значение (Boolean); 1_000_000 — целое число (подчёркивания улучшают читаемость); 1.41421356237 — число с плавающей точкой (float)."
+    },
+    "\"\\\"\" is a string of length 1 containing one quotation mark; False is a Boolean value; -1 is an integer equal to minus one; -.1 is a float value equal to minus one tenth.": {
+      "uz": "\"\\\"\" — bitta qo‘shtirnoqdan iborat satr; False — Boolean qiymat; -1 — butun son (integer); -.1 — -0.1 ga teng float qiymat.",
+      "ru": "\"\\\"\" — строка из одной кавычки; False — логическое значение; -1 — целое число; -.1 — число с плавающей точкой (-0.1)."
+    },
+    "Exponentiation (the power of) has the highest priority; multiplication and two kinds of division are in-between; addition along with subtraction take the lowest position.": {
+      "uz": "Darajaga ko‘tarish (**) eng yuqori ustuvorlikka ega; ko‘paytirish va bo‘lish o‘rtada; qo‘shish va ayirish eng past ustuvorlikka ega.",
+      "ru": "Возведение в степень (**) имеет наивысший приоритет; умножение и деление находятся посередине; сложение и вычитание имеют наименьший приоритет."
+    },
+    "Exponentiation has the highest priority; multiplication and division come next; addition and subtraction have the lowest priority.": {
+      "uz": "Darajaga ko‘tarish eng yuqori ustuvorlikka ega; keyin ko‘paytirish va bo‘lish; qo‘shish va ayirish esa eng oxirgi o‘rinda.",
+      "ru": "Возведение в степень имеет наивысший приоритет; затем умножение и деление; сложение и вычитание — наименьший."
+    },
+    "4 / 2 + 2 ** 1 evaluates to 4.0 (float, since / always produces a float) and 1 // 2 + 3 * 4 evaluates to 12. The other two evaluate to 0.0 and 0.": {
+      "uz": "4 / 2 + 2 ** 1 natijasi 4.0 (/ doim float qaytaradi), 1 // 2 + 3 * 4 natijasi esa 12. Qolgan ikkitasi 0.0 va 0 ga teng.",
+      "ru": "4 / 2 + 2 ** 1 даёт 4.0 (деление / всегда даёт float), а 1 // 2 + 3 * 4 даёт 12. Остальные два дают 0.0 и 0."
+    },
+    "1 // 3 * 3 ** 0 evaluates to 0 * 1 = 0, and 1 ** 2 / 2 // 3 evaluates to 0.5 // 3 = 0.0. Meanwhile 1 - 2 // 3 + 4 evaluates to 5 and 4 - 3 // 2 + 1 evaluates to 4.": {
+      "uz": "1 // 3 * 3 ** 0 = 0 * 1 = 0, va 1 ** 2 / 2 // 3 = 0.5 // 3 = 0.0. Qolganlari esa 5 va 4 ga teng.",
+      "ru": "1 // 3 * 3 ** 0 = 0 * 1 = 0, а 1 ** 2 / 2 // 3 = 0.5 // 3 = 0.0. Остальные дают 5 и 4."
+    },
+    "power starts at 1 and doubles on each iteration (2, 4, 8, 16, ...), so it never equals 10 and the while power != 10 condition never becomes False, causing an infinite loop.": {
+      "uz": "power 1 dan boshlanib har qadamda ikki barobar oshadi (2, 4, 8, 16, ...), shuning uchun hech qachon 10 ga teng bo‘lmaydi va cheksiz sikl yuz beradi.",
+      "ru": "power начинается с 1 и удваивается на каждой итерации (2, 4, 8, 16, ...), поэтому никогда не станет 10, вызывая бесконечный цикл."
+    },
+    "shift is assigned 1 + 2 * 3 = 7. With if shift < 0: (False) and elif shift > 2: (True), the program prints ##. Note that =< and = are invalid comparison operators in Python.": {
+      "uz": "shift = 1 + 2 * 3 = 7. if shift < 0: (False) va elif shift > 2: (True) bo‘lgani uchun dastur ## chiqaradi. =< va = noto‘g‘ri solishtirish operatorlaridir.",
+      "ru": "shift = 1 + 2 * 3 = 7. При if shift < 0: (False) и elif shift > 2: (True) программа выводит ##. Операторы =< и = некорректны."
+    },
+    "The valid Python conditional header is: if places_occupied > 0:": {
+      "uz": "To‘g‘ri Python shart sarlavhasi: if places_occupied > 0:",
+      "ru": "Правильный заголовок условия Python: if places_occupied > 0:"
+    },
+    "The only number of arguments def four(): can accept is zero – this can be deduced from the empty parentheses.": {
+      "uz": "def four(): funksiyasi faqat nol (0) ta argument qabul qiladi — bo‘sh qavslardan ko‘rinib turibdi.",
+      "ru": "Функция def four(): принимает только ноль аргументов — это видно по пустым скобкам."
+    },
+    "The outer function invocation uses positional passing, while the inner invocation (parameter=0) uses keyword passing.": {
+      "uz": "Tashqi chaqiruv pozitsion (positional) uzatishdan, ichki chaqiruv (parameter=0) esa kalit so‘z (keyword) orqali uzatishdan foydalanadi.",
+      "ru": "Внешний вызов использует позиционную передачу, а внутренний (parameter=0) — именованную (по ключу)."
+    },
+    "sample() is called without its required positional argument value, raising a TypeError (and the function also references total).": {
+      "uz": "sample() majburiy pozitsion argumentisiz chaqirilgan, shu sababli TypeError xatosi yuzaga keladi.",
+      "ru": "sample() вызвана без обязательного позиционного аргумента, что вызывает TypeError."
+    },
+    "The process() function mutates the second element of the passed list in place (data[1] = 2), so measurements becomes [0, 2, 0] and measurements[-2] is 2.": {
+      "uz": "process() funksiyasi uzatilgan ro‘yxatning ikkinchi elementini joyida o‘zgartiradi (data[1] = 2), natijada measurements [0, 2, 0] bo‘ladi va measurements[-2] = 2.",
+      "ru": "Функция process() изменяет второй элемент переданного списка на месте (data[1] = 2), поэтому measurements становится [0, 2, 0] и measurements[-2] равно 2."
+    },
+    "At most one except branch is executed when an exception is raised, and code inside the try branch stops executing at the point where an exception occurs.": {
+      "uz": "Istisno yuz berganda ko‘pi bilan bitta except bloki bajariladi va try blokidagi kod xato chiqqan joyda to‘xtaydi.",
+      "ru": "При возникновении исключения выполняется максимум одна ветвь except, а код в блоке try останавливается в месте ошибки."
+    },
+    "The outer loop runs for i = 1, 2 and the inner loop runs for j = 1 (2 iterations total). In both branches others is incremented by 1, so -1 + 1 + 1 = 1.": {
+      "uz": "Tashqi sikl i = 1, 2 uchun, ichki sikl esa j = 1 uchun ishlaydi (jami 2 marta). Har ikkala holatda others 1 ga oshadi: -1 + 1 + 1 = 1.",
+      "ru": "Внешний цикл выполняется для i = 1, 2, внутренний — для j = 1 (всего 2 итерации). В обоих случаях others увеличивается на 1: -1 + 1 + 1 = 1."
+    },
+    "height=1 and width=2 are set during invocation; depth=0 and is_3D=False retain their default values. The function returns [False, 2, 1, 0], and index [3] is 0.": {
+      "uz": "Chaqiruvda height=1 va width=2 berilgan; depth=0 va is_3D=False standart qiymatda qoladi. Funksiya [False, 2, 1, 0] qaytaradi, [3]-indeks esa 0.",
+      "ru": "При вызове заданы height=1 и width=2; depth=0 и is_3D=False сохраняют значения по умолчанию. Возвращается [False, 2, 1, 0], индекс [3] равен 0."
+    },
+    "walk(2) returns 2 + walk(1), walk(1) returns 1 + walk(0), and walk(0) returns 0. Consequently, the final result is 2 + 1 + 0 = 3.": {
+      "uz": "walk(2) -> 2 + walk(1), walk(1) -> 1 + walk(0), walk(0) -> 0. Yakuniy natija: 2 + 1 + 0 = 3.",
+      "ru": "walk(2) возвращает 2 + walk(1), walk(1) — 1 + walk(0), а walk(0) — 0. Итог: 2 + 1 + 0 = 3."
+    },
+    "\"ABC\"[3] raises an IndexError, which is caught by the specific except IndexError: branch, printing Mishit. Only one except branch executes.": {
+      "uz": "\"ABC\"[3] IndexError chiqaradi, uni except IndexError: bloki ushlab Mishit ni chop etadi. Faqat bitta except bloki ishlaydi.",
+      "ru": "\"ABC\"[3] вызывает IndexError, который перехватывается ветвью except IndexError: и выводит Mishit."
+    },
+    "Tuples support indexing like lists, and immutability is the key difference between tuples and lists. Tuples do not have .append(), and del cannot remove a single element from a tuple.": {
+      "uz": "Kortejlar (tuples) ro‘yxatlar kabi indekslashni qo‘llab-quvvatlaydi va ularning asosiy farqi o‘zgarmasligidir. Ularda .append() yo‘q va del bitta elementni o‘chira olmaydi.",
+      "ru": "Кортежи поддерживают индексацию, а их главное отличие от списков — неизменяемость. У них нет .append(), и del не может удалить отдельный элемент."
+    },
+    "tuple() (or ()) produces an empty tuple, and + concatenates tuples (e.g., (1,) + (2,) evaluates to (1, 2)). Note that (1) is an integer; a one-element tuple requires a trailing comma: (1,).": {
+      "uz": "tuple() (yoki ()) bo‘sh kortej yaratadi, + esa kortejlarni birlashtiradi. (1) — bu oddiy butun son; bitta elementli kortej uchun vergul kerak: (1,).",
+      "ru": "tuple() (или ()) создаёт пустой кортеж, а + объединяет кортежи. Запись (1) — это целое число; для кортежа из 1 элемента нужна запятая: (1,)."
+    },
+    "selection = answers[3:] creates a zero-element slice (empty tuple) because index 3 is past the end. selection[-2:] remains empty, so points stays 0.": {
+      "uz": "selection = answers[3:] bo‘sh kesim (slice) yaratadi, chunki 3-indeks chegaradan tashqarida. Shuning uchun points = 0 qoladi.",
+      "ru": "selection = answers[3:] создаёт пустой срез, так как индекс 3 за пределами кортежа. Поэтому points остаётся 0."
+    },
+    "selection = answers[2:] creates a one-element slice containing (True,). selection[-1:] is still (True,), so points is incremented once and prints 1.": {
+      "uz": "selection = answers[2:] bitta elementli (True,) kesimini yaratadi. selection[-1:] ham (True,) bo‘lgani uchun points 1 ga oshadi va 1 chiqadi.",
+      "ru": "selection = answers[2:] создаёт срез из одного элемента (True,). points увеличивается на 1 и выводится 1."
+    },
+    "Initiating a new dictionary uses curly braces with key:value pairs: pizza_menu = {\"Pepperoni Pizza\": 2.99}": {
+      "uz": "Yangi lug‘at figurali qavslar va kalit:qiymat juftligi bilan yaratiladi: pizza_menu = {\"Pepperoni Pizza\": 2.99}",
+      "ru": "Новый словарь создаётся с помощью фигурных скобок: pizza_menu = {\"Pepperoni Pizza\": 2.99}"
+    },
+    "Retrieving a value from a dictionary uses square brackets with the string key: charge = pizza_menu[\"Margherita Pizza\"]": {
+      "uz": "Lug‘atdan qiymat olish kvadrat qavslar va kalit orqali bajariladi: charge = pizza_menu[\"Margherita Pizza\"]",
+      "ru": "Получение значения из словаря выполняется через квадратные скобки: charge = pizza_menu[\"Margherita Pizza\"]"
+    },
+    "Iterating through a dictionary iterates over its keys. train[0] retrieves the first character of each key, printing FTS.": {
+      "uz": "Lug‘at bo‘ylab sikl uning kalitlari bo‘yicha yuradi. train[0] har bir kalitning birinchi harfini olib, FTS ni chiqaradi.",
+      "ru": "Цикл по словарю перебирает его ключи. train[0] берёт первый символ каждого ключа, выводя FTS."
+    },
+    "The .values() method returns the dictionary values (keys are ignored), and str(train)[0] retrieves the first character of each value's string representation, printing 233.": {
+      "uz": ".values() metodi faqat qiymatlarni qaytaradi, str(train)[0] esa har bir qiymatning birinchi raqamini olib 233 ni chiqaradi.",
+      "ru": "Метод .values() возвращает значения словаря, а str(train)[0] берёт первый символ каждого значения, выводя 233."
+    },
+    "1 // 2 evaluates to 0, so planets = 1 + 0 * 3 = 1. Since planets > 0 is True, the if branch executes and prints #.": {
+      "uz": "1 // 2 = 0, demak planets = 1 + 0 * 3 = 1. planets > 0 True bo‘lgani uchun if bloki ishlaydi va # chiqadi.",
+      "ru": "1 // 2 равно 0, поэтому planets = 1 + 0 * 3 = 1. Поскольку planets > 0 истинно, выполняется ветвь if и выводится #."
+    },
+    "range(0, 5, 2) generates 0, 2, and 4 (stopping before 5 with a step of 2): for counter in range(0, 5, 2):": {
+      "uz": "range(0, 5, 2) 2 qadam bilan 0, 2 va 4 sonlarini hosil qiladi: for counter in range(0, 5, 2):",
+      "ru": "range(0, 5, 2) генерирует 0, 2 и 4 с шагом 2: for counter in range(0, 5, 2):"
+    },
+    "The while body runs once (torque becomes 2, printing one *), and then the else branch runs when the condition becomes False, printing a second *.": {
+      "uz": "while tanasi bir marta ishlaydi (bitta *), so‘ngra shart False bo‘lganda else bloki ishlaydi va ikkinchi * chiqadi.",
+      "ru": "Тело while выполняется один раз (одна *), затем при ложном условии срабатывает ветвь else и выводится вторая *."
+    },
+    "For i = 2, 3, 4: 2*i > 4 is True for i=3 and i=4, so angle increases from 1 to 3. After the for loop finishes normally, its else branch runs once (angle -= 1), leaving angle = 2.": {
+      "uz": "i = 2, 3, 4 da 2*i > 4 sharti i=3 va i=4 uchun True, shuning uchun angle 1 dan 3 ga oshadi. Sikldan keyin else bloki angle -= 1 bajarib, 2 qoldiradi.",
+      "ru": "Для i = 2, 3, 4 условие 2*i > 4 истинно при i=3 и i=4, поэтому angle растёт с 1 до 3. Ветвь else уменьшает angle на 1, оставляя 2."
+    },
+    "Since is_3D defaults to False, the if branch is skipped and combine(2) implicitly returns None. Indexing None[0] raises a TypeError.": {
+      "uz": "is_3D standart bo‘yicha False bo‘lgani uchun if bloki o‘tkazib yuboriladi va combine(2) None qaytaradi. None[0] esa TypeError chiqaradi.",
+      "ru": "Так как is_3D по умолчанию False, ветвь if пропускается и combine(2) возвращает None. Индексация None[0] вызывает TypeError."
+    },
+    "Initially total is 4. sample(2) returns 4 - 2 = 2, updating total to 2. Then sample(1) returns 2 - 1 = 1, so print(total) outputs 1.": {
+      "uz": "Boshida total = 4. sample(2) 4 - 2 = 2 qaytarib total ni 2 ga yangilaydi. Keyin sample(1) 2 - 1 = 1 qaytaradi, natijada 1 chiqadi.",
+      "ru": "Изначально total = 4. sample(2) возвращает 2, обновляя total. Затем sample(1) возвращает 1, и print(total) выводит 1."
+    },
+    "25.5 / 0.0 raises a ZeroDivisionError inside the try: block, which is caught by except ZeroDivisionError: to print Did you ever!.": {
+      "uz": "25.5 / 0.0 try: blokida ZeroDivisionError chiqaradi, uni except ZeroDivisionError: ushlab Did you ever! ni chiqaradi.",
+      "ru": "25.5 / 0.0 вызывает ZeroDivisionError в блоке try:, который перехватывается except ZeroDivisionError: и выводит Did you ever!."
+    },
+    "'data' is the first element of the_data (True), and -1 is at index 1 which is > 0 (True). int(the_data[2]) is 2 while len(the_data) is 3, and the_data[1] is in the_data.": {
+      "uz": "'data' the_data ning birinchi elementi (True) va -1 ning indeksi 1 > 0 (True). int(the_data[2]) = 2, len(the_data) = 3.",
+      "ru": "'data' — первый элемент the_data (True), а индекс -1 равен 1 > 0 (True). int(the_data[2]) равно 2, а len(the_data) равно 3."
+    },
+    "range(-1, 1) yields -1 and 0. Both satisfy 2 * i < 4, incrementing angle twice (-1 -> 0 -> 1). Then the for-else branch runs once, adding 2 to make angle = 3.": {
+      "uz": "range(-1, 1) -1 va 0 ni beradi. Ikkalasi ham 2 * i < 4 shartini qanoatlantirib angle ni 1 ga yetkazadi. Keyin else bloki 2 qo‘shib 3 qiladi.",
+      "ru": "range(-1, 1) даёт -1 и 0. Оба удовлетворяют 2 * i < 4, увеличивая angle до 1. Затем ветвь else добавляет 2, и получается 3."
+    },
+    "numbers[0] is 1 (an int), so numbers[numbers[0]] evaluates to 0.5 without error, and numbers[0:4] is a valid slice. numbers[numbers[1]] uses float 0.5 as an index (TypeError), and numbers[-10] is out of range (IndexError).": {
+      "uz": "numbers[0] = 1 (butun son), shuning uchun numbers[numbers[0]] = 0.5 xatosiz ishlaydi va numbers[0:4] to‘g‘ri kesim. numbers[numbers[1]] float indeks ishlatadi (TypeError), numbers[-10] esa chegaradan tashqarida.",
+      "ru": "numbers[0] равно 1 (int), поэтому numbers[numbers[0]] даёт 0.5 без ошибки, а numbers[0:4] — корректный срез. Использование float в качестве индекса даёт TypeError, а -10 — IndexError."
+    },
+    ".items() returns (key, value) tuples, so train[0] is the full key string for each entry, printing FlyingScotsmanTGVShinkansen.": {
+      "uz": ".items() (kalit, qiymat) kortejlarini qaytaradi, shuning uchun train[0] har bir kalit satri bo‘lib, FlyingScotsmanTGVShinkansen chiqadi.",
+      "ru": ".items() возвращает кортежи (ключ, значение), поэтому train[0] — это строка ключа, и выводится FlyingScotsmanTGVShinkansen."
+    },
+    "Adding or updating a key-value pair in a dictionary uses subscript assignment: pizza_menu[\"Prosciutto Pizza\"] = 1.39": {
+      "uz": "Lug‘atga kalit-qiymat qo‘shish yoki yangilash: pizza_menu[\"Prosciutto Pizza\"] = 1.39",
+      "ru": "Добавление или обновление пары ключ-значение в словаре: pizza_menu[\"Prosciutto Pizza\"] = 1.39"
+    },
+    "list_two = list_one[:] creates a separate copy of list_one. Appending 3 changes list_two to [1, 2, 3] while list_one stays [1, 2], so list_one[-1] + list_two[-1] = 2 + 3 = 5.": {
+      "uz": "list_two = list_one[:] alohida nusxa yaratadi. 3 qo‘shilganda list_two [1, 2, 3] bo‘ladi, list_one esa [1, 2] qoladi: 2 + 3 = 5.",
+      "ru": "list_two = list_one[:] создаёт отдельную копию. Добавление 3 меняет только list_two на [1, 2, 3], а list_one остаётся [1, 2]: 2 + 3 = 5."
+    },
+    "Tuples are immutable and support concatenation with the + operator. Elements can be of different types, and del cannot remove a single element from a tuple.": {
+      "uz": "Kortejlar o‘zgarmas va + operatori bilan birlashadi. Elementlar har xil turda bo‘lishi mumkin, del esa bitta elementni o‘chira olmaydi.",
+      "ru": "Кортежи неизменяемы и объединяются оператором +. Элементы могут быть разных типов, а del не удаляет отдельный элемент."
+    },
+    "selection is (False, True, True) and selection[1:] is (True, True). Both elements are truthy, so points is incremented twice and prints 2.": {
+      "uz": "selection — (False, True, True), selection[1:] esa (True, True). Ikkala element ham True bo‘lgani uchun points 2 marta oshadi va 2 chiqadi.",
+      "ru": "selection равно (False, True, True), а selection[1:] — (True, True). Оба элемента истинны, поэтому points увеличивается дважды и выводится 2."
+    },
+    "the_data.index(the_data[-1]) is the_data.index(-2) == 2 (not 0), so B is False. len(the_data[0:2]) is 2 (not 0), so C is False.": {
+      "uz": "the_data.index(the_data[-1]) bu 2 (0 emas), demak B — False. len(the_data[0:2]) ham 2 (0 emas), demak C — False.",
+      "ru": "the_data.index(the_data[-1]) равно 2 (не 0), значит B ложно. len(the_data[0:2]) равно 2 (не 0), значит C ложно."
+    },
+    "An unhandled exception terminates program execution, and code inside a try block stops at the statement that raises an exception. Accessing a nonexistent dictionary key raises KeyError, not IndexError.": {
+      "uz": "Ushlanmagan istisno dasturni to‘xtatadi va try blokidagi kod xato chiqqan joyda to‘xtaydi. Lug‘atda yo‘q kalit IndexError emas, KeyError beradi.",
+      "ru": "Необработанное исключение завершает программу, а код в try останавливается на месте ошибки. Несуществующий ключ словаря вызывает KeyError, а не IndexError."
+    },
+    "Naming a variable after an existing function shadows that function, and functions without a return expression implicitly return None. Functions must be defined before they are called, and recursive functions can invoke themselves.": {
+      "uz": "O‘zgaruvchiga funksiya nomini berish uni yashiradi, return bo‘lmasa funksiya None qaytaradi. Funksiyalar chaqirilishidan oldin e’lon qilinishi kerak.",
+      "ru": "Имя переменной, совпадающее с функцией, перекрывает её; без return функция возвращает None. Функции должны быть определены до вызова."
+    },
+    "def one(x, y, z, v=0): has three required parameters and one optional parameter with a default value, so it can be invoked with 3 or 4 arguments.": {
+      "uz": "def one(x, y, z, v=0): 3 ta majburiy va 1 ta standart qiymatli parametrga ega, shuning uchun 3 yoki 4 ta argument bilan chaqirish mumkin.",
+      "ru": "def one(x, y, z, v=0): имеет три обязательных и один необязательный параметр, поэтому вызывается с 3 или 4 аргументами."
+    },
+    "list_two = list_one assigns a reference to the same list object (no slice/copy was made), so appending 3 to list_two also updates list_one, making list_one[-1] equal to 3.": {
+      "uz": "list_two = list_one bir xil ro‘yxat obyektiga havola beradi (nusxa olinmagan), shuning uchun list_two ga 3 qo‘shilsa list_one ham o‘zgaradi va list_one[-1] = 3 bo‘ladi.",
+      "ru": "list_two = list_one присваивает ссылку на тот же список, поэтому добавление 3 меняет и list_one, делая list_one[-1] равным 3."
+    },
+    "numbers[numbers[3]] is numbers[1] which evaluates to 3 without error, and numbers[3:5] produces the one-element slice [1]. Both numbers[4] and numbers[numbers[0]] (which is numbers[4]) raise IndexError.": {
+      "uz": "numbers[numbers[3]] = numbers[1] = 3 xatosiz ishlaydi, numbers[3:5] esa [1] kesimini beradi. numbers[4] esa IndexError chiqaradi.",
+      "ru": "numbers[numbers[3]] равно numbers[1] = 3, а numbers[3:5] даёт [1]. Индекс 4 выходит за границы списка (IndexError)."
+    },
+    "\"'\" is a string, False is a Boolean, -1_999 is an integer literal with an underscore separator, and -1.999 is a float.": {
+      "uz": "\"'\" — satr (string), False — Boolean, -1_999 — butun son (integer), -1.999 — o‘nlik son (float).",
+      "ru": "\"'\" — строка, False — логическое значение, -1_999 — целое число, -1.999 — число с плавающей точкой."
+    },
+    "1 // 3 * 3 ** 0 = 0 * 1 = 0, and 1 ** 2 - 4 // 3 = 1 - 1 = 0. Meanwhile 4 - 3 // 2 + 1 = 4 and 4 / 2 + 2 ** 1 = 4.0.": {
+      "uz": "1 // 3 * 3 ** 0 = 0 * 1 = 0, va 1 ** 2 - 4 // 3 = 1 - 1 = 0. Qolganlari 4 va 4.0 ga teng.",
+      "ru": "1 // 3 * 3 ** 0 = 0, и 1 ** 2 - 4 // 3 = 0. Остальные дают 4 и 4.0."
+    },
+    "input() returns a string, which is converted to a floating-point number using float(): velocity = float(input(\"Enter speed in knots:\"))": {
+      "uz": "input() satr qaytaradi, uni float() yordamida o‘nlik songa aylantiramiz: velocity = float(input(\"Enter speed in knots:\"))",
+      "ru": "input() возвращает строку, которая преобразуется в float(): velocity = float(input(\"Enter speed in knots:\"))"
+    },
+    "Machine/binary code is a sequence of bits (0s and 1s) representing machine instructions directly executed by the CPU.": {
+      "uz": "Mashina/ikkilik kodi — bu protsessor tomonidan to‘g‘ridan-to‘g‘ri bajariladigan ko‘rsatmalarni kodlovchi bitlar (0 va 1 lar) ketma-ketligi.",
+      "ru": "Машинный/двоичный код — это последовательность битов (0 и 1), кодирующая машинные инструкции для процессора."
+    },
+    "Python is an interpreted language, so executing a .py source file requires a Python interpreter.": {
+      "uz": "Python — interpretatsiya qilinadigan til, shuning uchun .py faylini ishga tushirish uchun Python interpretatori kerak.",
+      "ru": "Python — интерпретируемый язык, поэтому для запуска .py-файла нужен интерпретатор Python."
+    },
+    "i takes values 2 and 3, while j starts at -1. Because i == j is False on the first inner iteration in both cases, break exits the inner loop immediately, leaving others = 1.": {
+      "uz": "i 2 va 3 qiymatlarini oladi, j esa -1 dan boshlanadi. Har ikkala holatda i == j False bo‘lib break darhol ichki sikldan chiqadi va others = 1 qoladi.",
+      "ru": "i принимает значения 2 и 3, а j начинается с -1. Поскольку i == j ложно, break сразу прерывает внутренний цикл, оставляя others = 1."
+    },
+    "process() returns the integer 2, so result is 2. Evaluating result[-2] attempts to index an int, raising a TypeError.": {
+      "uz": "process() 2 butun sonini qaytaradi. result[-2] butun sonni indekslashga urinib TypeError chiqaradi.",
+      "ru": "process() возвращает целое число 2. Попытка индексировать int через result[-2] вызывает TypeError."
+    },
+    "walk(2) computes 2 * walk(1) = 2 * (1 * walk(0)) = 2 * 1 * 0 = 0.": {
+      "uz": "walk(2) = 2 * walk(1) = 2 * (1 * walk(0)) = 2 * 1 * 0 = 0.",
+      "ru": "walk(2) вычисляет 2 * walk(1) = 2 * (1 * walk(0)) = 2 * 1 * 0 = 0."
+    },
+    "When power becomes 3, continue skips printing. When power becomes 4 and 5, @ is printed twice. Then power < 5 becomes False and the else branch prints a third @, giving @@@.": {
+      "uz": "power 3 bo‘lganda continue chop etishni o‘tkazib yuboradi. 4 va 5 da ikki marta @ chiqadi, sikl tugagach else bloki uchinchi @ ni chiqarib @@@ bo‘ladi.",
+      "ru": "При power = 3 оператор continue пропускает вывод. При 4 и 5 выводится два @, а затем ветвь else выводит третий @, давая @@@."
+    },
+    "2 * 3 // 4 evaluates to 6 // 4 = 1, so planets = 1 + 1 = 2. Neither planets < 0 nor planets > 2 is True, so the else branch prints ###.": {
+      "uz": "2 * 3 // 4 = 1, demak planets = 1 + 1 = 2. Shartlarning hech biri True emas, shuning uchun else bloki ### chiqaradi.",
+      "ru": "2 * 3 // 4 равно 1, поэтому planets = 2. Ни одно условие не истинно, поэтому ветвь else выводит ###."
+    },
+    "shift evaluates to 5 - 8 = -3. With elif shift == 0: (False) followed by elif shift < 0: (True), the program prints ###. Note that = and =/= are invalid comparison operators.": {
+      "uz": "shift = 5 - 8 = -3. elif shift == 0: (False), keyin elif shift < 0: (True) bo‘lib ### chiqadi. = va =/= noto‘g‘ri operatorlardir.",
+      "ru": "shift = 5 - 8 = -3. elif shift == 0: ложно, а elif shift < 0: истинно, поэтому выводится ###. Операторы = и =/= недопустимы."
+    },
+    "input() reads a string from the user, and int() converts it to an integer: version = int(input(\"Enter major version number:\"))": {
+      "uz": "input() satr o‘qiydi, int() esa uni butun songa aylantiradi: version = int(input(\"Enter major version number:\"))",
+      "ru": "input() считывает строку, а int() преобразует её в целое число: version = int(input(\"Enter major version number:\"))"
+    },
+    "range(-3, 0, 1) generates -3, -2, and -1 (stopping before 0 with a step of 1): for number in range(-3, 0, 1):": {
+      "uz": "range(-3, 0, 1) 1 qadam bilan -3, -2 va -1 sonlarini hosil qiladi: for number in range(-3, 0, 1):",
+      "ru": "range(-3, 0, 1) генерирует -3, -2 и -1 с шагом 1: for number in range(-3, 0, 1):"
+    },
+    "As the while loop's condition (torque != 0) is initially not satisfied, the one and only asterisk is printed by the else: branch.": {
+      "uz": "while sharti (torque != 0) boshidan bajarilmagani uchun yagona yulduzcha else: bloki tomonidan chiqariladi.",
+      "ru": "Поскольку условие while (torque != 0) изначально ложно, единственная звёздочка выводится ветвью else:."
+    },
+    "float('width') raises a ValueError inside the try: block, which is caught by except ValueError: to print Not a number.": {
+      "uz": "float('width') try: blokida ValueError chiqaradi, uni except ValueError: ushlab Not a number ni chiqaradi.",
+      "ru": "float('width') вызывает ValueError в блоке try:, который перехватывается except ValueError: и выводит Not a number."
+    },
+    "The function returns its argument doubled. Although each of the invocations makes use of different argument passing techniques, the effect remains the same and this is why the initial argument value equal to 1 turns into 4.": {
+      "uz": "Funksiya argumentni ikki barobar oshirib qaytaradi. Ikki marta chaqirilganda 1 qiymati avval 2, keyin 4 ga aylanadi.",
+      "ru": "Функция возвращает удвоенный аргумент. Два последовательных вызова превращают 1 сначала в 2, а затем в 4."
+    },
+    "def one(zeroes=0): has one optional parameter with a default value, so it can be invoked with one argument (or zero arguments).": {
+      "uz": "def one(zeroes=0): bitta standart qiymatli parametrga ega, shuning uchun uni bitta (yoki nol) argument bilan chaqirish mumkin.",
+      "ru": "def one(zeroes=0): имеет один необязательный параметр, поэтому её можно вызвать с одним или без аргументов."
+    },
+    "no_operation and do_eval use valid function names and parentheses. 0_effects starts with a digit (SyntaxError), and do_not_touch is missing parentheses.": {
+      "uz": "no_operation() va do_eval() to‘g‘ri nom va qavslarga ega. 0_effects raqam bilan boshlanadi, do_not_touch da esa qavslar yo‘q.",
+      "ru": "no_operation() и do_eval() имеют корректные имена и скобки. 0_effects начинается с цифры, а у do_not_touch отсутствуют скобки."
+    },
+    "Indexing a nonexistent list element raises IndexError, and an unhandled exception terminates the program. Slicing out of bounds does not raise an exception, and missing dictionary keys raise KeyError.": {
+      "uz": "Ro‘yxatda yo‘q elementga murojaat IndexError beradi, ushlanmagan istisno dasturni to‘xtatadi. Chegaradan tashqari kesim (slice) xato bermaydi.",
+      "ru": "Обращение к несуществующему элементу списка вызывает IndexError, а необработанное исключение завершает программу. Срез за пределами не вызывает ошибку."
+    },
+    "Reassigning the parameter data inside process() only rebinds the local variable; it does not modify the global measurements list, which still contains [0, 0, 0]. Therefore measurements[-2] is 0.": {
+      "uz": "process() ichida data ni qayta tayinlash faqat lokal o‘zgaruvchini o‘zgartiradi; tashqi measurements ro‘yxati [0, 0, 0] holicha qoladi, demak measurements[-2] = 0.",
+      "ru": "Переприсваивание data внутри process() меняет лишь локальную переменную; список measurements остаётся [0, 0, 0], поэтому measurements[-2] равно 0."
+    },
+    "width receives 1 positionally, while height=2, depth=0, and is_3D=False keep their defaults. The returned tuple is (False, 1, 2, 0), and index [2] is 2.": {
+      "uz": "width pozitsion tarzda 1 oladi, qolganlari standart qiymatda qoladi. Qaytgan kortej (False, 1, 2, 0), [2]-indeks esa 2.",
+      "ru": "width получает 1 позиционно, остальные сохраняют значения по умолчанию. Кортеж (False, 1, 2, 0), индекс [2] равен 2."
+    },
+    "walk(3) starts with start=1, prints 1, and since 1 + 1 < 3 is True, calls walk(3, 2), which prints 2. Since 2 + 1 < 3 is False, recursion stops. Output is 1 2.": {
+      "uz": "walk(3) start=1 dan boshlanib 1 ni chiqaradi, keyin walk(3, 2) ni chaqirib 2 ni chiqaradi. 2 + 1 < 3 False bo‘lganda rekursiya to‘xtaydi. Natija: 1 2.",
+      "ru": "walk(3) начинается с start=1, выводит 1 и вызывает walk(3, 2), выводя 2. Затем 2 + 1 < 3 ложно, рекурсия останавливается. Вывод: 1 2."
+    },
+    "len(the_data) is 3 while the_data[0] is 0, so 3 == 0 is False. Also, the_data.index(True) returns 2 (not 0), so 2 == 0 is False. Meanwhile, 0.0 in the_data is True and len(sorted(the_data)) == len(the_data) is True.": {
+      "uz": "len(the_data) = 3, the_data[0] = 0, demak 3 == 0 False. the_data.index(True) = 2 (0 emas), shuning uchun 2 == 0 ham False. Qolgan ikkitasi True.",
+      "ru": "len(the_data) равно 3, а the_data[0] равно 0, поэтому 3 == 0 ложно. the_data.index(True) равно 2 (не 0). Остальные два выражения истинны."
+    },
+    "list_two = list_one[:] creates a separate copy of list_one. Appending 3 to list_two does not affect list_one, so list_one[-1] is 2.": {
+      "uz": "list_two = list_one[:] alohida nusxa yaratadi. list_two ga 3 qo‘shish list_one ga ta’sir qilmaydi, demak list_one[-1] = 2.",
+      "ru": "list_two = list_one[:] создаёт отдельную копию. Добавление 3 не влияет на list_one, поэтому list_one[-1] равно 2."
+    },
+    "The conditional header if discount <= 15.0: checks whether discount is less than or equal to 15.0.": {
+      "uz": "if discount <= 15.0: sharti discount 15.0 dan kichik yoki teng ekanini tekshiradi.",
+      "ru": "Заголовок if discount <= 15.0: проверяет, меньше ли discount или равно 15.0."
+    },
+    "4 - 3 // 2 + -1 evaluates to 4 - 1 - 1 = 2. Since 2 < 0 is False and 2 >= 2 is True, the elif branch prints ##.": {
+      "uz": "4 - 3 // 2 + -1 = 4 - 1 - 1 = 2. 2 < 0 False, 2 >= 2 esa True bo‘lgani uchun elif bloki ## chiqaradi.",
+      "ru": "4 - 3 // 2 + -1 равно 2. Поскольку 2 < 0 ложно, а 2 >= 2 истинно, ветвь elif выводит ##."
+    },
+    "shift = 3 // 2 - 2 evaluates to 1 - 2 = -1. Placing shift <= 0 in the if header directs execution to print(\"#\"). Note that shift = 0 and shift => 0 are invalid syntax.": {
+      "uz": "shift = 3 // 2 - 2 = -1. if sarlavhasida shift <= 0 bo‘lganda \"#\" chiqadi. shift = 0 va shift => 0 noto‘g‘ri sintaksisdir.",
+      "ru": "shift = 3 // 2 - 2 = -1. При shift <= 0 в if выводится \"#\". Записи shift = 0 и shift => 0 синтаксически неверны."
+    },
+    "torque starts at 5, becomes 2 (prints 1st *), then -1 (prints 2nd *). When torque > 0 becomes False, the else branch prints the 3rd *.": {
+      "uz": "torque 5 dan boshlanib 2 ga (1-chi *), keyin -1 ga (2-chi *) tushadi. torque > 0 False bo‘lganda else bloki 3-chi * ni chiqaradi.",
+      "ru": "torque начинается с 5, становится 2 (1-я *), затем -1 (2-я *). Когда torque > 0 становится ложным, else выводит 3-ю *."
+    },
+    "power becomes 2 (prints 1st @), then becomes 3 (prints 2nd @) and hits break, which terminates the loop and skips the else branch. Two @ signs are printed.": {
+      "uz": "power 2 (1-chi @) va 3 (2-chi @) bo‘lib break ga duch keladi, sikl to‘xtaydi va else bloki ishlamaydi. Jami 2 ta @ chiqadi.",
+      "ru": "power становится 2 (1-я @), затем 3 (2-я @) и встречает break, прерывая цикл без выполнения else. Выводятся два символа @."
+    },
+    "range(5, 2, -1) starts at 5, stops before 2, and steps by -1, yielding 5, 4, and 3.": {
+      "uz": "range(5, 2, -1) 5 dan boshlanib -1 qadam bilan 2 gacha yuradi va 5, 4, 3 sonlarini beradi.",
+      "ru": "range(5, 2, -1) начинается с 5 с шагом -1 до 2, выдавая 5, 4 и 3."
+    },
+    "For i in 0, 1, 2, 3, 4, the odd values 1 and 3 increment angle to 2. After the loop finishes normally, the else branch decrements angle by 1, resulting in 1.": {
+      "uz": "0, 1, 2, 3, 4 ichida toq sonlar (1 va 3) angle ni 2 ga oshiradi. Sikl tugagach else bloki 1 ga kamaytirib, 1 qoldiradi.",
+      "ru": "Для 0, 1, 2, 3, 4 нечётные значения 1 и 3 увеличивают angle до 2. После завершения цикла ветвь else уменьшает angle на 1, давая 1."
+    },
+    "i != j is True twice ((0, 1) and (1, 0)), making others = 2. Then the outer loop's else branch executes once, making others = 3.": {
+      "uz": "i != j ikki marta True ((0, 1) va (1, 0)), demak others = 2. Keyin tashqi siklning else bloki bir marta ishlab others = 3 bo‘ladi.",
+      "ru": "i != j истинно дважды ((0, 1) и (1, 0)), поэтому others = 2. Затем ветвь else внешнего цикла добавляет 1, давая 3."
+    },
+    "others starts at -1. When i=1, j=1: i == j increments others to 0, then the inner loop's else increments it to 1. When i=2, j=1: i == j is False, and the inner loop's else increments others to 2.": {
+      "uz": "others = -1 dan boshlanadi. i=1, j=1 da 0 va inner else bilan 1 bo‘ladi. i=2, j=1 da inner else bilan 2 ga yetadi.",
+      "ru": "others начинается с -1. При i=1, j=1 становится 0 и с inner else — 1. При i=2, j=1 inner else увеличивает до 2."
+    },
+    "numbers[3:3] is a valid slice returning []. numbers[numbers[1]] evaluates to numbers[3], which is 8. Both numbers[-8] and numbers[8] raise IndexError.": {
+      "uz": "numbers[3:3] bo‘sh [] kesimini qaytaradi. numbers[numbers[1]] = numbers[3] = 8. numbers[-8] va numbers[8] IndexError chiqaradi.",
+      "ru": "numbers[3:3] возвращает пустой срез []. numbers[numbers[1]] равно numbers[3] = 8. Индексы -8 и 8 вызывают IndexError."
+    },
+    "A qualified name or a direct from-import makes the value accessible.": {
+      "uz": "To‘liq modul nomi orqali (settings.limit) yoki to‘g‘ridan-to‘g‘ri from settings import limit orqali qiymatga murojaat qilish mumkin.",
+      "ru": "Квалифицированное имя (settings.limit) или прямой from-import делают значение доступным."
+    },
+    "The full package path is required under the stated assumption.": {
+      "uz": "Berilgan shartga ko‘ra to‘liq paket yo‘li (toolkit.core.parser) ko‘rsatilishi shart.",
+      "ru": "При данном условии требуется полный путь к пакету (toolkit.core.parser)."
+    },
+    "Both dir(math) and sys.path are lists.": {
+      "uz": "dir(math) ham, sys.path ham list (ro‘yxat) turida.",
+      "ru": "И dir(math), и sys.path являются списками (list)."
+    },
+    "Modules hold definitions; pyc files cache bytecode.": {
+      "uz": "Modullarda funksiya va klass ta’riflari saqlanadi; .pyc fayllar keshlangan baytkodni saqlaydi.",
+      "ru": "Модули содержат определения; файлы .pyc кэшируют байт-код."
+    },
+    "python_version returns the interpreter version string.": {
+      "uz": "platform.python_version() interpretator versiyasini satr ko‘rinishida qaytaradi.",
+      "ru": "platform.python_version() возвращает версию интерпретатора в виде строки."
+    },
+    "Resetting the seed reproduces the first value; sample returns two elements.": {
+      "uz": "seed() ni qayta o‘rnatish bir xil birinchi qiymatni beradi; sample(..., 2) esa 2 ta element qaytaradi.",
+      "ru": "Сброс seed воспроизводит первое значение; sample возвращает два элемента."
+    },
+    "The custom __str__ overrides the displayed message; else is skipped.": {
+      "uz": "Maxsus __str__ metodi chiqadigan xabarni o‘zgartiradi; xato ushlangani uchun else bloki ishlamaydi.",
+      "ru": "Переопределённый __str__ задаёт выводимое сообщение; ветвь else пропускается."
+    },
+    "ZeroDivisionError is caught twice, adding 2 and 3.": {
+      "uz": "ZeroDivisionError ikki marta ushlanib, natijaga 2 va 3 qo‘shiladi.",
+      "ru": "ZeroDivisionError перехватывается дважды, добавляя 2 и 3."
+    },
+    "Invalid integer conversion raises ValueError.": {
+      "uz": "Son bo‘lmagan satrni int() ga aylantirish ValueError chiqaradi.",
+      "ru": "Некорректное преобразование в целое число вызывает ValueError."
+    },
+    "B succeeds normally; C catches ValueError. A and D leave exceptions unhandled.": {
+      "uz": "B xatosiz bajariladi; C ValueError ni ushlaydi. A va D da esa istisnolar ushlanmay qoladi.",
+      "ru": "B выполняется без ошибок; C перехватывает ValueError. В A и D исключения остаются необработанными."
+    },
+    "Tuples do not support item assignment.": {
+      "uz": "Kortejlar (tuple) elementini o‘zgartirishni qo‘llab-quvvatlamaydi (TypeError).",
+      "ru": "Кортежи не поддерживают изменение элементов."
+    },
+    "The intermediate string is ace and the final string is ec.": {
+      "uz": "Oraliq satr ace, yakuniy natija esa ec bo‘ladi.",
+      "ru": "Промежуточная строка — ace, итоговая — ec."
+    },
+    "Strings support index; sorted accepts an iterable.": {
+      "uz": "Satrlar index() metodini qo‘llab-quvvatlaydi; sorted() har qanday takrorlanuvchini qabul qiladi.",
+      "ru": "Строки поддерживают index(); sorted() принимает любой итерируемый объект."
+    },
+    "UTF-8 uses variable-length encoding; newline is an escape sequence.": {
+      "uz": "UTF-8 o‘zgaruvchan uzunlikdagi kodlashdan foydalanadi; \\n esa yangi qator belgisi.",
+      "ru": "UTF-8 использует кодировку переменной длины; \\n — символ новой строки."
+    },
+    "Floor division produces 2, converted to a one-character string.": {
+      "uz": "Butun bo‘lish 2 beradi, str(2) esa 1 ta belgidan iborat satrga aylanadi.",
+      "ru": "Целочисленное деление даёт 2, преобразуется в строку из одного символа."
+    },
+    "Lowercase a sorts after uppercase A; the numeric strings differ.": {
+      "uz": "Kichik a harfi katta A dan keyin turadi (ASCII bo‘yicha); sonli satrlar esa teng emas.",
+      "ru": "Строчная a следует после заглавной A; числовые строки различаются."
+    },
+    "The comma remains, so not all characters are digits.": {
+      "uz": "Vergul belgisi qolgani uchun hamma belgilar raqam emas (isdigit() False).",
+      "ru": "Запятая остаётся, поэтому не все символы являются цифрами."
+    },
+    "The next code point is D; a tab is one character.": {
+      "uz": "C dan keyingi belgi kodi D; \\t (tabulyatsiya) bitta belgi hisoblanadi.",
+      "ru": "Следующий код символа — D; табуляция \\t считается одним символом."
+    },
+    "Membership is case-sensitive and checks substrings.": {
+      "uz": "in operatori katta-kichik harfni farqlaydi va qism-satrni tekshiradi.",
+      "ru": "Оператор in чувствителен к регистру и проверяет подстроки."
+    },
+    "A parent instance is not a child instance.": {
+      "uz": "Ota klass obyekti bola klassning nusxasi (instance) hisoblanmaydi.",
+      "ru": "Экземпляр родительского класса не является экземпляром дочернего."
+    },
+    "Both access the last element through the instance.": {
+      "uz": "Ikkala usul ham obyekt orqali ro‘yxatning oxirgi elementiga murojaat qiladi.",
+      "ru": "Оба варианта обращаются к последнему элементу через экземпляр."
+    },
+    "Class and instance attributes are stored in separate dictionaries.": {
+      "uz": "Klass va obyekt atributlari alohida __dict__ lug‘atlarida saqlanadi.",
+      "ru": "Атрибуты класса и экземпляра хранятся в разных словарях __dict__."
+    },
+    "Name mangling permits this explicit access; two calls add four.": {
+      "uz": "Nomni yashirish (name mangling) orqali to‘g‘ridan-to‘g‘ri murojaat mumkin; ikki chaqiruv 4 qo‘shadi.",
+      "ru": "Искажение имён (name mangling) позволяет такой доступ; два вызова добавляют 4."
+    },
+    "The parent constructor initializes x; c aliases b.": {
+      "uz": "Ota konstruktori x ni yaratadi; c esa b ga havola (alias) bo‘ladi.",
+      "ru": "Родительский конструктор инициализирует x; c ссылается на b."
+    },
+    "The method resolution order finds B before A.": {
+      "uz": "Metodlarni qidirish tartibi (MRO) A dan oldin B ni topadi.",
+      "ru": "Порядок разрешения методов (MRO) находит B раньше A."
+    },
+    "Each instance stores its own snapshot of the shared counter.": {
+      "uz": "Har bir obyekt umumiy hisoblagichning o‘z nusxasini saqlaydi.",
+      "ru": "Каждый экземпляр хранит собственный снимок общего счётчика."
+    },
+    "Inheritance is directional; a B instance is also an A instance.": {
+      "uz": "Merosxo‘rlik bir yo‘nalishli; B obyekti A ning ham nusxasi hisoblanadi.",
+      "ru": "Наследование направленное; экземпляр B также является экземпляром A."
+    },
+    "print calls __str__, which returns the string 6.": {
+      "uz": "print() obyektning __str__ metodini chaqiradi va u '6' satrini qaytaradi.",
+      "ru": "print() вызывает __str__, который возвращает строку 6."
+    },
+    "Private attribute names are mangled.": {
+      "uz": "Yopiq (private __) atribut nomlari Python tomonidan o‘zgartiriladi (name mangling).",
+      "ru": "Имена приватных атрибутов искажаются (name mangling)."
+    },
+    "Both names refer to the same object.": {
+      "uz": "Ikkala nom ham xotiradagi bir xil obyektga murojaat qiladi.",
+      "ru": "Оба имени ссылаются на один и тот же объект."
+    },
+    "super invokes the parent method, returning 2 before addition.": {
+      "uz": "super() ota klass metodini chaqirib, qo‘shishdan oldin 2 ni qaytaradi.",
+      "ru": "super() вызывает метод родителя, возвращая 2 перед сложением."
+    },
+    "Only odd n values pass the filter.": {
+      "uz": "Filterdan faqat toq n qiymatlar o‘tadi.",
+      "ru": "Через filter проходят только нечётные значения n."
+    },
+    "The default exponent is 2; the second call uses 3.": {
+      "uz": "Standart daraja 2; ikkinchi chaqiruvda 3 ishlatiladi.",
+      "ru": "Показатель степени по умолчанию — 2; второй вызов использует 3."
+    },
+    "Each closure retains its own n.": {
+      "uz": "Har bir yopiq funksiya (closure) o‘zining n qiymatini eslab qoladi.",
+      "ru": "Каждое замыкание сохраняет собственное значение n."
+    },
+    "next consumes the first generated item.": {
+      "uz": "next() generatorning birinchi elementini oladi.",
+      "ru": "next() извлекает первый сгенерированный элемент."
+    },
+    "Both transform each input by multiplication.": {
+      "uz": "Ikkalasi ham har bir kirish elementini ko‘paytirish orqali o‘zgartiradi.",
+      "ru": "Оба преобразуют каждый входной элемент умножением."
+    },
+    "Write mode truncates an existing file.": {
+      "uz": "w (yozish) rejimi mavjud fayl tarkibini tozalab yuboradi.",
+      "ru": "Режим записи w очищает существующий файл."
+    },
+    "Successive reads advance the stream position.": {
+      "uz": "Ketma-ket o‘qishlar fayl ko‘rsatkichini oldinga siljitadi.",
+      "ru": "Последовательные чтения продвигают позицию в потоке."
+    },
+    "bytearray is mutable; 68 encodes D.": {
+      "uz": "bytearray o‘zgaruvchan (mutable); 68 kodi 'D' harfini bildiradi.",
+      "ru": "bytearray изменяем; код 68 соответствует символу D."
+    },
+    "nonlocal updates the retained variable across calls.": {
+      "uz": "nonlocal saqlangan o‘zgaruvchini chaqiruvlar orasida yangilab boradi.",
+      "ru": "nonlocal обновляет сохранённую переменную между вызовами."
+    },
+    "A modul atributini o'zgartiradi. C import qilingan nomni mahalliy nom sifatida qayta bog'laydi; modul atributini o'zgartirmaydi. B qiymatni funksiya sifatida chaqiradi.": {
+      "uz": "A modul atributini o‘zgartiradi. C import qilingan nomni lokal nom sifatida qayta bog‘laydi, modulni o‘zgartirmaydi.",
+      "ru": "A изменяет атрибут модуля. C перепривязывает локальное имя, не меняя атрибут модуля.",
+      "en": "A modifies the module attribute. C rebinds the imported name locally without changing the module attribute. B calls the value as a function."
+    },
+    "pypack tashqarisidan, paket import yo'lida mavjud bo'lsa, to'liq yo'l ishlatiladi.": {
+      "uz": "pypack tashqarisidan, paket import yo‘lida mavjud bo‘lsa, to‘liq yo‘l ishlatiladi.",
+      "ru": "Снаружи pypack, если пакет есть в пути импорта, используется полный путь.",
+      "en": "From outside pypack, when the package is on the import path, the full package path is used."
+    },
+    "dir() va sys.path odatda list turida.": {
+      "uz": "dir() va sys.path odatda list turida bo‘ladi.",
+      "ru": "dir() и sys.path обычно имеют тип list.",
+      "en": "Both dir() and sys.path return lists."
+    },
+    "platform.python_version() Python versiyasini satr sifatida qaytaradi.": {
+      "uz": "platform.python_version() Python versiyasini satr (string) sifatida qaytaradi.",
+      "ru": "platform.python_version() возвращает версию Python в виде строки.",
+      "en": "platform.python_version() returns the Python version as a string."
+    },
+    "Bir xil seed bir xil natija beradi. choice ro'yxatdagi 1, 2 yoki 3 ni tanlaydi.": {
+      "uz": "Bir xil seed bir xil natija beradi. choice() ro‘yxatdagi 1, 2 yoki 3 ni tanlaydi.",
+      "ru": "Одинаковый seed даёт одинаковый результат. choice() выбирает 1, 2 или 3 из списка.",
+      "en": "The same seed produces the same sequence. choice() selects 1, 2, or 3 from the list."
+    },
+    "print(e) __str__ metodini chaqiradi. Exception ushlanadi, else ishlamaydi.": {
+      "uz": "print(e) __str__ metodini chaqiradi. Exception ushlangani uchun else bloki ishlamaydi.",
+      "ru": "print(e) вызывает метод __str__. Исключение перехватывается, поэтому else не выполняется.",
+      "en": "print(e) invokes __str__. The exception is caught, so the else branch does not run."
+    },
+    "ZeroDivisionError ArithmeticError vorisi. Ichki va tashqi except m ni bittadan oshiradi.": {
+      "uz": "ZeroDivisionError — ArithmeticError vorisi. Ichki va tashqi except m ni bittadan oshiradi.",
+      "ru": "ZeroDivisionError наследует от ArithmeticError. Внутренний и внешний except увеличивают m на 1.",
+      "en": "ZeroDivisionError inherits from ArithmeticError. Both inner and outer except blocks increment m by 1."
+    },
+    "int(\"2A\") ValueError chiqaradi.": {
+      "uz": "int(\"2A\") ValueError chiqaradi.",
+      "ru": "int(\"2A\") вызывает ValueError.",
+      "en": "int(\"2A\") raises a ValueError."
+    },
+    "A va B xatosiz ishlaydi. C ZeroDivisionError ni ushlamaydi. D da y aniqlanmagan deb olinadi.": {
+      "uz": "A va B xatosiz ishlaydi. C ZeroDivisionError ni ushlamaydi. D da y aniqlanmagan.",
+      "ru": "A и B работают без ошибок. C не перехватывает ZeroDivisionError. В D переменная y не определена.",
+      "en": "A and B run without error. C does not catch ZeroDivisionError. D references undefined y."
+    },
+    "Tuple o'zgarmas. TypeError umumiy Exception orqali ushlanadi.": {
+      "uz": "Tuple o‘zgarmas. TypeError umumiy Exception orqali ushlanadi.",
+      "ru": "Кортеж неизменяем. TypeError перехватывается общим Exception.",
+      "en": "Tuples are immutable. TypeError is caught by the general Exception handler."
+    },
+    "Slicing natijasi pto, keyin ot. o harfi t dan oldin keladi.": {
+      "uz": "Kesim natijasi pto, keyin ot. 'o' harfi 't' dan oldin keladi.",
+      "ru": "Результат среза pto, затем ot. Буква o идёт раньше t.",
+      "en": "Slicing produces pto, then ot. 'o' comes before 't'."
+    },
+    "find bo'sh satr uchun 0 qaytaradi. sorted satrdan tartiblangan list yaratadi.": {
+      "uz": "find() bo‘sh satr uchun 0 qaytaradi. sorted() satrdan tartiblangan list yaratadi.",
+      "ru": "find() для пустой строки возвращает 0. sorted() создаёт отсортированный список.",
+      "en": "find() returns 0 for an empty string. sorted() creates a sorted list from the string."
+    },
+    "ASCII qisqartmasida II Information Interchange. Code point belgiga biriktirilgan raqam.": {
+      "uz": "ASCII qisqartmasida II — Information Interchange. Code point — belgiga biriktirilgan raqam.",
+      "ru": "II в ASCII означает Information Interchange. Кодовая точка — число, присвоенное символу.",
+      "en": "II in ASCII stands for Information Interchange. A code point is a number assigned to a character."
+    },
+    "1//3 = 0. str orqali bitta belgili satr hosil bo'ladi.": {
+      "uz": "1 // 3 = 0. str() orqali bitta belgili satr hosil bo‘ladi.",
+      "ru": "1 // 3 = 0. Через str() создаётся строка из одного символа.",
+      "en": "1 // 3 = 0. str() converts it into a one-character string."
+    },
+    "122 soni va \"122\" satri teng emas. 3.14 va 3.1415 satrlari ham farqli.": {
+      "uz": "122 soni va \"122\" satri teng emas. \"3.14\" va \"3.1415\" satrlari ham farqli.",
+      "ru": "Число 122 и строка \"122\" не равны. Строки \"3.14\" и \"3.1415\" также различны.",
+      "en": "The integer 122 and the string \"122\" are not equal. The numeric strings also differ."
+    },
+    "join natijasi 1,23. Vergul raqam emas.": {
+      "uz": "join() natijasi '1,23'. Vergul raqam bo‘lmagani uchun isdigit() False qaytaradi.",
+      "ru": "Результат join() — '1,23'. Запятая не является цифрой.",
+      "en": "join() produces '1,23'. Because of the comma, not all characters are digits."
+    },
+    "Upper obyekti Lower instansiyasi emas. Upper metodi chaqiriladi.": {
+      "uz": "Upper obyekti Lower ning instansiyasi emas. Upper metodi chaqiriladi.",
+      "ru": "Объект Upper не является экземпляром Lower. Вызывается метод Upper.",
+      "en": "An Upper object is not an instance of Lower. Upper's method is called."
+    },
+    "Ikkala usul ham mavjud listning oxirgi 1 qiymatini qo'shadi.": {
+      "uz": "Ikkala usul ham mavjud ro‘yxatning oxirgi 1 qiymatini qo‘shadi.",
+      "ru": "Оба способа добавляют последний элемент (1) существующего списка.",
+      "en": "Both approaches append the last element (1) of the list."
+    },
+    "data va var klass atributlari. Object.__dict__ ichida prop mavjud.": {
+      "uz": "data va var klass atributlaridir. Object.__dict__ ichida prop mavjud.",
+      "ru": "data и var — атрибуты класса. В Object.__dict__ присутствует prop.",
+      "en": "data and var are class attributes. Object.__dict__ contains prop."
+    },
+    "__foo nomi _Class__foo ga o'zgaradi. Rasmda chaqirilgan __Class_foo nomi mos emas, AttributeError yuz beradi.": {
+      "uz": "__foo nomi _Class__foo ga o‘zgaradi. __Class_foo nomi mos kelmagani uchun AttributeError chiqadi.",
+      "ru": "Имя __foo преобразуется в _Class__foo. Обращение __Class_foo вызывает AttributeError.",
+      "en": "__foo is mangled to _Class__foo. Accessing __Class_foo does not match and raises AttributeError."
+    }
+  }
+}
