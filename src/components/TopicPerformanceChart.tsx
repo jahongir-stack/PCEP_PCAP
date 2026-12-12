@@ -2,6 +2,8 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import { useLanguage } from "@/lib/i18n";
+import { localizeTopic } from "@/lib/localize-question";
 
 export interface TopicStat {
   topic: string;
@@ -11,10 +13,12 @@ export interface TopicStat {
 }
 
 export function TopicPerformanceChart({ data }: { data: TopicStat[] }) {
+  const { lang, t } = useLanguage();
+
   if (!data || data.length === 0) {
     return (
       <p className="text-sm text-gray-400 py-6 text-center">
-        No topic performance data available yet.
+        {t.noTopicData}
       </p>
     );
   }
@@ -32,7 +36,9 @@ export function TopicPerformanceChart({ data }: { data: TopicStat[] }) {
         return (
           <div key={item.topic} className="space-y-1.5">
             <div className="flex items-center justify-between text-sm">
-              <span className="font-medium text-gray-200">{item.topic}</span>
+              <span className="font-medium text-gray-200">
+                {localizeTopic(item.topic, lang)}
+              </span>
               <span className="text-xs font-mono text-gray-400">
                 {item.correct}/{item.total} ({item.percentage}%)
               </span>

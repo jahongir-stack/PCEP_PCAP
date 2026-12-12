@@ -105,28 +105,27 @@ export default function LandingPage() {
                   PCEP
                 </span>
                 <span className="text-xs font-mono text-gray-400">
-                  {pcepCfg?.questionCount ?? 30} Questions &bull; {pcepCfg?.durationMinutes ?? 40} Min
+                  {pcepCfg?.questionCount ?? 30} {t.questionsWord} &bull; {pcepCfg?.durationMinutes ?? 40} {t.minSuffix}
                 </span>
               </div>
 
               <h2 className="mt-5 text-2xl font-bold text-white">
-                Certified Entry-Level Python Programmer
+                {t.pcepTitle}
               </h2>
 
               <p className="mt-3 text-sm leading-relaxed text-gray-400">
-                Test your Python fundamentals, data types, functions, control flow, and
-                programming knowledge.
+                {t.pcepDesc}
               </p>
 
               <div className="mt-6 flex flex-wrap gap-2 text-xs text-gray-300">
                 <span className="rounded-md border border-white/[0.08] bg-white/[0.03] px-2.5 py-1">
-                  Passing: {pcepCfg?.passingScore ?? 70}%
+                  {t.passingBadgeLabel} {pcepCfg?.passingScore ?? 70}%
                 </span>
                 <span className="rounded-md border border-white/[0.08] bg-white/[0.03] px-2.5 py-1">
-                  Pool: {data?.questionCounts?.PCEP ?? 0} Questions
+                  {t.poolBadgeLabel} {data?.questionCounts?.PCEP ?? 0} {t.questionsWord}
                 </span>
                 <span className="rounded-md border border-white/[0.08] bg-white/[0.03] px-2.5 py-1">
-                  Proctored Fullscreen
+                  {t.proctoredFullscreen}
                 </span>
               </div>
             </div>
@@ -135,7 +134,7 @@ export default function LandingPage() {
               href="/exam/pcep"
               className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#3776AB] to-[#2B5D88] px-6 py-3.5 text-sm font-bold tracking-wide text-white shadow-lg shadow-[#3776AB]/25 transition-all hover:brightness-110"
             >
-              START PCEP EXAM
+              {t.startPcepExam}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </motion.div>
@@ -157,28 +156,27 @@ export default function LandingPage() {
                   PCAP
                 </span>
                 <span className="text-xs font-mono text-gray-400">
-                  {pcapCfg?.questionCount ?? 40} Questions &bull; {pcapCfg?.durationMinutes ?? 65} Min
+                  {pcapCfg?.questionCount ?? 40} {t.questionsWord} &bull; {pcapCfg?.durationMinutes ?? 65} {t.minSuffix}
                 </span>
               </div>
 
               <h2 className="mt-5 text-2xl font-bold text-white">
-                Certified Associate Python Programmer
+                {t.pcapTitle}
               </h2>
 
               <p className="mt-3 text-sm leading-relaxed text-gray-400">
-                Master object-oriented programming, modules, exceptions, advanced Python
-                concepts, and practical programming.
+                {t.pcapDesc}
               </p>
 
               <div className="mt-6 flex flex-wrap gap-2 text-xs text-gray-300">
                 <span className="rounded-md border border-white/[0.08] bg-white/[0.03] px-2.5 py-1">
-                  Passing: {pcapCfg?.passingScore ?? 70}%
+                  {t.passingBadgeLabel} {pcapCfg?.passingScore ?? 70}%
                 </span>
                 <span className="rounded-md border border-white/[0.08] bg-white/[0.03] px-2.5 py-1">
-                  Pool: {data?.questionCounts?.PCAP ?? 0} Questions
+                  {t.poolBadgeLabel} {data?.questionCounts?.PCAP ?? 0} {t.questionsWord}
                 </span>
                 <span className="rounded-md border border-white/[0.08] bg-white/[0.03] px-2.5 py-1">
-                  Proctored Fullscreen
+                  {t.proctoredFullscreen}
                 </span>
               </div>
             </div>
@@ -187,7 +185,7 @@ export default function LandingPage() {
               href="/exam/pcap"
               className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#FFD43B] to-[#EAB308] px-6 py-3.5 text-sm font-bold tracking-wide text-[#0B0F19] shadow-lg shadow-[#FFD43B]/20 transition-all hover:brightness-105"
             >
-              START PCAP EXAM
+              {t.startPcapExam}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </motion.div>

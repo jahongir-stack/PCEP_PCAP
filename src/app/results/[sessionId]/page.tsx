@@ -17,7 +17,6 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { useLanguage } from "@/lib/i18n";
-import { localizeTopic } from "@/lib/localize-question";
 import { CircularProgress } from "@/components/CircularProgress";
 import { TopicPerformanceChart, type TopicStat } from "@/components/TopicPerformanceChart";
 import { formatDateTime, formatSeconds } from "@/lib/utils";
@@ -55,7 +54,7 @@ interface ResultsPayload {
 export default function ExamResultsPage() {
   const params = useParams<{ sessionId: string }>();
   const router = useRouter();
-  const { lang, t } = useLanguage();
+  const { t } = useLanguage();
   const sessionId = params.sessionId;
 
   const [data, setData] = useState<ResultsPayload | null>(null);
@@ -114,17 +113,18 @@ export default function ExamResultsPage() {
           <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
             <div className="space-y-3 text-center md:text-left">
               <span className="inline-block rounded-lg bg-[#3776AB]/20 px-3 py-1 text-xs font-bold tracking-wider text-[#60A5FA]">
-                {result.examType} MOCK EXAM RESULT
+                {result.examType} {t.mockExamResult}
               </span>
               <h1 className="text-3xl font-extrabold text-white">
-                Status:{" "}
+                {t.statusLabel}{" "}
                 <span className={result.passed ? "text-emerald-400" : "text-red-400"}>
-                  {result.passed ? "PASS" : "FAIL"}
+                  {result.passed ? t.passWord : t.failWord}
                 </span>
               </h1>
               <p className="text-sm text-gray-400">
-                Passing threshold: <strong className="text-white">{result.passingScore}%</strong>{" "}
-                &bull; Time spent:{" "}
+                {t.passingThreshold}{" "}
+                <strong className="text-white">{result.passingScore}%</strong>{" "}
+                &bull; {t.timeSpentLabel}:{" "}
                 <strong className="text-white font-mono">
                   {formatSeconds(result.timeSpent)}
                 </strong>
@@ -133,7 +133,7 @@ export default function ExamResultsPage() {
               {result.terminationReason && (
                 <div className="inline-flex items-center gap-2 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-2 text-xs font-medium text-red-300">
                   <ShieldAlert className="h-4 w-4 shrink-0" />
-                  Termination Reason: {result.terminationReason}
+                  {t.terminationReasonLabel} {result.terminationReason}
                 </div>
               )}
             </div>
@@ -147,27 +147,27 @@ export default function ExamResultsPage() {
 
           <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
             <div className="rounded-xl border border-white/[0.08] bg-[#0B0F19] p-4">
-              <p className="text-xs text-gray-400">Total Questions</p>
+              <p className="text-xs text-gray-400">{t.totalQuestionsLabel}</p>
               <p className="mt-1 text-2xl font-bold text-white">{result.totalQuestions}</p>
             </div>
             <div className="rounded-xl border border-emerald-500/20 bg-emerald-500/5 p-4">
               <div className="flex items-center gap-1.5 text-xs text-emerald-400">
                 <CheckCircle2 className="h-4 w-4" />
-                Correct
+                {t.correctLabel}
               </div>
               <p className="mt-1 text-2xl font-bold text-emerald-400">{result.correctCount}</p>
             </div>
             <div className="rounded-xl border border-red-500/20 bg-red-500/5 p-4">
               <div className="flex items-center gap-1.5 text-xs text-red-400">
                 <XCircle className="h-4 w-4" />
-                Incorrect
+                {t.incorrectLabel}
               </div>
               <p className="mt-1 text-2xl font-bold text-red-400">{result.incorrectCount}</p>
             </div>
             <div className="rounded-xl border border-white/[0.08] bg-[#0B0F19] p-4">
               <div className="flex items-center gap-1.5 text-xs text-gray-400">
                 <MinusCircle className="h-4 w-4" />
-                Unanswered
+                {t.unanswered}
               </div>
               <p className="mt-1 text-2xl font-bold text-gray-300">{result.unansweredCount}</p>
             </div>
@@ -180,7 +180,7 @@ export default function ExamResultsPage() {
                 className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#3776AB] to-[#2B5D88] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-[#3776AB]/25 hover:brightness-110"
               >
                 <FileSearch className="h-4 w-4" />
-                Detailed Question Analysis
+                {t.viewAnalysis}
               </Link>
             )}
             <Link
@@ -188,14 +188,14 @@ export default function ExamResultsPage() {
               className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-5 py-3 text-sm font-semibold text-gray-200 hover:bg-white/5"
             >
               <RotateCcw className="h-4 w-4" />
-              Retake {result.examType}
+              {t.retakeExam} ({result.examType})
             </Link>
             <Link
               href="/history"
               className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-5 py-3 text-sm font-semibold text-gray-200 hover:bg-white/5"
             >
               <History className="h-4 w-4" />
-              Exam History
+              {t.viewHistory}
             </Link>
           </div>
         </motion.div>
@@ -208,14 +208,14 @@ export default function ExamResultsPage() {
 
           <div className="rounded-2xl border border-white/[0.08] bg-[#111827] p-6">
             <div className="flex items-center justify-between mb-4">
-              <h2 className="text-lg font-bold text-white">Proctoring &amp; Monitoring Log</h2>
+              <h2 className="text-lg font-bold text-white">{t.proctoringLogTitle}</h2>
               <span className="text-xs font-mono text-gray-400">
-                {result.violationCount} violation(s)
+                {result.violationCount} {t.violationsSuffix}
               </span>
             </div>
             {monitoringEvents.length === 0 ? (
               <p className="py-8 text-center text-sm text-emerald-400">
-                Clean session — zero monitoring violations recorded.
+                {t.cleanSessionMsg}
               </p>
             ) : (
               <div className="space-y-2.5 max-h-64 overflow-y-auto">
